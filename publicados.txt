@@ -1,3 +1,5 @@
 2026-12-16	instagram	historia	portada LUX IA	stories/portada_lux_ia.jpg	18121114202013776
 2026-12-16	youtube	short	promo LUX IA (tambien subido a mano a Instagram por Marcelo)	videos/lux_ia_promo.mp4	Z1p73hzU2qk
 2026-12-16	instagram	reel	promo LUX IA (lo sube Marcelo a mano)	videos/lux_ia_promo.mp4	manual
+2026-12-17	instagram	historia	tip: definir el stop antes de entrar	posts/2026-12-17/historia.jpg	18114511106215580
+2026-12-17	instagram	carrusel	3 errores al marcar soportes y resistencias	posts/2026-12-17/carrusel_1-5.jpg	18121446857048618
