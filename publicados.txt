@@ -5,3 +5,5 @@
 2026-12-17	instagram	carrusel	3 errores al marcar soportes y resistencias	posts/2026-12-17/carrusel_1-5.jpg	18121446857048618
 2026-12-18	youtube	short	LUX IA marca soportes y resistencias	videos/lux_ia_soportes.mp4	sin_id
 2026-12-18	instagram	reel	LUX IA marca soportes y resistencias	videos/lux_ia_soportes.mp4	sin_id
+2026-12-18	instagram	historia	apertura de Nueva York 9:30	posts/2026-12-18/historia.jpg	18384251581242458
+2026-12-17	tiktok	video	LUX IA marca Fibonacci (cuenta @lux.criptos)	sin_archivo	manual
