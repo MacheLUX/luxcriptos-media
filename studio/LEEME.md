@@ -1,0 +1,30 @@
+# LUX STUDIO: un video por día, automático
+
+Todos los días a las **11:00 NY (13:00 ARG)** GitHub hace esto sin que tu PC esté prendida:
+
+1. Abre `luxcriptos.com/probar` con tamaño de celular y sigue el guion del día (`studio/guiones/AAAA-MM-DD.json`).
+2. Graba un video vertical 1080x1920 con textos grandes, marca LUX y aviso legal.
+3. Lo guarda en `videos/AAAA-MM-DD/`, con el `.txt` del texto para publicar.
+4. Lo publica en **YouTube Shorts** e **Instagram Reels** si están las claves, y lo anota en `publicados.txt`.
+5. **TikTok:** lo subís a mano desde la carpeta del día hasta que TikTok apruebe la app.
+
+## Reglas de contenido
+Todo es educativo. No se muestran ganancias ni resultados, no hay promesas ni "comprá/vendé". El simulador oculta lo que "ganarías".
+
+## Guiones
+- Los 30 días están en `studio/calendario.mjs`. Para cargar más: agregá videos a la lista y corré `node studio/calendario.mjs <primer-fecha>`.
+- Para sacar un día, borrá su `.json` y ese día no se publica nada.
+- Para probar sin publicar: Actions → *LUX video diario* → *Run workflow*, con la fecha y "publicar" sin tildar.
+
+## Conectar las cuentas (una sola vez)
+El repo es **público**: las claves van solo en **Settings → Secrets and variables → Actions**, nunca en un archivo.
+
+**YouTube**
+1. En console.cloud.google.com, creá un proyecto y activá **YouTube Data API v3**.
+2. Configurá la pantalla de consentimiento (Externo) y agregá tu mail como usuario de prueba. Después creá una credencial **ID de cliente OAuth** de tipo *App de escritorio*.
+3. En tu PC, corré `node studio/youtube_token.mjs <CLIENT_ID> <CLIENT_SECRET>` y autorizá el canal de LUX.
+4. Cargá estos Secrets: `YT_CLIENT_ID`, `YT_CLIENT_SECRET` y `YT_REFRESH_TOKEN`.
+
+**Instagram** (cuenta profesional vinculada a una página de Facebook)
+1. En developers.facebook.com, en una app con *Instagram Graph API*, generá un token de larga duración con los permisos `instagram_content_publish`, `instagram_basic` y `pages_show_list`.
+2. Cargá estos Secrets: `IG_USER_ID` (el id de la cuenta de Instagram) e `IG_TOKEN`.

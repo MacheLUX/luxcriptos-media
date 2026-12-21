@@ -1,0 +1,49 @@
+{
+  "serie": "Trading en 30 segundos",
+  "symbol": "BTCUSDT",
+  "tf": "15m",
+  "scenes": [
+    {
+      "dur": 3.4,
+      "hook": "La regla que usan<br>*los que duran* en trading 🛡️"
+    },
+    {
+      "dur": 4.4,
+      "hook": "",
+      "cap": "Arriesgar solo un *porcentaje chico* de tu cuenta por operación."
+    },
+    {
+      "dur": 4.4,
+      "do": "S.cap('');S.click('#sim-trading-btn')",
+      "cap": "Muchos usan *1%*: con 1.000 USD, el riesgo máximo es 10 USD."
+    },
+    {
+      "dur": 4.4,
+      "cap": "El tamaño de la posición sale de *la distancia al stop loss.*"
+    },
+    {
+      "dur": 4.4,
+      "cap": "Así una mala racha *no te saca del juego.*"
+    },
+    {
+      "dur": 3.8,
+      "end": {
+        "title": "Seguí la serie<br>*Trading en 30 segundos*",
+        "sub": "Practicá gratis en luxcriptos.com"
+      }
+    }
+  ],
+  "post": {
+    "caption": "La regla del 1% 🛡️\nDefinís cuánto arriesgás por operación y el tamaño sale de la distancia al stop loss. Una mala racha no te saca del juego.\n\nPracticalo gratis en el simulador de luxcriptos.com",
+    "hashtags": [
+      "gestionderiesgo",
+      "trading",
+      "aprendetrading",
+      "analisistecnico",
+      "educacionfinanciera",
+      "traderprincipiante",
+      "criptomonedas"
+    ]
+  },
+  "id": "2026-12-28-regla-1"
+}

@@ -1,0 +1,50 @@
+{
+  "serie": "Trading en 30 segundos",
+  "symbol": "BTCUSDT",
+  "tf": "1d",
+  "scenes": [
+    {
+      "dur": 3.4,
+      "hook": "No tenés que operar<br>*todos los días* ⏳"
+    },
+    {
+      "dur": 4.4,
+      "hook": "",
+      "cap": "A veces el mercado *no muestra nada claro.*"
+    },
+    {
+      "dur": 4.4,
+      "do": "S.tf('4h')",
+      "cap": "Forzar operaciones suele traer *errores.*"
+    },
+    {
+      "dur": 4.4,
+      "cap": "Esperar tu configuración *también es trabajo.*"
+    },
+    {
+      "dur": 4.4,
+      "do": "S.tf('1d')",
+      "cap": "La paciencia es una *habilidad:* se entrena."
+    },
+    {
+      "dur": 3.8,
+      "end": {
+        "title": "Seguí la serie<br>*Trading en 30 segundos*",
+        "sub": "Practicá gratis en luxcriptos.com"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Paciencia ⏳\nNo hace falta operar todos los días. Esperar tu configuración también es trabajo.\n\nSerie «Trading en 30 segundos».",
+    "hashtags": [
+      "psicologiadeltrading",
+      "trading",
+      "aprendetrading",
+      "analisistecnico",
+      "educacionfinanciera",
+      "traderprincipiante",
+      "criptomonedas"
+    ]
+  },
+  "id": "2027-01-18-paciencia"
+}

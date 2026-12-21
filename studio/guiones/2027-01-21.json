@@ -1,0 +1,50 @@
+{
+  "serie": "Trading en 30 segundos",
+  "symbol": "BTCUSDT",
+  "tf": "15m",
+  "scenes": [
+    {
+      "dur": 3.4,
+      "hook": "¿Dónde poner<br>*el objetivo*? 🎯"
+    },
+    {
+      "dur": 4.4,
+      "hook": "",
+      "cap": "Una opción: en la *próxima zona* importante."
+    },
+    {
+      "dur": 4.4,
+      "do": "S.tf('1h')",
+      "cap": "Si el objetivo está más cerca que el stop, *revisá el plan.*"
+    },
+    {
+      "dur": 4.4,
+      "cap": "El objetivo se define *antes* de entrar, igual que el stop."
+    },
+    {
+      "dur": 4.4,
+      "do": "S.tf('15m')",
+      "cap": "Practicalo dibujando la posición en *el gráfico de LUX.*"
+    },
+    {
+      "dur": 3.8,
+      "end": {
+        "title": "Seguí la serie<br>*Trading en 30 segundos*",
+        "sub": "Practicá gratis en luxcriptos.com"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Objetivo (take profit) 🎯\nUsá la próxima zona importante y definilo antes de entrar, igual que el stop.\n\nSerie «Trading en 30 segundos».",
+    "hashtags": [
+      "takeprofit",
+      "trading",
+      "aprendetrading",
+      "analisistecnico",
+      "educacionfinanciera",
+      "traderprincipiante",
+      "criptomonedas"
+    ]
+  },
+  "id": "2027-01-21-objetivos"
+}

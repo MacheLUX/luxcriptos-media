@@ -1,0 +1,51 @@
+{
+  "serie": "Trading en 30 segundos",
+  "symbol": "BTCUSDT",
+  "tf": "5m",
+  "scenes": [
+    {
+      "dur": 3.4,
+      "hook": "Ojo con las<br>*noticias económicas* 📰"
+    },
+    {
+      "dur": 4.4,
+      "hook": "",
+      "cap": "Datos como el *empleo de EE.UU.* o las *tasas* mueven todo."
+    },
+    {
+      "dur": 4.4,
+      "do": "S.tf('1m')",
+      "cap": "En esos minutos el precio puede *saltar* sin aviso."
+    },
+    {
+      "dur": 4.4,
+      "cap": "Mirá el *calendario económico* antes de operar."
+    },
+    {
+      "dur": 4.4,
+      "do": "S.tf('15m')",
+      "cap": "Si no sabés qué sale hoy, *averigualo primero.*"
+    },
+    {
+      "dur": 3.8,
+      "end": {
+        "title": "Seguí la serie<br>*Trading en 30 segundos*",
+        "sub": "Practicá gratis en luxcriptos.com"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Noticias económicas 📰\nEmpleo, inflación, tasas: pueden mover el precio de golpe. Revisá el calendario antes de operar.\n\nSerie «Trading en 30 segundos».",
+    "hashtags": [
+      "noticias",
+      "macroeconomia",
+      "trading",
+      "aprendetrading",
+      "analisistecnico",
+      "educacionfinanciera",
+      "traderprincipiante",
+      "criptomonedas"
+    ]
+  },
+  "id": "2027-01-17-noticias"
+}

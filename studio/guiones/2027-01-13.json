@@ -1,0 +1,50 @@
+{
+  "serie": "Trading en 30 segundos",
+  "symbol": "ETHUSDT",
+  "tf": "1h",
+  "scenes": [
+    {
+      "dur": 3.4,
+      "hook": "Mercado *lateral:*<br>qué tener en cuenta ↔️"
+    },
+    {
+      "dur": 4.4,
+      "hook": "",
+      "cap": "El precio rebota entre *un techo y un piso.*"
+    },
+    {
+      "dur": 4.4,
+      "do": "S.tf('15m')",
+      "cap": "Las estrategias de tendencia suelen *sufrir* acá."
+    },
+    {
+      "dur": 4.4,
+      "cap": "Marcá el rango y fijate *de qué lado sale.*"
+    },
+    {
+      "dur": 4.4,
+      "do": "S.tf('1h')",
+      "cap": "A veces, *no operar* también es una decisión."
+    },
+    {
+      "dur": 3.8,
+      "end": {
+        "title": "Seguí la serie<br>*Trading en 30 segundos*",
+        "sub": "Practicá gratis en luxcriptos.com"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Mercado lateral ↔️\nRebota entre techo y piso. Marcá el rango y mirá de qué lado sale. No operar también es decisión.\n\nSerie «Trading en 30 segundos».",
+    "hashtags": [
+      "rango",
+      "trading",
+      "aprendetrading",
+      "analisistecnico",
+      "educacionfinanciera",
+      "traderprincipiante",
+      "criptomonedas"
+    ]
+  },
+  "id": "2027-01-13-lateral"
+}

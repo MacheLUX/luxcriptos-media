@@ -1,0 +1,50 @@
+{
+  "serie": "Trading en 30 segundos",
+  "symbol": "ETHUSDT",
+  "tf": "1h",
+  "scenes": [
+    {
+      "dur": 3.4,
+      "hook": "¿Qué es el *riesgo/beneficio*? ⚖️"
+    },
+    {
+      "dur": 4.4,
+      "hook": "",
+      "cap": "Compara *cuánto arriesgás* con la distancia a tu objetivo."
+    },
+    {
+      "dur": 4.4,
+      "do": "S.tf('15m')",
+      "cap": "1:2 = el objetivo está al *doble de distancia* que el stop."
+    },
+    {
+      "dur": 4.4,
+      "cap": "No asegura nada: es una forma de *ordenar* tus decisiones."
+    },
+    {
+      "dur": 4.4,
+      "do": "S.tf('1h')",
+      "cap": "Definilo *antes* de entrar, nunca en el medio."
+    },
+    {
+      "dur": 3.8,
+      "end": {
+        "title": "Seguí la serie<br>*Trading en 30 segundos*",
+        "sub": "Practicá gratis en luxcriptos.com"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Riesgo / beneficio en 30 segundos ⚖️\nEs la relación entre la distancia al stop y la distancia al objetivo. Se define antes de entrar.\n\nSerie «Trading en 30 segundos».",
+    "hashtags": [
+      "gestionderiesgo",
+      "trading",
+      "aprendetrading",
+      "analisistecnico",
+      "educacionfinanciera",
+      "traderprincipiante",
+      "criptomonedas"
+    ]
+  },
+  "id": "2026-12-29-riesgo-beneficio"
+}

@@ -1,0 +1,50 @@
+{
+  "serie": "Herramientas LUX #2",
+  "symbol": "BTCUSDT",
+  "tf": "15m",
+  "scenes": [
+    {
+      "dur": 3.4,
+      "hook": "Practicá trading<br>*sin arriesgar plata* 🎮"
+    },
+    {
+      "dur": 4.4,
+      "hook": "",
+      "cap": "El *simulador de LUX* usa precios reales."
+    },
+    {
+      "dur": 4.4,
+      "do": "S.cap('');S.click('#sim-trading-btn')",
+      "cap": "Elegís una cuenta de práctica de *5K a 100K.*"
+    },
+    {
+      "dur": 4.4,
+      "cap": "Ponés stop loss y ves *cuánto arriesgás* antes de entrar."
+    },
+    {
+      "dur": 4.4,
+      "cap": "Ideal para *probar tu plan* antes de usar dinero real."
+    },
+    {
+      "dur": 3.8,
+      "end": {
+        "title": "Probalo gratis en<br>*luxcriptos.com*",
+        "sub": "Seguinos para más herramientas"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Simulador de trading 🎮\nPrecios reales, cuentas de práctica de 5K a 100K y riesgo calculado antes de entrar.\n\nHerramientas LUX #2 · Gratis en luxcriptos.com",
+    "hashtags": [
+      "simulador",
+      "herramientasdetrading",
+      "trading",
+      "aprendetrading",
+      "analisistecnico",
+      "educacionfinanciera",
+      "traderprincipiante",
+      "criptomonedas"
+    ]
+  },
+  "id": "2027-01-12-simulador"
+}

@@ -1,0 +1,50 @@
+{
+  "serie": "Trading en 30 segundos",
+  "symbol": "BTCUSDT",
+  "tf": "1h",
+  "scenes": [
+    {
+      "dur": 3.4,
+      "hook": "Después de una pérdida,<br>*hacé esto* 🧘"
+    },
+    {
+      "dur": 4.4,
+      "hook": "",
+      "cap": "*Pausa.* No abras otra para \"recuperar\"."
+    },
+    {
+      "dur": 4.4,
+      "do": "S.tf('15m')",
+      "cap": "La operación de venganza es la que *más duele.*"
+    },
+    {
+      "dur": 4.4,
+      "cap": "Revisá: ¿seguiste tu plan? Si sí, *era parte del juego.*"
+    },
+    {
+      "dur": 4.4,
+      "do": "S.tf('1h')",
+      "cap": "Volvé cuando estés *tranquilo,* no antes."
+    },
+    {
+      "dur": 3.8,
+      "end": {
+        "title": "Seguí la serie<br>*Trading en 30 segundos*",
+        "sub": "Practicá gratis en luxcriptos.com"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Después de una pérdida 🧘\nPausa. Nada de operar para recuperar. Revisá si seguiste el plan y volvé tranquilo.\n\nSerie «Trading en 30 segundos».",
+    "hashtags": [
+      "psicologiadeltrading",
+      "trading",
+      "aprendetrading",
+      "analisistecnico",
+      "educacionfinanciera",
+      "traderprincipiante",
+      "criptomonedas"
+    ]
+  },
+  "id": "2027-01-11-pausa"
+}

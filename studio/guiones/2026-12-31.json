@@ -1,0 +1,51 @@
+{
+  "serie": "Trading en 30 segundos",
+  "symbol": "BTCUSDT",
+  "tf": "15m",
+  "scenes": [
+    {
+      "dur": 3.4,
+      "hook": "El mercado tiene<br>*horarios* ⏰"
+    },
+    {
+      "dur": 4.4,
+      "hook": "",
+      "cap": "*Asia:* suele ser la sesión más tranquila."
+    },
+    {
+      "dur": 4.4,
+      "do": "S.tf('5m')",
+      "cap": "*Londres* abre 3:00 NY (5:00 ARG): entra más volumen."
+    },
+    {
+      "dur": 4.4,
+      "do": "S.tf('15m')",
+      "cap": "*Nueva York* abre 9:30 NY (11:30 ARG) en acciones: mucho movimiento."
+    },
+    {
+      "dur": 4.4,
+      "cap": "Conocer el horario te ayuda a entender *por qué* se mueve."
+    },
+    {
+      "dur": 3.8,
+      "end": {
+        "title": "Seguí la serie<br>*Trading en 30 segundos*",
+        "sub": "Practicá gratis en luxcriptos.com"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Sesiones del mercado ⏰\nAsia, Londres (3:00 NY / 5:00 ARG) y Nueva York (9:30 NY / 11:30 ARG). Cada una tiene su ritmo.\n\nSerie «Trading en 30 segundos».",
+    "hashtags": [
+      "forex",
+      "nuevayork",
+      "trading",
+      "aprendetrading",
+      "analisistecnico",
+      "educacionfinanciera",
+      "traderprincipiante",
+      "criptomonedas"
+    ]
+  },
+  "id": "2026-12-31-sesiones"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "2026-12-24-modo-foco",
+  "serie": "Herramientas LUX #1",
+  "symbol": "ETHUSDT",
+  "tf": "1h",
+  "scenes": [
+    {
+      "dur": 3.4,
+      "hook": "Analizá desde el celu<br>*como un profesional* 📱"
+    },
+    {
+      "dur": 4.2,
+      "do": "S.hook('');LuxFocus.set(true)",
+      "cap": "*Modo foco:* solo el gráfico, sin distracciones."
+    },
+    {
+      "dur": 4.4,
+      "do": "S.cap('');S.click('#lux-tv-bar .lf-tf')",
+      "after": "S.cap('Tocás la temporalidad y *cambiás al instante.*')",
+      "afterDelay": 0.6
+    },
+    {
+      "dur": 4.6,
+      "do": "S.cap('');S.click('#lux-tv-bg');S.tf('4h');setTimeout(function(){S.click('#lux-tv-bar [data-k=pen]')},700)",
+      "after": "S.cap('Todas las *herramientas de dibujo* en un solo lugar.')",
+      "afterDelay": 1
+    },
+    {
+      "dur": 4.6,
+      "do": "S.cap('');S.click('#lux-tv-bg');setTimeout(function(){S.click('#lux-tv-bar .lf-sym')},500)",
+      "after": "S.cap('Y tu *watchlist* a un toque.')",
+      "afterDelay": 1
+    },
+    {
+      "dur": 3.8,
+      "end": {
+        "title": "Probalo gratis en<br>*luxcriptos.com*",
+        "sub": "Seguinos para más herramientas"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Tu gráfico en el celular, sin distracciones. 📱\nModo foco de LUX: temporalidades, herramientas de dibujo y watchlist a un toque.\n\nHerramientas LUX #1 · Probalo gratis en luxcriptos.com",
+    "hashtags": [
+      "trading",
+      "analisistecnico",
+      "graficos",
+      "criptomonedas",
+      "ethereum",
+      "herramientasdetrading",
+      "aprendetrading"
+    ]
+  }
+}

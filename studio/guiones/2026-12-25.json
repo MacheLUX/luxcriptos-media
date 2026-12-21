@@ -1,0 +1,50 @@
+{
+  "serie": "Trading en 30 segundos",
+  "symbol": "BTCUSDT",
+  "tf": "1h",
+  "scenes": [
+    {
+      "dur": 3.4,
+      "hook": "¿Qué te dice *una sola vela*? 🕯️"
+    },
+    {
+      "dur": 4.4,
+      "hook": "",
+      "cap": "El *cuerpo* es la distancia entre la apertura y el cierre."
+    },
+    {
+      "dur": 4.4,
+      "do": "S.tf('4h')",
+      "cap": "Las *mechas* muestran hasta dónde llegó el precio… y volvió."
+    },
+    {
+      "dur": 4.4,
+      "cap": "Mecha larga = el mercado *rechazó* ese precio."
+    },
+    {
+      "dur": 4.4,
+      "do": "S.tf('1h')",
+      "cap": "Una vela sola no alcanza: mirá *el contexto* de las anteriores."
+    },
+    {
+      "dur": 3.8,
+      "end": {
+        "title": "Seguí la serie<br>*Trading en 30 segundos*",
+        "sub": "Practicá gratis en luxcriptos.com"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Cada vela cuenta una pelea entre compradores y vendedores. 🕯️\nCuerpo = apertura → cierre. Mechas = hasta dónde llegó el precio y fue rechazado.\n\nSerie «Trading en 30 segundos».",
+    "hashtags": [
+      "velasjaponesas",
+      "trading",
+      "aprendetrading",
+      "analisistecnico",
+      "educacionfinanciera",
+      "traderprincipiante",
+      "criptomonedas"
+    ]
+  },
+  "id": "2026-12-25-velas"
+}

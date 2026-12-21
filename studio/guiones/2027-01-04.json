@@ -1,0 +1,51 @@
+{
+  "serie": "Trading en 30 segundos",
+  "symbol": "BTCUSDT",
+  "tf": "15m",
+  "scenes": [
+    {
+      "dur": 3.4,
+      "hook": "Apalancamiento:<br>*arma de doble filo* ⚠️"
+    },
+    {
+      "dur": 4.4,
+      "hook": "",
+      "cap": "Te deja abrir una posición *más grande* que tu saldo."
+    },
+    {
+      "dur": 4.4,
+      "do": "S.tf('5m')",
+      "cap": "Pero las pérdidas *también se agrandan.*"
+    },
+    {
+      "dur": 5,
+      "cap": "Más apalancamiento = el precio necesita moverse *menos* para liquidarte."
+    },
+    {
+      "dur": 4.4,
+      "do": "S.tf('15m')",
+      "cap": "Si empezás, *practicá primero* en un simulador."
+    },
+    {
+      "dur": 3.8,
+      "end": {
+        "title": "Seguí la serie<br>*Trading en 30 segundos*",
+        "sub": "Practicá gratis en luxcriptos.com"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Apalancamiento ⚠️\nAgranda la posición… y también las pérdidas. Si estás empezando, practicá primero en un simulador.\n\nSerie «Trading en 30 segundos».",
+    "hashtags": [
+      "apalancamiento",
+      "gestionderiesgo",
+      "trading",
+      "aprendetrading",
+      "analisistecnico",
+      "educacionfinanciera",
+      "traderprincipiante",
+      "criptomonedas"
+    ]
+  },
+  "id": "2027-01-04-apalancamiento"
+}

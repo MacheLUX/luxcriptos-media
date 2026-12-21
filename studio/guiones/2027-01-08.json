@@ -1,0 +1,51 @@
+{
+  "serie": "Trading en 30 segundos",
+  "symbol": "ETHUSDT",
+  "tf": "1h",
+  "scenes": [
+    {
+      "dur": 3.4,
+      "hook": "¿Qué mide el *RSI*? 🌡️"
+    },
+    {
+      "dur": 4.4,
+      "hook": "",
+      "cap": "Mide la *fuerza* de los últimos movimientos, de 0 a 100."
+    },
+    {
+      "dur": 4.4,
+      "do": "S.tf('4h')",
+      "cap": "Arriba de 70 se dice *sobrecompra*; abajo de 30, *sobreventa.*"
+    },
+    {
+      "dur": 4.4,
+      "cap": "Ojo: en tendencia fuerte puede quedarse ahí *mucho tiempo.*"
+    },
+    {
+      "dur": 4.4,
+      "do": "S.tf('1h')",
+      "cap": "Combinalo con *soportes, resistencias y tendencia.*"
+    },
+    {
+      "dur": 3.8,
+      "end": {
+        "title": "Seguí la serie<br>*Trading en 30 segundos*",
+        "sub": "Practicá gratis en luxcriptos.com"
+      }
+    }
+  ],
+  "post": {
+    "caption": "RSI 🌡️\nMide la fuerza del movimiento de 0 a 100. En tendencias fuertes puede quedarse en extremos mucho tiempo.\n\nSerie «Trading en 30 segundos».",
+    "hashtags": [
+      "rsi",
+      "indicadores",
+      "trading",
+      "aprendetrading",
+      "analisistecnico",
+      "educacionfinanciera",
+      "traderprincipiante",
+      "criptomonedas"
+    ]
+  },
+  "id": "2027-01-08-rsi"
+}
