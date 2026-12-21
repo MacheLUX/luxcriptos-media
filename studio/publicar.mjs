@@ -52,7 +52,8 @@ async function instagram() {
   const sha = execSync("git rev-parse HEAD").toString().trim();
   const repo = E.GITHUB_REPOSITORY || "MacheLUX/luxcriptos-media";
   const url = `https://cdn.jsdelivr.net/gh/${repo}@${sha}/${mp4.replace(/\\/g, "/")}`;
-  const G = "https://graph.facebook.com/v21.0/";
+  // Token de "Instagram con inicio de sesión de Instagram" (empieza con IG) → graph.instagram.com; si no, Facebook.
+  const G = (E.IG_TOKEN.startsWith("IG") ? "https://graph.instagram.com" : "https://graph.facebook.com") + "/v21.0/";
   const c = await (await fetch(G + E.IG_USER_ID + "/media", {
     method: "POST", headers: { "Content-Type": "application/x-www-form-urlencoded" },
     body: new URLSearchParams({ media_type: "REELS", video_url: url, caption: txt, share_to_feed: "true", access_token: E.IG_TOKEN }),
