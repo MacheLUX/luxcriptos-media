@@ -4,16 +4,56 @@
   "symbol": "BTCUSDT",
   "tf": "15m",
   "scenes": [
-    { "dur": 3.2, "hook": "El error *#1* del que empieza en trading 👇" },
-    { "dur": 3.8, "hook": "", "cap": "Entrar a una operación *sin saber cuánto podés perder.*" },
-    { "dur": 4.6, "do": "S.cap('');S.click('#sim-trading-btn')", "cap": "El *STOP LOSS* es el precio donde aceptás que te equivocaste." },
-    { "dur": 4.6, "do": "S.click('[data-slpct=\"0.5\"]')", "after": "S.hl('#simv2-sl')", "cap": "Lo ponés *ANTES* de entrar. Nunca después." },
-    { "dur": 4.8, "do": "S.hl('#simv2-sum .loss')", "cap": "Así sabés *exacto* cuánto arriesgás. Sin sorpresas." },
-    { "dur": 4.2, "do": "S.hl('')", "cap": "Practicalo sin arriesgar plata en el *simulador de LUX*." },
-    { "dur": 3.8, "end": { "title": "Seguí la serie<br>*Trading en 30 segundos*", "sub": "Practicá gratis en luxcriptos.com" } }
+    {
+      "dur": 3.2,
+      "hook": "El error *#1* del que empieza en trading 👇"
+    },
+    {
+      "dur": 3.8,
+      "hook": "",
+      "cap": "Entrar a una operación *sin saber cuánto podés perder.*"
+    },
+    {
+      "dur": 4.6,
+      "do": "S.cap('');S.click('#sim-trading-btn')",
+      "cap": "El *STOP LOSS* es el precio donde aceptás que te equivocaste."
+    },
+    {
+      "dur": 4.6,
+      "do": "S.click('[data-slpct=\"0.5\"]')",
+      "after": "S.hl('#simv2-sl')",
+      "cap": "Lo ponés *ANTES* de entrar. Nunca después."
+    },
+    {
+      "dur": 4.8,
+      "do": "S.hl('#simv2-sum .loss')",
+      "cap": "Arriesgás solo el *1% de tu cuenta.* Sabés exacto cuánto, sin sorpresas."
+    },
+    {
+      "dur": 4.2,
+      "do": "S.hl('')",
+      "cap": "Practicalo sin arriesgar plata en el *simulador de LUX*."
+    },
+    {
+      "dur": 3.8,
+      "end": {
+        "title": "Seguí la serie<br>*Trading en 30 segundos*",
+        "sub": "Practicá gratis en luxcriptos.com"
+      }
+    }
   ],
   "post": {
     "caption": "El error #1 del que empieza: entrar sin stop loss. 🛑\nEl stop loss es tu límite: lo definís ANTES de entrar y sabés exactamente cuánto arriesgás.\n\nSerie «Trading en 30 segundos» #1 · Seguinos para la parte 2.",
-    "hashtags": ["trading", "aprendetrading", "stoploss", "gestionderiesgo", "analisistecnico", "bitcoin", "criptomonedas", "educacionfinanciera", "traderprincipiante"]
+    "hashtags": [
+      "trading",
+      "aprendetrading",
+      "stoploss",
+      "gestionderiesgo",
+      "analisistecnico",
+      "bitcoin",
+      "criptomonedas",
+      "educacionfinanciera",
+      "traderprincipiante"
+    ]
   }
 }

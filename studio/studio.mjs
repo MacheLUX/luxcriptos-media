@@ -103,7 +103,10 @@ const OVERLAY = String.raw`(function(){
     end: function(o){ o=o||{}; S.hook(''); S.cap(''); S.hl(''); var e=$('st-end'); e.innerHTML='<img src="/static/assets/images/lux-256.jpg" alt=""><b>'+fmt(o.title||'Seguí a *LUX CRIPTOS*<br>para aprender más')+'</b><p>'+fmt(o.sub||'Practicá gratis en luxcriptos.com')+'</p><small>Contenido educativo. No es asesoramiento financiero. Operar conlleva riesgo.</small>'; e.classList.add('on'); },
     sym: function(s){ try{ chartStore.setSymbol(s); }catch(_){} },
     tf: function(t){ try{ chartStore.setTimeframe(t); }catch(_){} },
-    click: function(sel){ var e=document.querySelector(sel); if(e){ e.click(); return true; } return false; }
+    click: function(sel){ var e=document.querySelector(sel); if(e){ e.click(); return true; } return false; },
+    // Cuenta de práctica chica en el video (por defecto 5K): montos chicos en pantalla. Solo en esta grabación,
+    // no se guarda (la sesión es de solo lectura).
+    cuenta: function(v){ try{ var t=chartStore.state.trading; (t.positions||[]).length=0; (t.pendingOrders||[]).length=0; (t.history||[]).length=0; t.initialBalance=v; t.balance=v; chartStore.notify({trading:t}); }catch(_){} }
   };
 })()`;
 
@@ -145,6 +148,7 @@ const OVERLAY = String.raw`(function(){
   await ev(OVERLAY);
   if (G.symbol) await ev(`S.sym(${JSON.stringify(G.symbol)})`);
   if (G.tf) await ev(`S.tf(${JSON.stringify(G.tf)})`);
+  await ev(`S.cuenta(${Number(G.cuenta) || 5000})`);
   if (G.setup) await ev(G.setup);
   await sleep(3500);
 
