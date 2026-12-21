@@ -65,7 +65,7 @@ const OVERLAY = String.raw`(function(){
   css.textContent = [
     '#lux-demo-banner,.lux-demo-banner,#lux-demo-stats-panel,#lux-demo-trading-locked,#lux-install-app,.lux-install-trigger,[class*="toast"],#lux-theme-toggle{display:none!important}',
     /* Trading real: sin botones flotantes ni herramientas de admin en el video */
-    '#lux-fab,#lux-ia-btn,#chat-widget-container,#chat-toggle-btn,.lux-chat-fab,#lux-enable-notifications,.lux-enable-notifications,.lux-help-button,.lux-admin-access,[data-admin-only],.lux-admin-only{display:none!important}',
+    '#lux-bot-mt5-status,#lux-fab,#lux-ia-btn,#chat-widget-container,#chat-toggle-btn,.lux-chat-fab,#lux-enable-notifications,.lux-enable-notifications,.lux-help-button,.lux-admin-access,[data-admin-only],.lux-admin-only{display:none!important}',
     /* Regla de contenido: en los videos no se muestran ganancias (ni hipotéticas) ni resultados. */
     '.simv2-sum .win,[data-sim-total],[data-sim-open]{display:none!important}',
     '#st-layer{position:fixed;inset:0;z-index:2147483600;pointer-events:none;font-family:Inter,"Segoe UI",Roboto,Arial,sans-serif}',
