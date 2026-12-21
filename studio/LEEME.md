@@ -17,6 +17,10 @@ Todo es educativo. No se muestran ganancias ni resultados, no hay promesas ni "c
 - Para probar sin publicar: Actions → *LUX video diario* → *Run workflow*, con la fecha y "publicar" sin tildar.
 
 ## Conectar las cuentas (una sola vez)
+**LUX (Trading real en vez de /probar)**
+Cargá la misma clave en dos lugares: en Render como variable de entorno `LUX_STUDIO_TOKEN` y en GitHub Secrets como `LUX_STUDIO_TOKEN`.
+Con esa clave, el grabador abre una sesión de **1 hora y solo lectura** en la cuenta de `LUX_STUDIO_EMAIL` (por defecto la del dueño). No puede operar, retirar, entrar a Admin ni enviar nada. Para cortarla, borrá la variable en Render.
+
 El repo es **público**: las claves van solo en **Settings → Secrets and variables → Actions**, nunca en un archivo.
 
 **YouTube**

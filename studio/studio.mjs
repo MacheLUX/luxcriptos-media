@@ -19,7 +19,10 @@ if (!guionPath) { console.log("uso: node studio.mjs <guion.json> [salida]"); pro
 const G = JSON.parse(fs.readFileSync(guionPath, "utf8"));
 const OUT = path.resolve(outArg || path.join(path.dirname(guionPath), "..", "salida"));
 fs.mkdirSync(OUT, { recursive: true });
-const URL = process.env.LUX_URL || "https://www.luxcriptos.com/probar";
+// Con LUX_STUDIO_TOKEN graba el Trading REAL (sesión de grabación de 1 h, solo lectura); sin él, la demo /probar.
+const BASE = (process.env.LUX_BASE || "https://www.luxcriptos.com").replace(/\/$/, "");
+const TOKEN = process.env.LUX_STUDIO_TOKEN || "";
+const URL = process.env.LUX_URL || (TOKEN ? BASE + "/trading" : BASE + "/probar");
 const CHROME = process.env.CHROME || (process.platform === "win32"
   ? "C:/Program Files/Google/Chrome/Application/chrome.exe"
   : (["google-chrome", "google-chrome-stable", "chromium-browser", "chromium"].find((b) => spawnSync("which", [b]).status === 0) || "google-chrome"));
@@ -61,6 +64,8 @@ const OVERLAY = String.raw`(function(){
   var css = document.createElement('style');
   css.textContent = [
     '#lux-demo-banner,.lux-demo-banner,#lux-demo-stats-panel,#lux-demo-trading-locked,#lux-install-app,.lux-install-trigger,[class*="toast"],#lux-theme-toggle{display:none!important}',
+    /* Trading real: nada privado ni botones flotantes en el video */
+    '#lux-fab,#lux-ia-btn,#chat-widget-container,#chat-toggle-btn,.lux-chat-fab,#lux-enable-notifications,.lux-enable-notifications,.lux-help-button,.lux-admin-access,[data-admin-only],.lux-admin-only{display:none!important}',
     /* Regla de contenido: en los videos no se muestran ganancias (ni hipotéticas) ni resultados. */
     '.simv2-sum .win,[data-sim-total],[data-sim-open]{display:none!important}',
     '#st-layer{position:fixed;inset:0;z-index:2147483600;pointer-events:none;font-family:Inter,"Segoe UI",Roboto,Arial,sans-serif}',
@@ -114,7 +119,18 @@ const OVERLAY = String.raw`(function(){
   // Tema oscuro y simulador visible (la demo pública lo oculta).
   await send("Page.addScriptToEvaluateOnNewDocument", { source:
     "try{localStorage.setItem('lux-theme','" + (G.theme || "dark") + "')}catch(_){};" +
-    "Object.defineProperty(window,'LUX_DEMO_MODE',{get:function(){return false},set:function(){},configurable:false});" });
+    "Object.defineProperty(window,'LUX_DEMO_MODE',{get:function(){return false},set:function(){},configurable:false});" +
+    // En la cuenta real no se muestra nada de admin (ejemplos del bot, VIP 2 manual, etc.)
+    "Object.defineProperty(window,'LUX_IS_ADMIN',{get:function(){return false},set:function(){},configurable:false});" });
+  if (TOKEN) {
+    const r = await fetch(BASE + "/api/studio/sesion", { method: "POST", headers: { "X-Studio-Token": TOKEN } });
+    const ck = (r.headers.getSetCookie ? r.headers.getSetCookie() : [r.headers.get("set-cookie") || ""]).find((c) => /=/.test(c));
+    if (!r.ok || !ck) throw new Error("No se pudo abrir la sesión de grabación (" + r.status + ")");
+    const [nv] = ck.split(";"), i = nv.indexOf("=");
+    await send("Network.enable");
+    await send("Network.setCookie", { name: nv.slice(0, i).trim(), value: nv.slice(i + 1).trim(), url: BASE + "/", secure: BASE.startsWith("https"), httpOnly: true });
+    console.log("· sesión de grabación abierta (solo lectura, 1 h)");
+  }
   await send("Emulation.setDeviceMetricsOverride", { width: VW, height: VH, deviceScaleFactor: DPR, mobile: true, screenOrientation: { type: "portraitPrimary", angle: 0 } });
   await send("Emulation.setTouchEmulationEnabled", { enabled: true, maxTouchPoints: 5 });
   await send("Emulation.setUserAgentOverride", { userAgent: "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1" });

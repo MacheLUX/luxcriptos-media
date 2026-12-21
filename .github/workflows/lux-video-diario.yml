@@ -50,6 +50,9 @@ jobs:
 
       - name: Grabar el video
         if: env.SIN_GUION != '1'
+        env:
+          # Con esta clave graba el Trading REAL de LUX (sesión de 1 h, solo lectura); sin ella, /probar.
+          LUX_STUDIO_TOKEN: ${{ secrets.LUX_STUDIO_TOKEN }}
         run: |
           node studio/studio.mjs "studio/guiones/$FECHA.json" "videos/$FECHA"
           ls -la "videos/$FECHA"
