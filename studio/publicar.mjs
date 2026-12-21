@@ -5,6 +5,8 @@
 // Claves (GitHub → Settings → Secrets and variables → Actions). Si falta alguna, esa red se saltea:
 //   YouTube:   YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN
 //   Instagram: IG_USER_ID, IG_TOKEN   (cuenta profesional conectada a una página de Facebook)
+//   TikTok:    TT_CLIENT_KEY, TT_CLIENT_SECRET, TT_REFRESH_TOKEN (+ GH_SECRETS_TOKEN opcional para renovarlo)
+// SOLO=tiktok (o youtube,instagram) publica solo en esas redes (para pruebas).
 // El repo es PÚBLICO: las claves van SOLO en Secrets, nunca en archivos.
 import fs from "node:fs";
 import path from "node:path";
@@ -74,11 +76,55 @@ async function instagram() {
   anotar("instagram", "reel", p.id);
 }
 
+// TikTok (Content Posting API): mientras la app no esté auditada, el video llega como BORRADOR a la bandeja
+// de @lux.criptos y se publica desde el celular con un toque (el texto está en el .txt / publicados.txt).
+async function tiktok() {
+  if (!E.TT_CLIENT_KEY || !E.TT_CLIENT_SECRET || !E.TT_REFRESH_TOKEN) { console.log("· TikTok: sin claves, se saltea"); return; }
+  const tk = await (await fetch("https://open.tiktokapis.com/v2/oauth/token/", {
+    method: "POST", headers: { "Content-Type": "application/x-www-form-urlencoded" },
+    body: new URLSearchParams({ client_key: E.TT_CLIENT_KEY, client_secret: E.TT_CLIENT_SECRET, grant_type: "refresh_token", refresh_token: E.TT_REFRESH_TOKEN }),
+  })).json();
+  if (!tk.access_token) throw new Error("TikTok token: " + (tk.error_description || tk.error || "sin token"));
+  if (tk.refresh_token && tk.refresh_token !== E.TT_REFRESH_TOKEN) {
+    // TikTok rotó la autorización: se guarda la nueva si el workflow tiene permiso para tocar secrets.
+    if (E.GH_SECRETS_TOKEN) {
+      execSync(`gh secret set TT_REFRESH_TOKEN --repo ${E.GITHUB_REPOSITORY || "MacheLUX/luxcriptos-media"}`,
+        { input: tk.refresh_token, env: { ...process.env, GH_TOKEN: E.GH_SECRETS_TOKEN }, stdio: ["pipe", "ignore", "inherit"] });
+      console.log("· TikTok: autorización renovada y guardada");
+    } else console.log("⚠ TikTok cambió la autorización (refresh token) y no hay GH_SECRETS_TOKEN para guardarla");
+  }
+  const bytes = fs.readFileSync(mp4);
+  const ini = await (await fetch("https://open.tiktokapis.com/v2/post/publish/inbox/video/init/", {
+    method: "POST", headers: { Authorization: "Bearer " + tk.access_token, "Content-Type": "application/json; charset=UTF-8" },
+    body: JSON.stringify({ source_info: { source: "FILE_UPLOAD", video_size: bytes.length, chunk_size: bytes.length, total_chunk_count: 1 } }),
+  })).json();
+  const d = ini.data || {};
+  if (!d.upload_url) throw new Error("TikTok inicio: " + JSON.stringify(ini.error || ini).slice(0, 300));
+  const up = await fetch(d.upload_url, {
+    method: "PUT",
+    headers: { "Content-Type": "video/mp4", "Content-Length": String(bytes.length), "Content-Range": `bytes 0-${bytes.length - 1}/${bytes.length}` },
+    body: bytes,
+  });
+  if (!up.ok) throw new Error("TikTok subida: " + up.status + " " + (await up.text()).slice(0, 200));
+  let estado = "";
+  for (let i = 0; i < 30; i++) {
+    await new Promise((r) => setTimeout(r, 6000));
+    const s = await (await fetch("https://open.tiktokapis.com/v2/post/publish/status/fetch/", {
+      method: "POST", headers: { Authorization: "Bearer " + tk.access_token, "Content-Type": "application/json; charset=UTF-8" },
+      body: JSON.stringify({ publish_id: d.publish_id }),
+    })).json();
+    estado = (s.data && s.data.status) || "";
+    if (estado === "SEND_TO_USER_INBOX" || estado === "PUBLISH_COMPLETE") break;
+    if (estado === "FAILED") throw new Error("TikTok procesando: " + (s.data.fail_reason || "falló"));
+  }
+  console.log("✓ TikTok: borrador enviado a la bandeja de @lux.criptos (" + (estado || "procesando") + ")");
+  anotar("tiktok", "borrador", d.publish_id);
+}
+
 let fallos = 0;
-for (const [nombre, fn] of [["YouTube", youtube], ["Instagram", instagram]]) {
+for (const [nombre, fn] of [["YouTube", youtube], ["Instagram", instagram], ["TikTok", tiktok]]) {
+  if (E.SOLO && !E.SOLO.split(",").includes(nombre.toLowerCase())) continue;
   try { await fn(); } catch (e) { fallos++; console.log("✗ " + nombre + ":", e.message); anotar(nombre.toLowerCase(), "error", "fallo"); }
 }
-// TikTok: hasta que aprueben la app, se sube a mano (el video y el texto quedan en esta carpeta).
-anotar("tiktok", "video", "manual (cuenta @lux.criptos)");
 fs.appendFileSync("publicados.txt", log.join("\n") + "\n");
 process.exit(fallos ? 2 : 0);

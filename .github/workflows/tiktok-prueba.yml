@@ -1,0 +1,25 @@
+name: TikTok (borrador de prueba)
+
+on:
+  workflow_dispatch:
+    inputs:
+      video:
+        description: "Ruta del video en el repo (ej. videos/2026-12-22/2026-12-22-stop-loss.mp4)"
+        required: true
+
+jobs:
+  tiktok:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Enviar borrador a TikTok
+        env:
+          SOLO: tiktok
+          TT_CLIENT_KEY: ${{ secrets.TT_CLIENT_KEY }}
+          TT_CLIENT_SECRET: ${{ secrets.TT_CLIENT_SECRET }}
+          TT_REFRESH_TOKEN: ${{ secrets.TT_REFRESH_TOKEN }}
+          GH_SECRETS_TOKEN: ${{ secrets.GH_SECRETS_TOKEN }}
+        run: node studio/publicar.mjs "${{ inputs.video }}"

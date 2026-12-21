@@ -1,7 +1,7 @@
 # LUX STUDIO · un video educativo por día, con la PC apagada.
 # 11:00 NY (13:00 ARG): graba luxcriptos.com/probar, arma el video, lo guarda en videos/AAAA-MM-DD/
 # y lo publica en YouTube Shorts e Instagram Reels si están las claves en Secrets.
-# TikTok queda para subir a mano (video y texto en la misma carpeta) hasta que aprueben la app.
+# TikTok: llega como borrador a la bandeja de @lux.criptos (se publica con un toque) hasta que aprueben la app.
 name: LUX video diario
 
 on:
@@ -75,6 +75,10 @@ jobs:
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          TT_CLIENT_KEY: ${{ secrets.TT_CLIENT_KEY }}
+          TT_CLIENT_SECRET: ${{ secrets.TT_CLIENT_SECRET }}
+          TT_REFRESH_TOKEN: ${{ secrets.TT_REFRESH_TOKEN }}
+          GH_SECRETS_TOKEN: ${{ secrets.GH_SECRETS_TOKEN }}
         run: |
           set +e
           node studio/publicar.mjs videos/$FECHA/*.mp4
