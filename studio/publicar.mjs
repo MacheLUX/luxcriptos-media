@@ -74,6 +74,28 @@ async function instagram() {
   if (!p.id) throw new Error("Instagram publicar: " + JSON.stringify(p).slice(0, 300));
   console.log("✓ Instagram Reel:", p.id);
   anotar("instagram", "reel", p.id);
+
+  // Historia del día con el mismo video (la API no permite encuestas ni stickers: esas se hacen a mano).
+  try {
+    const h = await (await fetch(G + E.IG_USER_ID + "/media", {
+      method: "POST", headers: { "Content-Type": "application/x-www-form-urlencoded" },
+      body: new URLSearchParams({ media_type: "STORIES", video_url: url, access_token: E.IG_TOKEN }),
+    })).json();
+    if (!h.id) throw new Error(JSON.stringify(h.error || h).slice(0, 200));
+    for (let i = 0; i < 40; i++) {
+      await new Promise((r) => setTimeout(r, 9000));
+      const s = await (await fetch(`${G}${h.id}?fields=status_code&access_token=${encodeURIComponent(E.IG_TOKEN)}`)).json();
+      if (s.status_code === "FINISHED") break;
+      if (s.status_code === "ERROR") throw new Error("procesando");
+    }
+    const hp = await (await fetch(G + E.IG_USER_ID + "/media_publish", {
+      method: "POST", headers: { "Content-Type": "application/x-www-form-urlencoded" },
+      body: new URLSearchParams({ creation_id: h.id, access_token: E.IG_TOKEN }),
+    })).json();
+    if (!hp.id) throw new Error(JSON.stringify(hp.error || hp).slice(0, 200));
+    console.log("✓ Instagram Historia:", hp.id);
+    anotar("instagram", "historia", hp.id);
+  } catch (e) { console.log("✗ Instagram Historia:", e.message); anotar("instagram", "historia-error", "fallo"); }
 }
 
 // TikTok (Content Posting API): mientras la app no esté auditada, el video llega como BORRADOR a la bandeja

@@ -1,0 +1,47 @@
+# Cuando se agregan o cambian guiones, los graba de prueba (sin publicar ni guardar el video)
+# para detectar errores antes del día en que salen. Si falla, el run queda en rojo.
+name: Validar guiones
+
+on:
+  push:
+    paths:
+      - "studio/guiones/*.json"
+  workflow_dispatch:
+
+jobs:
+  validar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Instalar ffmpeg y emojis
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-noto-color-emoji >/dev/null
+      - name: Grabar guiones nuevos o cambiados
+        env:
+          LUX_STUDIO_TOKEN: ${{ secrets.LUX_STUDIO_TOKEN }}
+        run: |
+          if [ "${{ github.event_name }}" = "push" ] && git rev-parse -q --verify HEAD~1 >/dev/null; then
+            LISTA=$(git diff --name-only --diff-filter=AM HEAD~1 HEAD -- 'studio/guiones/*.json')
+          else
+            LISTA=$(ls studio/guiones/*.json)
+          fi
+          LISTA=$(echo "$LISTA" | head -n 6)   # como mucho 6 por corrida
+          [ -z "$LISTA" ] && { echo "Nada para validar"; exit 0; }
+          MAL=0
+          for G in $LISTA; do
+            echo "::group::$G"
+            if node -e "JSON.parse(require('fs').readFileSync('$G','utf8'))" && node studio/studio.mjs "$G" "/tmp/val/$(basename $G .json)" && ls /tmp/val/$(basename $G .json)/*.mp4 >/dev/null 2>&1; then
+              echo "✓ $G"
+            else
+              echo "::error file=$G::El guion no se pudo grabar"; MAL=1
+            fi
+            echo "::endgroup::"
+          done
+          exit $MAL
