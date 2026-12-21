@@ -1,0 +1,38 @@
+name: Historia de Instagram (manual)
+
+on:
+  workflow_dispatch:
+    inputs:
+      video:
+        description: "Ruta del video en el repo (ej. videos/2026-12-22/2026-12-22-stop-loss.mp4)"
+        required: true
+
+jobs:
+  historia:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Publicar historia
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          VIDEO: ${{ inputs.video }}
+        run: |
+          node --input-type=module -e '
+          const E = process.env;
+          const G = "https://graph.facebook.com/v21.0/";
+          const url = `https://cdn.jsdelivr.net/gh/${process.env.GITHUB_REPOSITORY}@${process.env.GITHUB_SHA}/${E.VIDEO}`;
+          console.log("Video:", url);
+          const post = async (p, b) => (await fetch(G + p, { method: "POST", body: new URLSearchParams({ ...b, access_token: E.IG_TOKEN }) })).json();
+          const c = await post(E.IG_USER_ID + "/media", { media_type: "STORIES", video_url: url });
+          if (!c.id) { console.log("Error al crear:", JSON.stringify(c.error || c)); process.exit(1); }
+          for (let i = 0; i < 40; i++) {
+            await new Promise((r) => setTimeout(r, 10000));
+            const s = await (await fetch(`${G}${c.id}?fields=status_code,status&access_token=${encodeURIComponent(E.IG_TOKEN)}`)).json();
+            console.log("Estado:", s.status_code);
+            if (s.status_code === "FINISHED") break;
+            if (s.status_code === "ERROR") { console.log(JSON.stringify(s)); process.exit(1); }
+          }
+          const p = await post(E.IG_USER_ID + "/media_publish", { creation_id: c.id });
+          if (!p.id) { console.log("Error al publicar:", JSON.stringify(p.error || p)); process.exit(1); }
+          console.log("Historia publicada, id", p.id);
+          '
