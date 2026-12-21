@@ -1,11 +1,15 @@
 # Junta las estadísticas de YouTube, Instagram y TikTok todos los días a las 03:00 UTC (22:00 NY / 00:00 ARG)
-# y las deja como artefacto "estadisticas" (7 días) para el registro diario y el informe semanal.
+# y las guarda en estadisticas/AAAA-MM-DD.json (solo números públicos de las cuentas) para el registro
+# diario y el informe semanal que arma el agente de marketing.
 name: Estadisticas
 
 on:
   schedule:
     - cron: "0 3 * * *"
   workflow_dispatch:
+
+permissions:
+  contents: write
 
 jobs:
   stats:
@@ -31,3 +35,12 @@ jobs:
           name: estadisticas
           path: estadisticas.json
           retention-days: 7
+      - name: Guardar en el repo
+        run: |
+          mkdir -p estadisticas
+          F=$(date -u +%Y-%m-%d)
+          cp estadisticas.json "estadisticas/$F.json"
+          git config user.name "LUX STUDIO"
+          git config user.email "lux-studio@users.noreply.github.com"
+          git add estadisticas
+          git commit -q -m "Estadisticas $F" && git pull -q --rebase && git push -q || echo "sin cambios"
