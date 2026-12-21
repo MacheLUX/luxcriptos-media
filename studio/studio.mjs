@@ -64,7 +64,7 @@ const OVERLAY = String.raw`(function(){
   var css = document.createElement('style');
   css.textContent = [
     '#lux-demo-banner,.lux-demo-banner,#lux-demo-stats-panel,#lux-demo-trading-locked,#lux-install-app,.lux-install-trigger,[class*="toast"],#lux-theme-toggle{display:none!important}',
-    /* Trading real: nada privado ni botones flotantes en el video */
+    /* Trading real: sin botones flotantes ni herramientas de admin en el video */
     '#lux-fab,#lux-ia-btn,#chat-widget-container,#chat-toggle-btn,.lux-chat-fab,#lux-enable-notifications,.lux-enable-notifications,.lux-help-button,.lux-admin-access,[data-admin-only],.lux-admin-only{display:none!important}',
     /* Regla de contenido: en los videos no se muestran ganancias (ni hipotéticas) ni resultados. */
     '.simv2-sum .win,[data-sim-total],[data-sim-open]{display:none!important}',
@@ -121,7 +121,12 @@ const OVERLAY = String.raw`(function(){
     "try{localStorage.setItem('lux-theme','" + (G.theme || "dark") + "')}catch(_){};" +
     "Object.defineProperty(window,'LUX_DEMO_MODE',{get:function(){return false},set:function(){},configurable:false});" +
     // En la cuenta real no se muestra nada de admin (ejemplos del bot, VIP 2 manual, etc.)
-    "Object.defineProperty(window,'LUX_IS_ADMIN',{get:function(){return false},set:function(){},configurable:false});" });
+    "Object.defineProperty(window,'LUX_IS_ADMIN',{get:function(){return false},set:function(){},configurable:false});" +
+    // GitHub graba desde EE.UU. y Binance bloquea a EE.UU.: se usan sus espejos oficiales de datos públicos.
+    "(function(){var R=function(u){return typeof u==='string'?u.replace('https://api.binance.com','https://data-api.binance.vision').replace(/wss:\\/\\/stream\\.binance\\.com(:9443)?/,'wss://data-stream.binance.vision'):u};" +
+    "var F=window.fetch;window.fetch=function(i,o){if(typeof i==='string')i=R(i);else if(i&&i.url&&/binance\\.com/.test(i.url))i=new Request(R(i.url),i);return F.call(this,i,o)};" +
+    "var X=XMLHttpRequest.prototype.open;XMLHttpRequest.prototype.open=function(m,u){arguments[1]=R(String(u));return X.apply(this,arguments)};" +
+    "var W=window.WebSocket;var N=function(u,p){return p===undefined?new W(R(String(u))):new W(R(String(u)),p)};N.prototype=W.prototype;['CONNECTING','OPEN','CLOSING','CLOSED'].forEach(function(k){N[k]=W[k]});window.WebSocket=N;})();" });
   if (TOKEN) {
     const r = await fetch(BASE + "/api/studio/sesion", { method: "POST", headers: { "X-Studio-Token": TOKEN } });
     const ck = (r.headers.getSetCookie ? r.headers.getSetCookie() : [r.headers.get("set-cookie") || ""]).find((c) => /=/.test(c));
