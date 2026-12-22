@@ -8,3 +8,7 @@
 2026-12-18	instagram	historia	apertura de Nueva York 9:30	posts/2026-12-18/historia.jpg	18384251581242458
 2026-12-17	tiktok	video	LUX IA marca Fibonacci (cuenta @lux.criptos)	sin_archivo	manual
 2026-12-18	tiktok	video	LUX IA marca soportes y resistencias (cuenta @lux.criptos)	videos/lux_ia_soportes.mp4	sin_id
+2026-12-22	youtube	short	El error 1 del que empieza: entrar sin stop loss. 🛑	videos/2026-12-22/2026-12-22-stop-loss.mp4	6SOO0LWkMM0
+2026-12-22	instagram	reel	El error 1 del que empieza: entrar sin stop loss. 🛑	videos/2026-12-22/2026-12-22-stop-loss.mp4	18447600193181544
+2026-12-22	instagram	historia	El error 1 del que empieza: entrar sin stop loss. 🛑	videos/2026-12-22/2026-12-22-stop-loss.mp4	17996767319856255
+2026-12-22	tiktok	error	El error 1 del que empieza: entrar sin stop loss. 🛑	videos/2026-12-22/2026-12-22-stop-loss.mp4	fallo
