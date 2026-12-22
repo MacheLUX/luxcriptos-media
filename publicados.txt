@@ -12,3 +12,4 @@
 2026-12-22	instagram	reel	El error 1 del que empieza: entrar sin stop loss. 🛑	videos/2026-12-22/2026-12-22-stop-loss.mp4	18447600193181544
 2026-12-22	instagram	historia	El error 1 del que empieza: entrar sin stop loss. 🛑	videos/2026-12-22/2026-12-22-stop-loss.mp4	17996767319856255
 2026-12-22	tiktok	error	El error 1 del que empieza: entrar sin stop loss. 🛑	videos/2026-12-22/2026-12-22-stop-loss.mp4	fallo
+2026-12-22	tiktok	borrador	El error 1 del que empieza: entrar sin stop loss. 🛑	videos/2026-12-22/2026-12-22-stop-loss.mp4	bandeja (reintento manual)
