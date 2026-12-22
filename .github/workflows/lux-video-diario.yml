@@ -6,7 +6,11 @@ name: LUX video diario
 
 on:
   schedule:
-    - cron: "0 16 * * *"   # 16:00 UTC = 11:00 NY (13:00 ARG) en horario de invierno
+    # GitHub atrasa (y a veces saltea) los horarios "en punto". Por eso: uno principal a las 12:37 ARG
+    # (sale publicado cerca de las 13:00 ARG) y dos de respaldo. Si ya se publicó ese día, los respaldos no hacen nada.
+    - cron: "37 15 * * *"  # 15:37 UTC = 10:37 NY (12:37 ARG)
+    - cron: "13 17 * * *"  # respaldo 14:13 ARG
+    - cron: "43 19 * * *"  # respaldo 16:43 ARG
   workflow_dispatch:
     inputs:
       fecha:
@@ -43,7 +47,10 @@ jobs:
           F="${{ github.event.inputs.fecha }}"
           [ -z "$F" ] && F=$(TZ=America/New_York date +%F)
           echo "FECHA=$F" >> "$GITHUB_ENV"
-          if [ ! -f "studio/guiones/$F.json" ]; then
+          if grep -q "videos/$F/" publicados.txt 2>/dev/null; then
+            echo "Ya se publicó el video de $F: no se repite."
+            echo "SIN_GUION=1" >> "$GITHUB_ENV"
+          elif [ ! -f "studio/guiones/$F.json" ]; then
             echo "::warning::No hay guion para $F (studio/guiones/$F.json). Cargá más con: node studio/calendario.mjs <fecha>"
             echo "SIN_GUION=1" >> "$GITHUB_ENV"
           fi
