@@ -21,7 +21,7 @@ async function youtube() {
   if (tk.refresh_token && tk.refresh_token !== E.TT_REFRESH_TOKEN) {
     if (E.GH_SECRETS_TOKEN) {
       execSync(`gh secret set TT_REFRESH_TOKEN --repo ${E.GITHUB_REPOSITORY || "MacheLUX/luxcriptos-media"}`,
-        { input: tk.refresh_token, env: { ...process.env, GH_TOKEN: E.GH_SECRETS_TOKEN }, stdio: ["pipe", "ignore", "inherit"] });
+        { input: tk.refresh_token, env: { ...process.env, GH_TOKEN: E.GH_SECRETS_TOKEN.trim() }, stdio: ["pipe", "ignore", "inherit"] });
       E.TT_REFRESH_TOKEN = tk.refresh_token;
     } else out.errores.push("tiktok: la autorización cambió y no hay GH_SECRETS_TOKEN para guardarla");
   }

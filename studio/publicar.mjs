@@ -111,7 +111,7 @@ async function tiktok() {
     // TikTok rotó la autorización: se guarda la nueva si el workflow tiene permiso para tocar secrets.
     if (E.GH_SECRETS_TOKEN) {
       execSync(`gh secret set TT_REFRESH_TOKEN --repo ${E.GITHUB_REPOSITORY || "MacheLUX/luxcriptos-media"}`,
-        { input: tk.refresh_token, env: { ...process.env, GH_TOKEN: E.GH_SECRETS_TOKEN }, stdio: ["pipe", "ignore", "inherit"] });
+        { input: tk.refresh_token, env: { ...process.env, GH_TOKEN: E.GH_SECRETS_TOKEN.trim() }, stdio: ["pipe", "ignore", "inherit"] });
       console.log("· TikTok: autorización renovada y guardada");
     } else console.log("⚠ TikTok cambió la autorización (refresh token) y no hay GH_SECRETS_TOKEN para guardarla");
   }
