@@ -1,0 +1,88 @@
+# LUX STUDIO · vigilante. Revisa que el video del día haya salido en YouTube, Instagram y TikTok,
+# reintenta lo que falló y, si no se puede arreglar solo, abre un aviso (issue) que le llega al dueño por mail
+# y a la app de GitHub. Cuando todo vuelve a estar bien, cierra el aviso solo.
+name: LUX vigilante
+
+on:
+  schedule:
+    - cron: "17 21 * * *"  # 16:17 NY (18:17 ARG), después de los respaldos del video diario
+    - cron: "7 1 * * *"    # 20:07 NY (22:07 ARG), segunda pasada
+  workflow_dispatch:
+    inputs:
+      fecha:
+        description: "Fecha a revisar (AAAA-MM-DD). Vacío = hoy en Nueva York"
+        required: false
+
+permissions:
+  contents: write
+  issues: write
+  actions: write
+
+concurrency: lux-video-diario
+
+jobs:
+  vigilar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      GH_TOKEN: ${{ github.token }}
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+      IG_USER_ID: ${{ secrets.IG_USER_ID }}
+      IG_TOKEN: ${{ secrets.IG_TOKEN }}
+      TT_CLIENT_KEY: ${{ secrets.TT_CLIENT_KEY }}
+      TT_CLIENT_SECRET: ${{ secrets.TT_CLIENT_SECRET }}
+      TT_REFRESH_TOKEN: ${{ secrets.TT_REFRESH_TOKEN }}
+      GH_SECRETS_TOKEN: ${{ secrets.GH_SECRETS_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Revisar
+        run: node studio/vigilante.mjs "${{ github.event.inputs.fecha }}"
+
+      - name: Reintentar lo que falló
+        run: |
+          set +e
+          MP4=$(node -p "require('./vigilante.json').mp4")
+          FALTAN=$(node -p "require('./vigilante.json').faltan.join(',')")
+          GUION=$(node -p "require('./vigilante.json').hayGuion")
+          FECHA=$(node -p "require('./vigilante.json').fecha")
+          git config user.name "LUX STUDIO"
+          git config user.email "lux-studio@users.noreply.github.com"
+          if [ -z "$MP4" ] && [ "$GUION" = "true" ]; then
+            echo "No se grabó el video: relanzo el video diario."
+            gh workflow run lux-video-diario.yml -f fecha="$FECHA" -f publicar=true
+            echo "RELANZADO=1" >> "$GITHUB_ENV"
+          elif [ -n "$MP4" ] && [ -n "$FALTAN" ]; then
+            echo "Reintento: $FALTAN"
+            SOLO="$FALTAN" node studio/publicar.mjs "$MP4"
+            git add publicados.txt
+            git commit -q -m "Vigilante: reintento $FALTAN ($FECHA)" && git pull -q --rebase && git push -q
+            node studio/vigilante.mjs "$FECHA" >/dev/null
+          fi
+          exit 0
+
+      - name: Avisar al dueño o cerrar el aviso
+        run: |
+          node -e '
+            const v = require("./vigilante.json");
+            const p = [...v.problemas];
+            if (v.faltan.length) p.unshift("No se pudo publicar hoy (" + v.fecha + ") en: " + v.faltan.join(", ") + " (reintenté y volvió a fallar).");
+            require("fs").writeFileSync("aviso.txt", p.map((x) => "- " + x).join("\n"));
+          '
+          RUN="${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+          T="⚠ LUX STUDIO necesita atención"
+          N=$(gh issue list --state open --search "in:title \"$T\"" --json number -q '.[0].number')
+          if [ -s aviso.txt ]; then
+            { echo "@MacheLUX revisión automática:"; echo; cat aviso.txt; echo; echo "Detalle: $RUN"; } > cuerpo.txt
+            if [ -n "$N" ]; then gh issue comment "$N" -F cuerpo.txt; else gh issue create -t "$T" -F cuerpo.txt; fi
+          elif [ -n "$N" ]; then
+            gh issue close "$N" -c "✓ Todo volvió a funcionar ($RUN)."
+          else
+            echo "✓ Todo en orden."
+          fi
