@@ -84,6 +84,7 @@ async function instagram() {
   console.log("✓ Instagram Reel:", p.id);
   anotar("instagram", "reel", p.id);
 
+  if (E.SIN_HISTORIA) return;
   // Historia del día con el mismo video (la API no permite encuestas ni stickers: esas se hacen a mano).
   try {
     const h = await (await fetch(G + E.IG_USER_ID + "/media", {
