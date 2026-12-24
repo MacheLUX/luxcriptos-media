@@ -46,5 +46,41 @@
       "criptomonedas"
     ]
   },
-  "id": "2027-01-11-pausa"
+  "id": "2027-01-11-pausa",
+  "velas": {
+    "patron": "caida",
+    "titulos": [
+      [
+        "PERDISTE.",
+        "*¿Y AHORA?*"
+      ],
+      [
+        "PRIMERO,",
+        "*PAUSA*"
+      ],
+      [
+        "VENGANZA",
+        "*NO*"
+      ],
+      [
+        "¿SEGUISTE",
+        "*TU PLAN?*"
+      ],
+      [
+        "VOLVÉ",
+        "*TRANQUILO*"
+      ]
+    ],
+    "final": [
+      "¿QUÉ HACÉS",
+      "*AL PERDER?*"
+    ],
+    "cta": "Contalo en comentarios",
+    "portada": [
+      "PERDISTE.",
+      "*¿Y AHORA?*"
+    ],
+    "gancho": "Lo primero después de perder",
+    "vela": 29
+  }
 }

@@ -46,5 +46,41 @@
       "criptomonedas"
     ]
   },
-  "id": "2026-12-25-velas"
+  "id": "2026-12-25-velas",
+  "velas": {
+    "patron": "vela",
+    "titulos": [
+      [
+        "¿QUÉ DICE",
+        "*UNA VELA?*"
+      ],
+      [
+        "MIRÁ",
+        "EL *CUERPO*"
+      ],
+      [
+        "MIRÁ",
+        "LAS *MECHAS*"
+      ],
+      [
+        "ACÁ LO",
+        "*RECHAZÓ*"
+      ],
+      [
+        "MIRÁ TODO",
+        "EL *CONTEXTO*"
+      ]
+    ],
+    "final": [
+      "¿YA LEÍAS",
+      "*LAS VELAS?*"
+    ],
+    "cta": "Comentá SÍ o NO",
+    "portada": [
+      "¿QUÉ DICE",
+      "*UNA VELA?*"
+    ],
+    "gancho": "La mecha te avisa",
+    "vela": 22
+  }
 }

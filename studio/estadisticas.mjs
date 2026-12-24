@@ -17,14 +17,6 @@ async function youtube() {
     body: new URLSearchParams({ client_id: E.YT_CLIENT_ID, client_secret: E.YT_CLIENT_SECRET, refresh_token: E.YT_REFRESH_TOKEN, grant_type: "refresh_token" }),
   }));
   if (!tk.access_token) throw new Error("token: " + (tk.error || "?"));
-  // TikTok rota la autorización cada vez que se usa: hay que guardar la nueva o la próxima vez falla
-  if (tk.refresh_token && tk.refresh_token !== E.TT_REFRESH_TOKEN) {
-    if (E.GH_SECRETS_TOKEN) {
-      execSync(`gh secret set TT_REFRESH_TOKEN --repo ${E.GITHUB_REPOSITORY || "MacheLUX/luxcriptos-media"}`,
-        { input: tk.refresh_token, env: { ...process.env, GH_TOKEN: E.GH_SECRETS_TOKEN.trim() }, stdio: ["pipe", "ignore", "inherit"] });
-      E.TT_REFRESH_TOKEN = tk.refresh_token;
-    } else out.errores.push("tiktok: la autorización cambió y no hay GH_SECRETS_TOKEN para guardarla");
-  }
   const H = { Authorization: "Bearer " + tk.access_token };
   const yt = { permisos: tk.scope };
   const ch = await j(await fetch("https://www.googleapis.com/youtube/v3/channels?part=snippet,statistics,contentDetails&mine=true", { headers: H }));
@@ -77,6 +69,14 @@ async function tiktok() {
     body: new URLSearchParams({ client_key: E.TT_CLIENT_KEY, client_secret: E.TT_CLIENT_SECRET, grant_type: "refresh_token", refresh_token: E.TT_REFRESH_TOKEN }),
   }));
   if (!tk.access_token) throw new Error("token: " + (tk.error || "?"));
+  // TikTok rota la autorización cada vez que se usa: hay que guardar la nueva o la próxima vez falla
+  if (tk.refresh_token && tk.refresh_token !== E.TT_REFRESH_TOKEN) {
+    if (E.GH_SECRETS_TOKEN) {
+      execSync(`gh secret set TT_REFRESH_TOKEN --repo ${E.GITHUB_REPOSITORY || "MacheLUX/luxcriptos-media"}`,
+        { input: tk.refresh_token, env: { ...process.env, GH_TOKEN: E.GH_SECRETS_TOKEN.trim() }, stdio: ["pipe", "ignore", "inherit"] });
+      E.TT_REFRESH_TOKEN = tk.refresh_token;
+    } else out.errores.push("tiktok: la autorización cambió y no hay GH_SECRETS_TOKEN para guardarla");
+  }
   const H = { Authorization: "Bearer " + tk.access_token, "Content-Type": "application/json" };
   const tt = { permisos: tk.scope };
   const u = await j(await fetch("https://open.tiktokapis.com/v2/user/info/?fields=display_name,follower_count,following_count,likes_count,video_count", { headers: H }));

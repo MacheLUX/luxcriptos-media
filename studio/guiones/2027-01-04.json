@@ -47,5 +47,45 @@
       "criptomonedas"
     ]
   },
-  "id": "2027-01-04-apalancamiento"
+  "id": "2027-01-04-apalancamiento",
+  "velas": {
+    "patron": "posicion",
+    "datos": {
+      "liquidacion": "LIQUIDACIÓN",
+      "sale": "stop"
+    },
+    "titulos": [
+      [
+        "¿TE CONVIENE",
+        "*APALANCARTE?*"
+      ],
+      [
+        "POSICIÓN",
+        "*MÁS GRANDE*"
+      ],
+      [
+        "PÉRDIDAS",
+        "*TAMBIÉN*"
+      ],
+      [
+        "MENOS",
+        "*MARGEN*"
+      ],
+      [
+        "PRACTICÁ",
+        "*PRIMERO*"
+      ]
+    ],
+    "final": [
+      "¿USÁS",
+      "*APALANCAMIENTO?*"
+    ],
+    "cta": "Comentá SÍ o NO",
+    "portada": [
+      "¿TE CONVIENE",
+      "*APALANCARTE?*"
+    ],
+    "gancho": "Arma de doble filo",
+    "vela": 34
+  }
 }

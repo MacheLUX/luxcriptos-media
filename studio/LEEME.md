@@ -8,6 +8,19 @@ Todos los días a las **11:00 NY (13:00 ARG)** GitHub hace esto sin que tu PC es
 4. Lo publica en **YouTube Shorts** e **Instagram Reels** si están las claves, y lo anota en `publicados.txt`.
 5. **TikTok:** lo subís a mano desde la carpeta del día hasta que TikTok apruebe la app.
 
+## Formato de los videos: velas simuladas
+`studio/generar.sh` hace el video con `studio/velas/render.py`: velas inventadas que se mueven tick a tick, títulos grandes, música y efectos propios, y una **portada** (`<id>.jpg`) que se carga en Instagram y YouTube. En TikTok la portada se elige a mano al publicar el borrador.
+
+El guion es el de siempre (`scenes` con `hook`, `cap` y `end`) más un bloque opcional `velas`:
+
+- `patron`: vela, tendencia, rango, lateral, posicion, volumen, sesiones, fomo, caida, medias, rsi, trampa, pullback, noticias, lista, zoom, ordenes u objetivos.
+- `titulos`: dos líneas por escena (primero el gancho y después uno por cada `cap`). Lo que va entre `*asteriscos*` se pinta.
+- `portada` (dos líneas), `gancho` (la pastilla de la portada), `final` (la pregunta del cierre) y `cta`.
+- `datos`: opciones del patrón (por ejemplo `items` en `lista`).
+
+Si falta `velas`, se arma solo con los textos del guion. Para usar la grabación vieja de la plataforma: `"formato": "plataforma"`.
+Para ver una hoja de control sin hacer el video: `python3 studio/velas/render.py <guion> <carpeta> --hoja`.
+
 ## Reglas de contenido
 Todo es educativo. No se muestran ganancias ni resultados, no hay promesas ni "comprá/vendé". El simulador oculta lo que "ganarías".
 

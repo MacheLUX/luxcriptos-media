@@ -6,6 +6,7 @@ on:
   push:
     paths:
       - "studio/guiones/*.json"
+      - "studio/velas/**"
   workflow_dispatch:
 
 jobs:
@@ -22,7 +23,9 @@ jobs:
       - name: Instalar ffmpeg y emojis
         run: |
           sudo apt-get update -qq
-          sudo apt-get install -y -qq ffmpeg fonts-noto-color-emoji >/dev/null
+          sudo apt-get install -y -qq ffmpeg fonts-noto-color-emoji libcairo2 >/dev/null
+          python3 -m pip install --break-system-packages -q numpy opencv-python-headless cairocffi
+          mkdir -p ~/.fonts && cp studio/velas/fuentes/*.ttf ~/.fonts/ && fc-cache -f
       - name: Grabar guiones nuevos o cambiados
         env:
           LUX_STUDIO_TOKEN: ${{ secrets.LUX_STUDIO_TOKEN }}
@@ -37,7 +40,7 @@ jobs:
           MAL=0
           for G in $LISTA; do
             echo "::group::$G"
-            if node -e "JSON.parse(require('fs').readFileSync('$G','utf8'))" && node studio/studio.mjs "$G" "/tmp/val/$(basename $G .json)" && ls /tmp/val/$(basename $G .json)/*.mp4 >/dev/null 2>&1; then
+            if node -e "JSON.parse(require('fs').readFileSync('$G','utf8'))" && bash studio/generar.sh "$G" "/tmp/val/$(basename $G .json)" && ls /tmp/val/$(basename $G .json)/*.mp4 >/dev/null 2>&1; then
               echo "✓ $G"
             else
               echo "::error file=$G::El guion no se pudo grabar"; MAL=1

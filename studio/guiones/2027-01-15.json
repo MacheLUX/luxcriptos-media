@@ -44,5 +44,41 @@
       "criptomonedas"
     ]
   },
-  "id": "2027-01-15-ordenes"
+  "id": "2027-01-15-ordenes",
+  "velas": {
+    "patron": "ordenes",
+    "titulos": [
+      [
+        "¿YA",
+        "O *ESPERÁS?*"
+      ],
+      [
+        "A",
+        "*MERCADO*"
+      ],
+      [
+        "ORDEN",
+        "*LIMIT*"
+      ],
+      [
+        "PUEDE",
+        "*NO ENTRAR*"
+      ],
+      [
+        "PROBÁ",
+        "*LAS DOS*"
+      ]
+    ],
+    "final": [
+      "¿CUÁL",
+      "*USÁS?*"
+    ],
+    "cta": "Mercado o limit",
+    "portada": [
+      "¿YA",
+      "O *ESPERÁS?*"
+    ],
+    "gancho": "Mercado vs. limit",
+    "vela": 31
+  }
 }

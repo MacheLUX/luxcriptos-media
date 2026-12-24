@@ -18,6 +18,8 @@ const txt = fs.readFileSync(mp4.replace(/\.mp4$/, ".txt"), "utf8").trim();
 const fecha = path.basename(path.dirname(mp4));
 const titulo0 = txt.split("\n")[0].replace(/[#]/g, "").trim();
 const E = process.env;
+const portada = mp4.replace(/\.mp4$/, ".jpg");   // la hace studio/velas/render.py; si no está, se publica sin portada
+const hayPortada = fs.existsSync(portada);
 const log = [];
 const anotar = (red, tipo, id) => log.push([fecha, red, tipo, titulo0.slice(0, 80), mp4, id].join("\t"));
 
@@ -46,6 +48,11 @@ async function youtube() {
   if (!out.id) throw new Error("YouTube subida: " + JSON.stringify(out).slice(0, 300));
   console.log("✓ YouTube Short:", "https://youtube.com/shorts/" + out.id);
   anotar("youtube", "short", out.id);
+  if (hayPortada) try {   // si YouTube no la acepta, el video ya quedó publicado igual
+    const m = await fetch(`https://www.googleapis.com/upload/youtube/v3/thumbnails/set?videoId=${out.id}&uploadType=media`, {
+      method: "POST", headers: { Authorization: "Bearer " + tk.access_token, "Content-Type": "image/jpeg" }, body: fs.readFileSync(portada) });
+    console.log(m.ok ? "✓ YouTube: portada cargada" : "⚠ YouTube no aceptó la portada: " + m.status);
+  } catch (e) { console.log("⚠ YouTube portada:", e.message); }
 }
 
 async function instagram() {
@@ -56,10 +63,12 @@ async function instagram() {
   const url = `https://cdn.jsdelivr.net/gh/${repo}@${sha}/${mp4.replace(/\\/g, "/")}`;
   // Token de "Instagram con inicio de sesión de Instagram" (empieza con IG) → graph.instagram.com; si no, Facebook.
   const G = (E.IG_TOKEN.startsWith("IG") ? "https://graph.instagram.com" : "https://graph.facebook.com") + "/v21.0/";
-  const c = await (await fetch(G + E.IG_USER_ID + "/media", {
+  const crear = async (extra) => (await fetch(G + E.IG_USER_ID + "/media", {
     method: "POST", headers: { "Content-Type": "application/x-www-form-urlencoded" },
-    body: new URLSearchParams({ media_type: "REELS", video_url: url, caption: txt, share_to_feed: "true", access_token: E.IG_TOKEN }),
+    body: new URLSearchParams({ media_type: "REELS", video_url: url, caption: txt, share_to_feed: "true", ...extra, access_token: E.IG_TOKEN }),
   })).json();
+  let c = await crear(hayPortada ? { cover_url: url.replace(/\.mp4$/, ".jpg") } : {});
+  if (!c.id && hayPortada) { console.log("⚠ Instagram no aceptó la portada, va sin ella"); c = await crear({}); }
   if (!c.id) throw new Error("Instagram contenedor: " + JSON.stringify(c).slice(0, 300));
   for (let i = 0; i < 40; i++) {   // hasta ~6 minutos procesando
     await new Promise((r) => setTimeout(r, 9000));

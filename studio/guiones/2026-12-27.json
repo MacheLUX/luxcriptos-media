@@ -46,5 +46,41 @@
       "criptomonedas"
     ]
   },
-  "id": "2026-12-27-soportes"
+  "id": "2026-12-27-soportes",
+  "velas": {
+    "patron": "rango",
+    "titulos": [
+      [
+        "¿POR QUÉ",
+        "*REBOTA ACÁ?*"
+      ],
+      [
+        "ESTO ES",
+        "*SOPORTE*"
+      ],
+      [
+        "ESTO ES",
+        "*RESISTENCIA*"
+      ],
+      [
+        "SON ZONAS,",
+        "*NO LÍNEAS*"
+      ],
+      [
+        "MÁS TOQUES,",
+        "*MÁS PESO*"
+      ]
+    ],
+    "final": [
+      "¿ROMPE",
+      "O *REBOTA?*"
+    ],
+    "cta": "Dejá tu respuesta",
+    "portada": [
+      "¿POR QUÉ",
+      "*REBOTA ACÁ?*"
+    ],
+    "gancho": "El precio tiene memoria",
+    "vela": 26
+  }
 }

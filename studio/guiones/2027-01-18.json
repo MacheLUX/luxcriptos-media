@@ -46,5 +46,41 @@
       "criptomonedas"
     ]
   },
-  "id": "2027-01-18-paciencia"
+  "id": "2027-01-18-paciencia",
+  "velas": {
+    "patron": "rango",
+    "titulos": [
+      [
+        "¿VES ALGO",
+        "*CLARO?*"
+      ],
+      [
+        "NO HAY",
+        "*NADA CLARO*"
+      ],
+      [
+        "NO FUERCES",
+        "*LA ENTRADA*"
+      ],
+      [
+        "ESPERAR",
+        "*ES TRABAJO*"
+      ],
+      [
+        "LA PACIENCIA",
+        "*SE ENTRENA*"
+      ]
+    ],
+    "final": [
+      "¿TE CUESTA",
+      "*ESPERAR?*"
+    ],
+    "cta": "Comentá SÍ o NO",
+    "portada": [
+      "¿VES ALGO",
+      "*CLARO?*"
+    ],
+    "gancho": "No operes todos los días",
+    "vela": 31
+  }
 }

@@ -46,5 +46,41 @@
       "criptomonedas"
     ]
   },
-  "id": "2027-01-21-objetivos"
+  "id": "2027-01-21-objetivos",
+  "velas": {
+    "patron": "objetivos",
+    "titulos": [
+      [
+        "¿DÓNDE VA",
+        "*EL OBJETIVO?*"
+      ],
+      [
+        "EN LA PRÓXIMA",
+        "*ZONA*"
+      ],
+      [
+        "SI ESTÁ",
+        "*MUY CERCA...*"
+      ],
+      [
+        "SE DEFINE",
+        "*ANTES*"
+      ],
+      [
+        "DIBUJALO",
+        "*EN LUX*"
+      ]
+    ],
+    "final": [
+      "¿CÓMO LO",
+      "*ELEGÍS?*"
+    ],
+    "cta": "Contalo en comentarios",
+    "portada": [
+      "¿DÓNDE VA",
+      "*EL OBJETIVO?*"
+    ],
+    "gancho": "¿Dónde poner el objetivo?",
+    "vela": 27
+  }
 }

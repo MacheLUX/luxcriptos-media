@@ -47,5 +47,41 @@
       "criptomonedas"
     ]
   },
-  "id": "2027-01-07-medias"
+  "id": "2027-01-07-medias",
+  "velas": {
+    "patron": "medias",
+    "titulos": [
+      [
+        "¿PARA QUÉ SIRVE",
+        "*ESA LÍNEA?*"
+      ],
+      [
+        "ES EL",
+        "*PROMEDIO*"
+      ],
+      [
+        "MUESTRA",
+        "*LA DIRECCIÓN*"
+      ],
+      [
+        "LLEGA",
+        "*TARDE*"
+      ],
+      [
+        "AYUDA, NO",
+        "*MAGIA*"
+      ]
+    ],
+    "final": [
+      "¿USÁS",
+      "*MEDIAS?*"
+    ],
+    "cta": "Contá cuál",
+    "portada": [
+      "¿PARA QUÉ SIRVE",
+      "*ESA LÍNEA?*"
+    ],
+    "gancho": "Medias móviles en 20 segundos",
+    "vela": 47
+  }
 }

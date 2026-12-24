@@ -46,5 +46,49 @@
       "criptomonedas"
     ]
   },
-  "id": "2027-01-19-repaso"
+  "id": "2027-01-19-repaso",
+  "velas": {
+    "patron": "lista",
+    "datos": {
+      "items": [
+        "Stop loss siempre",
+        "Riesgo: % chico",
+        "Temporalidad mayor",
+        "Diario y simulador"
+      ]
+    },
+    "titulos": [
+      [
+        "5 REGLAS PARA",
+        "*EMPEZAR BIEN*"
+      ],
+      [
+        "SIEMPRE",
+        "*STOP LOSS*"
+      ],
+      [
+        "RIESGO",
+        "*CHICO*"
+      ],
+      [
+        "MIRÁ",
+        "*DESDE ARRIBA*"
+      ],
+      [
+        "ANOTÁ Y",
+        "*PRACTICÁ*"
+      ]
+    ],
+    "final": [
+      "¿CUÁL TE",
+      "*FALTA?*"
+    ],
+    "cta": "Decime el número",
+    "portada": [
+      "5 REGLAS PARA",
+      "*EMPEZAR BIEN*"
+    ],
+    "gancho": "Guardalo para repasar",
+    "vela": 34
+  }
 }

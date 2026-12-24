@@ -47,5 +47,41 @@
       "criptomonedas"
     ]
   },
-  "id": "2027-01-08-rsi"
+  "id": "2027-01-08-rsi",
+  "velas": {
+    "patron": "rsi",
+    "titulos": [
+      [
+        "¿QUÉ MIDE",
+        "*EL RSI?*"
+      ],
+      [
+        "MIDE",
+        "*LA FUERZA*"
+      ],
+      [
+        "ARRIBA DE 70,",
+        "*ABAJO DE 30*"
+      ],
+      [
+        "PUEDE",
+        "*QUEDARSE AHÍ*"
+      ],
+      [
+        "NO LO USES",
+        "*SOLO*"
+      ]
+    ],
+    "final": [
+      "¿USÁS",
+      "*EL RSI?*"
+    ],
+    "cta": "Comentá SÍ o NO",
+    "portada": [
+      "¿QUÉ MIDE",
+      "*EL RSI?*"
+    ],
+    "gancho": "El error de leerlo solo",
+    "vela": 28
+  }
 }

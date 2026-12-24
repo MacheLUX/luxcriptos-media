@@ -46,5 +46,41 @@
       "criptomonedas"
     ]
   },
-  "id": "2027-01-09-ruptura-falsa"
+  "id": "2027-01-09-ruptura-falsa",
+  "velas": {
+    "patron": "trampa",
+    "titulos": [
+      [
+        "¿ROMPE",
+        "O *ES TRAMPA?*"
+      ],
+      [
+        "VOLVIÓ",
+        "*A ENTRAR*"
+      ],
+      [
+        "QUEDARON",
+        "*ATRAPADOS*"
+      ],
+      [
+        "ESPERÁ",
+        "EL *CIERRE*"
+      ],
+      [
+        "Y USÁ",
+        "*STOP*"
+      ]
+    ],
+    "final": [
+      "¿CAÍSTE EN",
+      "LA *TRAMPA?*"
+    ],
+    "cta": "Comentá SÍ o NO",
+    "portada": [
+      "¿ROMPE",
+      "O *ES TRAMPA?*"
+    ],
+    "gancho": "La pista está en la mecha",
+    "vela": 45
+  }
 }

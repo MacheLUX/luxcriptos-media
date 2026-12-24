@@ -46,5 +46,41 @@
       "criptomonedas"
     ]
   },
-  "id": "2026-12-29-riesgo-beneficio"
+  "id": "2026-12-29-riesgo-beneficio",
+  "velas": {
+    "patron": "posicion",
+    "titulos": [
+      [
+        "¿VALE LA PENA",
+        "*ENTRAR?*"
+      ],
+      [
+        "CUÁNTO",
+        "*ARRIESGÁS*"
+      ],
+      [
+        "ESTO ES",
+        "*UN 1:2*"
+      ],
+      [
+        "ORDENA,",
+        "*NO ASEGURA*"
+      ],
+      [
+        "DEFINILO",
+        "*ANTES*"
+      ]
+    ],
+    "final": [
+      "¿QUÉ RELACIÓN",
+      "*USÁS?*"
+    ],
+    "cta": "1:1, 1:2 o 1:3",
+    "portada": [
+      "¿VALE LA PENA",
+      "*ENTRAR?*"
+    ],
+    "gancho": "Riesgo vs. beneficio",
+    "vela": 26
+  }
 }

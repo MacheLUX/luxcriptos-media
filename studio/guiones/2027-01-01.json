@@ -46,5 +46,41 @@
       "criptomonedas"
     ]
   },
-  "id": "2027-01-01-fomo"
+  "id": "2027-01-01-fomo",
+  "velas": {
+    "patron": "fomo",
+    "titulos": [
+      [
+        "¿ENTRÁS",
+        "*AHORA?*"
+      ],
+      [
+        "ESO ES",
+        "*FOMO*"
+      ],
+      [
+        "ENTRASTE",
+        "*TARDE*"
+      ],
+      [
+        "DEJALA",
+        "*PASAR*"
+      ],
+      [
+        "SIEMPRE HAY",
+        "*OTRA*"
+      ]
+    ],
+    "final": [
+      "¿TE PASÓ",
+      "*ALGUNA VEZ?*"
+    ],
+    "cta": "Comentá SÍ o NO",
+    "portada": [
+      "¿ENTRÁS",
+      "*AHORA?*"
+    ],
+    "gancho": "El enemigo silencioso",
+    "vela": 24
+  }
 }

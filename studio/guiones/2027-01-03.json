@@ -46,5 +46,49 @@
       "criptomonedas"
     ]
   },
-  "id": "2027-01-03-diario"
+  "id": "2027-01-03-diario",
+  "velas": {
+    "patron": "lista",
+    "datos": {
+      "items": [
+        "Anotá cada operación",
+        "Entrada, stop y emoción",
+        "Buscá errores repetidos",
+        "Medí para mejorar"
+      ]
+    },
+    "titulos": [
+      [
+        "EL HÁBITO",
+        "*QUE ENSEÑA*"
+      ],
+      [
+        "LLEVÁ UN",
+        "*DIARIO*"
+      ],
+      [
+        "ANOTÁ",
+        "*TODO*"
+      ],
+      [
+        "VAS A VER",
+        "*TUS ERRORES*"
+      ],
+      [
+        "MEDÍ PARA",
+        "*MEJORAR*"
+      ]
+    ],
+    "final": [
+      "¿LLEVÁS",
+      "*UN DIARIO?*"
+    ],
+    "cta": "Comentá SÍ o NO",
+    "portada": [
+      "EL HÁBITO",
+      "*QUE ENSEÑA*"
+    ],
+    "gancho": "El hábito que más te enseña",
+    "vela": 34
+  }
 }

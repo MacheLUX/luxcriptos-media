@@ -45,5 +45,44 @@
       "criptomonedas"
     ]
   },
-  "id": "2026-12-28-regla-1"
+  "id": "2026-12-28-regla-1",
+  "velas": {
+    "patron": "posicion",
+    "datos": {
+      "sale": "stop"
+    },
+    "titulos": [
+      [
+        "¿CUÁNTO",
+        "*ARRIESGÁS?*"
+      ],
+      [
+        "ELEGÍ UN",
+        "*% CHICO*"
+      ],
+      [
+        "LA REGLA",
+        "*DEL 1%*"
+      ],
+      [
+        "TOCÓ",
+        "EL *STOP*"
+      ],
+      [
+        "SEGUÍS",
+        "*EN JUEGO*"
+      ]
+    ],
+    "final": [
+      "¿QUÉ %",
+      "*ARRIESGÁS?*"
+    ],
+    "cta": "Contalo en comentarios",
+    "portada": [
+      "¿CUÁNTO",
+      "*ARRIESGÁS?*"
+    ],
+    "gancho": "La regla del 1%",
+    "vela": 32
+  }
 }

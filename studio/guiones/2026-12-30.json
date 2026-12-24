@@ -46,5 +46,41 @@
       "criptomonedas"
     ]
   },
-  "id": "2026-12-30-volumen"
+  "id": "2026-12-30-volumen",
+  "velas": {
+    "patron": "volumen",
+    "titulos": [
+      [
+        "¿LE CREÉS A",
+        "*ESTA SUBA?*"
+      ],
+      [
+        "MIRÁ",
+        "*ABAJO*"
+      ],
+      [
+        "VOLUMEN",
+        "*ALTO*"
+      ],
+      [
+        "VOLUMEN",
+        "*BAJO*"
+      ],
+      [
+        "CONFIRMA,",
+        "*NO DECIDE*"
+      ]
+    ],
+    "final": [
+      "¿MIRÁS",
+      "*EL VOLUMEN?*"
+    ],
+    "cta": "Comentá SÍ o NO",
+    "portada": [
+      "¿LE CREÉS A",
+      "*ESTA SUBA?*"
+    ],
+    "gancho": "El dato que muchos ignoran",
+    "vela": 25
+  }
 }

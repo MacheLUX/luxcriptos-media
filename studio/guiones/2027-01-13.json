@@ -46,5 +46,41 @@
       "criptomonedas"
     ]
   },
-  "id": "2027-01-13-lateral"
+  "id": "2027-01-13-lateral",
+  "velas": {
+    "patron": "lateral",
+    "titulos": [
+      [
+        "¿SUBE, BAJA",
+        "O *NADA?*"
+      ],
+      [
+        "TECHO",
+        "*Y PISO*"
+      ],
+      [
+        "LA TENDENCIA",
+        "*SUFRE ACÁ*"
+      ],
+      [
+        "MARCÁ",
+        "*EL RANGO*"
+      ],
+      [
+        "NO OPERAR",
+        "*TAMBIÉN VALE*"
+      ]
+    ],
+    "final": [
+      "¿OPERÁS",
+      "*EN RANGO?*"
+    ],
+    "cta": "Comentá SÍ o NO",
+    "portada": [
+      "¿SUBE, BAJA",
+      "O *NADA?*"
+    ],
+    "gancho": "Mercado lateral",
+    "vela": 43
+  }
 }

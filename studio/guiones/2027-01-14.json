@@ -47,5 +47,41 @@
       "criptomonedas"
     ]
   },
-  "id": "2027-01-14-top-down"
+  "id": "2027-01-14-top-down",
+  "velas": {
+    "patron": "zoom",
+    "titulos": [
+      [
+        "¿MIRÁS MUY",
+        "*DE CERCA?*"
+      ],
+      [
+        "PRIMERO",
+        "EL *DIARIO*"
+      ],
+      [
+        "DESPUÉS",
+        "*4 HORAS*"
+      ],
+      [
+        "AL FINAL",
+        "*15 MINUTOS*"
+      ],
+      [
+        "MENOS",
+        "*RUIDO*"
+      ]
+    ],
+    "final": [
+      "¿POR DÓNDE",
+      "*EMPEZÁS?*"
+    ],
+    "cta": "Contá tu temporalidad",
+    "portada": [
+      "¿MIRÁS MUY",
+      "*DE CERCA?*"
+    ],
+    "gancho": "Analizá de arriba hacia abajo",
+    "vela": 50
+  }
 }

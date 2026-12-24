@@ -46,5 +46,44 @@
       "criptomonedas"
     ]
   },
-  "id": "2027-01-16-parciales"
+  "id": "2027-01-16-parciales",
+  "velas": {
+    "patron": "posicion",
+    "datos": {
+      "parcial": "PARCIAL"
+    },
+    "titulos": [
+      [
+        "¿CERRÁS TODO",
+        "O *UNA PARTE?*"
+      ],
+      [
+        "CERRÁS",
+        "*UNA PARTE*"
+      ],
+      [
+        "STOP A LA",
+        "*ENTRADA*"
+      ],
+      [
+        "MENOS",
+        "*RIESGO ABIERTO*"
+      ],
+      [
+        "DEFINILO",
+        "*ANTES*"
+      ]
+    ],
+    "final": [
+      "¿TOMÁS",
+      "*PARCIALES?*"
+    ],
+    "cta": "Comentá SÍ o NO",
+    "portada": [
+      "¿CERRÁS TODO",
+      "O *UNA PARTE?*"
+    ],
+    "gancho": "Tomar parciales, fácil",
+    "vela": 26
+  }
 }

@@ -46,5 +46,41 @@
       "criptomonedas"
     ]
   },
-  "id": "2027-01-10-pullback"
+  "id": "2027-01-10-pullback",
+  "velas": {
+    "patron": "pullback",
+    "titulos": [
+      [
+        "¿SE CAE",
+        "O *DESCANSA?*"
+      ],
+      [
+        "ES UN",
+        "*RETROCESO*"
+      ],
+      [
+        "DESCANSA",
+        "*Y SIGUE... O NO*"
+      ],
+      [
+        "NO LO",
+        "*PERSIGAS*"
+      ],
+      [
+        "ACÁ",
+        "*YA NO ES*"
+      ]
+    ],
+    "final": [
+      "¿LO",
+      "*DISTINGUÍAS?*"
+    ],
+    "cta": "Comentá SÍ o NO",
+    "portada": [
+      "¿SE CAE",
+      "O *DESCANSA?*"
+    ],
+    "gancho": "Pullback explicado fácil",
+    "vela": 29
+  }
 }

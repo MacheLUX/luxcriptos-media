@@ -47,5 +47,45 @@
       "criptomonedas"
     ]
   },
-  "id": "2027-01-05-liquidacion"
+  "id": "2027-01-05-liquidacion",
+  "velas": {
+    "patron": "posicion",
+    "datos": {
+      "liquidacion": "LIQUIDACIÓN",
+      "sale": "stop"
+    },
+    "titulos": [
+      [
+        "¿QUÉ ES QUE",
+        "*TE LIQUIDEN?*"
+      ],
+      [
+        "TE CIERRAN",
+        "*A LA FUERZA*"
+      ],
+      [
+        "EL MARGEN",
+        "*NO ALCANZÓ*"
+      ],
+      [
+        "EL STOP SALE",
+        "*ANTES*"
+      ],
+      [
+        "STOP ANTES",
+        "*QUE LIQUIDACIÓN*"
+      ]
+    ],
+    "final": [
+      "¿LO",
+      "*SABÍAS?*"
+    ],
+    "cta": "Comentá SÍ o NO",
+    "portada": [
+      "¿QUÉ ES QUE",
+      "*TE LIQUIDEN?*"
+    ],
+    "gancho": "Que no te pase",
+    "vela": 34
+  }
 }

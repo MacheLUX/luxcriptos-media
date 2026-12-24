@@ -40,7 +40,9 @@ jobs:
       - name: Instalar ffmpeg y emojis
         run: |
           sudo apt-get update -qq
-          sudo apt-get install -y -qq ffmpeg fonts-noto-color-emoji >/dev/null
+          sudo apt-get install -y -qq ffmpeg fonts-noto-color-emoji libcairo2 >/dev/null
+          python3 -m pip install --break-system-packages -q numpy opencv-python-headless cairocffi
+          mkdir -p ~/.fonts && cp studio/velas/fuentes/*.ttf ~/.fonts/ && fc-cache -f
 
       - name: Elegir guion
         run: |
@@ -61,7 +63,7 @@ jobs:
           # Con esta clave graba el Trading REAL de LUX (sesión de 1 h, solo lectura); sin ella, /probar.
           LUX_STUDIO_TOKEN: ${{ secrets.LUX_STUDIO_TOKEN }}
         run: |
-          node studio/studio.mjs "studio/guiones/$FECHA.json" "videos/$FECHA"
+          bash studio/generar.sh "studio/guiones/$FECHA.json" "videos/$FECHA"
           ls -la "videos/$FECHA"
           test -n "$(ls videos/$FECHA/*.mp4 2>/dev/null)"
 

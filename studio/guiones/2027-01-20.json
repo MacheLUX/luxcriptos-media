@@ -47,5 +47,48 @@
       "criptomonedas"
     ]
   },
-  "id": "2027-01-20-cripto-247"
+  "id": "2027-01-20-cripto-247",
+  "velas": {
+    "patron": "sesiones",
+    "datos": {
+      "nombres": [
+        "VIERNES",
+        "FINDE",
+        "LUNES"
+      ]
+    },
+    "titulos": [
+      [
+        "CRIPTO",
+        "*NO DUERME*"
+      ],
+      [
+        "ABIERTO",
+        "*24/7*"
+      ],
+      [
+        "FINDE: MENOS",
+        "*VOLUMEN*"
+      ],
+      [
+        "MÁS",
+        "*BRUSCO*"
+      ],
+      [
+        "NO TENÉS",
+        "*QUE OPERAR*"
+      ]
+    ],
+    "final": [
+      "¿OPERÁS",
+      "*EL FINDE?*"
+    ],
+    "cta": "Comentá SÍ o NO",
+    "portada": [
+      "CRIPTO",
+      "*NO DUERME*"
+    ],
+    "gancho": "El finde también se mueve",
+    "vela": 38
+  }
 }

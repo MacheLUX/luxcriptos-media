@@ -45,5 +45,41 @@
       "criptomonedas"
     ]
   },
-  "id": "2027-01-06-comisiones"
+  "id": "2027-01-06-comisiones",
+  "velas": {
+    "patron": "lateral",
+    "titulos": [
+      [
+        "EL COSTO QUE",
+        "*NO VES*"
+      ],
+      [
+        "CADA",
+        "*OPERACIÓN PAGA*"
+      ],
+      [
+        "EN CORTO",
+        "*PESA MÁS*"
+      ],
+      [
+        "LOS COSTOS",
+        "*SUMAN*"
+      ],
+      [
+        "REVISALOS",
+        "*ANTES*"
+      ]
+    ],
+    "final": [
+      "¿SABÉS CUÁNTO",
+      "*PAGÁS?*"
+    ],
+    "cta": "Comentá SÍ o NO",
+    "portada": [
+      "EL COSTO QUE",
+      "*NO VES*"
+    ],
+    "gancho": "Lo que te cuesta operar mucho",
+    "vela": 43
+  }
 }

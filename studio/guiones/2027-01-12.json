@@ -46,5 +46,41 @@
       "criptomonedas"
     ]
   },
-  "id": "2027-01-12-simulador"
+  "id": "2027-01-12-simulador",
+  "velas": {
+    "patron": "posicion",
+    "titulos": [
+      [
+        "PRACTICÁ SIN",
+        "*ARRIESGAR PLATA*"
+      ],
+      [
+        "EL SIMULADOR",
+        "*DE LUX*"
+      ],
+      [
+        "ELEGÍ",
+        "*TU CUENTA*"
+      ],
+      [
+        "MIRÁ TU",
+        "*RIESGO*"
+      ],
+      [
+        "PROBÁ",
+        "*TU PLAN*"
+      ]
+    ],
+    "final": [
+      "¿YA",
+      "*PRACTICASTE?*"
+    ],
+    "cta": "Comentá SÍ o NO",
+    "portada": [
+      "PRACTICÁ SIN",
+      "*ARRIESGAR PLATA*"
+    ],
+    "gancho": "El simulador de LUX",
+    "vela": 26
+  }
 }

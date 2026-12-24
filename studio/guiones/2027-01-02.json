@@ -46,5 +46,49 @@
       "criptomonedas"
     ]
   },
-  "id": "2027-01-02-plan"
+  "id": "2027-01-02-plan",
+  "velas": {
+    "patron": "lista",
+    "datos": {
+      "items": [
+        "¿Dónde me equivoco?",
+        "¿Cuánto arriesgo?",
+        "¿Por qué entro?",
+        "Escribilo antes"
+      ]
+    },
+    "titulos": [
+      [
+        "ANTES DE",
+        "*ENTRAR...*"
+      ],
+      [
+        "PREGUNTA",
+        "*NÚMERO 1*"
+      ],
+      [
+        "PREGUNTA",
+        "*NÚMERO 2*"
+      ],
+      [
+        "PREGUNTA",
+        "*NÚMERO 3*"
+      ],
+      [
+        "ESCRIBILO",
+        "*ANTES*"
+      ]
+    ],
+    "final": [
+      "¿TENÉS",
+      "*UN PLAN?*"
+    ],
+    "cta": "Comentá SÍ o NO",
+    "portada": [
+      "ANTES DE",
+      "*ENTRAR...*"
+    ],
+    "gancho": "3 preguntas antes de operar",
+    "vela": 34
+  }
 }

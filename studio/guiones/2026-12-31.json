@@ -47,5 +47,41 @@
       "criptomonedas"
     ]
   },
-  "id": "2026-12-31-sesiones"
+  "id": "2026-12-31-sesiones",
+  "velas": {
+    "patron": "sesiones",
+    "titulos": [
+      [
+        "¿POR QUÉ SE",
+        "*MUEVE AHORA?*"
+      ],
+      [
+        "ASIA:",
+        "*CALMA*"
+      ],
+      [
+        "ABRE",
+        "*LONDRES*"
+      ],
+      [
+        "ABRE",
+        "*NUEVA YORK*"
+      ],
+      [
+        "EL HORARIO",
+        "*IMPORTA*"
+      ]
+    ],
+    "final": [
+      "¿A QUÉ HORA",
+      "*OPERÁS?*"
+    ],
+    "cta": "Contalo en comentarios",
+    "portada": [
+      "¿POR QUÉ SE",
+      "*MUEVE AHORA?*"
+    ],
+    "gancho": "El mercado tiene horarios",
+    "vela": 38
+  }
 }

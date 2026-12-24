@@ -46,5 +46,41 @@
       "criptomonedas"
     ]
   },
-  "id": "2026-12-26-tendencia"
+  "id": "2026-12-26-tendencia",
+  "velas": {
+    "patron": "tendencia",
+    "titulos": [
+      [
+        "¿HAY",
+        "*TENDENCIA?*"
+      ],
+      [
+        "TENDENCIA",
+        "*ALCISTA*"
+      ],
+      [
+        "TENDENCIA",
+        "*BAJISTA*"
+      ],
+      [
+        "MERCADO",
+        "*LATERAL*"
+      ],
+      [
+        "A FAVOR,",
+        "*NO EN CONTRA*"
+      ]
+    ],
+    "final": [
+      "¿CUÁL TE",
+      "*CUESTA MÁS?*"
+    ],
+    "cta": "Alcista, bajista o lateral",
+    "portada": [
+      "¿HAY",
+      "*TENDENCIA?*"
+    ],
+    "gancho": "Aprendé a verla en 20 segundos",
+    "vela": 28
+  }
 }
