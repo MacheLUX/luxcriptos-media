@@ -1,0 +1,39 @@
+# Reconecta TikTok desde el celular: se pega el código que muestra luxcriptos.com/tiktok/callback y la clave se guarda sola.
+name: Reconectar TikTok
+
+on:
+  workflow_dispatch:
+    inputs:
+      codigo:
+        description: "Código que te dio TikTok (o el link completo)"
+        required: true
+      video:
+        description: "Video para mandar como borrador al terminar (vacío = ninguno)"
+        required: false
+        default: "videos/extras/lux-la-trampa.mp4"
+
+permissions:
+  contents: read
+  actions: write
+
+jobs:
+  reconectar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Guardar la clave nueva
+        env:
+          TT_CLIENT_KEY: ${{ secrets.TT_CLIENT_KEY }}
+          TT_CLIENT_SECRET: ${{ secrets.TT_CLIENT_SECRET }}
+          GH_SECRETS_TOKEN: ${{ secrets.GH_SECRETS_TOKEN }}
+        run: node studio/tiktok_reconectar.mjs
+      - name: Mandar el borrador
+        if: inputs.video != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VIDEO: ${{ inputs.video }}
+        run: gh workflow run tiktok-prueba.yml -f video="$VIDEO"
