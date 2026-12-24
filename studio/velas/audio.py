@@ -2,7 +2,7 @@
 import numpy as np,wave
 R=48000
 def T(d):return np.arange(int(R*d))/R
-def crear(ruta,D,cortes,golpes,rebob,fin,seed):
+def crear(ruta,D,cortes,golpes,rebob,fin,seed,cuenta=0):
     n=int(R*D);o=np.zeros((n,2));r=np.random.default_rng(seed)
     def add(t,s,g=1,p=0):
         i=max(0,int(t*R));s=s[:max(0,n-i)];o[i:i+len(s),0]+=s*g*(1-max(p,0));o[i:i+len(s),1]+=s*g*(1+min(p,0))
@@ -28,6 +28,7 @@ def crear(ruta,D,cortes,golpes,rebob,fin,seed):
             for j,m in enumerate(arp):add(t+j*b/4,pluck(f*m),.07,(-1)**j*.5)
         t+=b;k+=1
     for c in cortes:add(c-.35,sweep(.35),.22);add(c,pop(900),.3)
+    for i in range(3 if cuenta else 0):add(i*cuenta/3,pop(880),.45)
     for g in golpes:add(g-.8,sweep(.8),.3);add(g,boom,.8)
     for a,c in rebob:
         t=T(c);add(a,(np.sin(2*np.pi*np.cumsum(300+900*t/c+250*np.sin(2*np.pi*17*t))/R)*.22+filt(nz(c),1500,8000)*.3)*np.minimum(1,(c-t)*12))

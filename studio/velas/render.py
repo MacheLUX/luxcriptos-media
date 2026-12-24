@@ -215,6 +215,10 @@ class Video:
                 q=1 if pr0 else back((et-j*.09)/.24)
                 if not l or(not pr0 and et<j*.09):continue
                 z=entra(c,l,'LuxBlack',128,845);c.save();c.translate(60,338+j*126);c.scale(max(q,.01),max(q,.01));text(c,l,0,0,z,'LuxBlack',al=0,stroke=16,hl=hl);c.restore()
+            if pr0 and '?' in ''.join(e['head']):   # desafío: cuenta regresiva para que el espectador se juegue una respuesta
+                d=e['t1']/3;k=3-int(min(t/d,2.99));f=(t/d)%1;rr(c,60,1510,610,150,75);c.set_source_rgba(.03,.035,.05,.93);c.fill();c.set_line_width(11)
+                c.arc(135,1585,54,0,7);c.set_source_rgba(1,1,1,.14);c.stroke();c.arc(135,1585,54,-math.pi/2,-math.pi/2+2*math.pi*(1-f));c.set_source_rgb(*GOLD);c.stroke()
+                z=70*(1+.3*(1-ease(f*4)));text(c,str(k),135,1585+z*.36,z,'LuxBlack');text(c,'Pensá tu *respuesta*',222,1600,40,'LuxBold',al=0)
             if e['cap']:
                 L=['']
                 for w in e['cap'].split(' '):
@@ -260,7 +264,7 @@ def main():
         ar=[(g,int(lim[i]),int(lim[i+1]),f'{d}/{i}.mp4') for i in range(k)]
         with ProcessPoolExecutor(k) as ex:list(ex.map(tramo,ar))
         open(d+'/l.txt','w').write(''.join(f"file '{a[3]}'\n" for a in ar))
-        audio.crear(d+'/a.wav',p['D'],[e['t0'] for e in p['S'][1:]],[e['t0'] for e in p['S'] if e['fx']=='golpe'],[(e['t0'],1.0) for e in p['S'] if e['fx']=='rebobinar'],p['fin'],p['seed'])
+        audio.crear(d+'/a.wav',p['D'],[e['t0'] for e in p['S'][1:]],[e['t0'] for e in p['S'] if e['fx']=='golpe'],[(e['t0'],1.0) for e in p['S'] if e['fx']=='rebobinar'],p['fin'],p['seed'],p['S'][0]['t1'] if '?' in ''.join(p['S'][0]['head']) else 0)
         subprocess.run(['ffmpeg','-v','error','-y','-f','concat','-safe','0','-i',d+'/l.txt','-i',d+'/a.wav','-map','0:v','-map','1:a','-c:v','copy','-af','loudnorm=I=-14:TP=-1.5','-ar','48000','-c:a','aac','-b:a','160k','-movflags','+faststart','-t',f"{v.N/FPS:.3f}",d+'/f.mp4'],check=True)
         subprocess.run(['mv',d+'/f.mp4',b+'.mp4'],check=True)
     q=g.get('post') or {};open(b+'.txt','w',encoding='utf8').write('\n'.join([q.get('caption',''),'',' '.join('#'+h.lstrip('#') for h in q.get('hashtags',[])),'','Contenido educativo con gráfico simulado. No es asesoramiento financiero.']).strip()+'\n')

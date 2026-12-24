@@ -21,6 +21,11 @@ El guion es el de siempre (`scenes` con `hook`, `cap` y `end`) más un bloque op
 Si falta `velas`, se arma solo con los textos del guion. Para usar la grabación vieja de la plataforma: `"formato": "plataforma"`.
 Para ver una hoja de control sin hacer el video: `python3 studio/velas/render.py <guion> <carpeta> --hoja`.
 
+## Qué estilo funciona (dato del dueño y de las estadísticas, 24/12/2026)
+"LUX la trampa" (videos/extras) rindió mucho mejor que los videos diarios anteriores. Es el estilo a seguir en los videos generados:
+desafío con pregunta en el primer título (si lleva `?` aparece solo una cuenta regresiva), velas en movimiento, un giro, la explicación y una pregunta final para comentar.
+Los videos que filma el dueño van aparte: no se reemplazan ni se cuentan en esta comparación.
+
 ## Reglas de contenido
 Todo es educativo. No se muestran ganancias ni resultados, no hay promesas ni "comprá/vendé". El simulador oculta lo que "ganarías".
 
