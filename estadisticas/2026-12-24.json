@@ -1,0 +1,308 @@
+{
+  "generado": "2026-12-24T09:32:39.459Z",
+  "youtube": {
+    "permisos": "https://www.googleapis.com/auth/yt-analytics.readonly https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/youtube.force-ssl",
+    "canal": {
+      "id": "UCs5WMDLY5hV6UOlGSQ1KpPw",
+      "nombre": "luxcriptos",
+      "suscriptores": 1210,
+      "vistas": 4178879,
+      "videos": 103
+    },
+    "ultimos": [
+      {
+        "id": "iO3BlSmCZh4",
+        "titulo": "Tu gráfico en el celular, sin distracciones. 📱 #Shorts",
+        "fecha": "2026-12-24",
+        "vistas": 2,
+        "likes": 0,
+        "comentarios": 0
+      },
+      {
+        "id": "K2z-07QGqsA",
+        "titulo": "¿Por qué el mismo gráfico parece subir y bajar a la vez? Por la temporalidad. ⏱️ #Shorts",
+        "fecha": "2026-12-23",
+        "vistas": 48,
+        "likes": 0,
+        "comentarios": 0
+      },
+      {
+        "id": "6SOO0LWkMM0",
+        "titulo": "El error 1 del que empieza: entrar sin stop loss. 🛑 #Shorts",
+        "fecha": "2026-12-22",
+        "vistas": 27,
+        "likes": 0,
+        "comentarios": 0
+      },
+      {
+        "id": "UXgZS6zhWxs",
+        "titulo": "BITCOIN A 70 K?",
+        "fecha": "2026-12-22",
+        "vistas": 3,
+        "likes": 1,
+        "comentarios": 0
+      },
+      {
+        "id": "W7Ix3-IBtlg",
+        "titulo": "¿Dónde están los soportes acá? Se lo pregunté a LUX IA 🤖📈 #Shorts",
+        "fecha": "2026-12-18",
+        "vistas": 11,
+        "likes": 0,
+        "comentarios": 0
+      },
+      {
+        "id": "Z1p73hzU2qk",
+        "titulo": "¿Y si tu gráfico te explicara lo que ve? 🤖📈 LUX IA #Shorts",
+        "fecha": "2026-12-17",
+        "vistas": 1,
+        "likes": 0,
+        "comentarios": 0
+      },
+      {
+        "id": "d9MRa-EbVos",
+        "titulo": "EL MEJOR INDICADOR DE TRADING & GRATIS",
+        "fecha": "2026-09-27",
+        "vistas": 3,
+        "likes": 0,
+        "comentarios": 0
+      },
+      {
+        "id": "CIcdFeTqVzc",
+        "titulo": "NUEVO INDICADOR BUY AND SELL DE TRADING ",
+        "fecha": "2026-09-06",
+        "vistas": 6,
+        "likes": 0,
+        "comentarios": 0
+      },
+      {
+        "id": "3Cm4buJ5QdM",
+        "titulo": "Indicador Premium para TRADING #trading",
+        "fecha": "2026-09-03",
+        "vistas": 1,
+        "likes": 0,
+        "comentarios": 0
+      },
+      {
+        "id": "7JINfqLJPD8",
+        "titulo": "INDICADOR PREMIUM DE TRADING",
+        "fecha": "2026-08-21",
+        "vistas": 6,
+        "likes": 0,
+        "comentarios": 0
+      },
+      {
+        "id": "y6O87h7eh-4",
+        "titulo": "Trading View PREMIUM GRATIS!!!!",
+        "fecha": "2026-08-20",
+        "vistas": 12,
+        "likes": 0,
+        "comentarios": 0
+      },
+      {
+        "id": "LuinH6R0H1I",
+        "titulo": "19 de agosto de 2026",
+        "fecha": "2026-08-19",
+        "vistas": 6,
+        "likes": 0,
+        "comentarios": 0
+      },
+      {
+        "id": "DtrkrH8mCaw",
+        "titulo": "LONG, SHORT. o no operas?",
+        "fecha": "2026-08-15",
+        "vistas": 11,
+        "likes": 0,
+        "comentarios": 0
+      }
+    ],
+    "ultimos28dias": {
+      "views": 152,
+      "estimatedMinutesWatched": 229,
+      "averageViewPercentage": 41.61,
+      "subscribersGained": 0,
+      "subscribersLost": 0,
+      "likes": -2,
+      "comments": 0,
+      "shares": 0
+    }
+  },
+  "instagram": {
+    "perfil": {
+      "id": "17841447516271020",
+      "followers_count": 13783,
+      "follows_count": 500,
+      "media_count": 27,
+      "username": "luxcriptos"
+    },
+    "ultimos": [
+      {
+        "id": "17970069327213377",
+        "tipo": "REELS",
+        "fecha": "2026-12-24",
+        "texto": "Tu gráfico en el celular, sin distracciones. 📱",
+        "likes": 0,
+        "comentarios": 0,
+        "link": "https://www.instagram.com/reel/DhUqAMOTKZt/",
+        "insights": {
+          "reach": 0,
+          "views": 0,
+          "saved": 0,
+          "shares": 0,
+          "total_interactions": 0
+        }
+      },
+      {
+        "id": "17907809871369295",
+        "tipo": "REELS",
+        "fecha": "2026-12-23",
+        "texto": "¿Por qué el mismo gráfico parece subir y bajar a la vez? Por la tempor",
+        "likes": 0,
+        "comentarios": 0,
+        "link": "https://www.instagram.com/reel/DhSD4kXyxsW/",
+        "insights": {
+          "reach": 25,
+          "views": 29,
+          "saved": 0,
+          "shares": 0,
+          "total_interactions": 0
+        }
+      },
+      {
+        "id": "18447600193181544",
+        "tipo": "REELS",
+        "fecha": "2026-12-22",
+        "texto": "El error #1 del que empieza: entrar sin stop loss. 🛑",
+        "likes": 0,
+        "comentarios": 0,
+        "link": "https://www.instagram.com/reel/DhQg0hMhcEA/",
+        "insights": {
+          "reach": 19,
+          "views": 23,
+          "saved": 0,
+          "shares": 0,
+          "total_interactions": 0
+        }
+      },
+      {
+        "id": "18134528332695546",
+        "tipo": "REELS",
+        "fecha": "2026-12-21",
+        "texto": "¿Qué información podemos obtener al analizar un gráfico de Bitcoin con",
+        "likes": 0,
+        "comentarios": 0,
+        "link": "https://www.instagram.com/reel/DhOpP-Gz7vC/",
+        "insights": {
+          "reach": 26,
+          "views": 33,
+          "saved": 0,
+          "shares": 0,
+          "total_interactions": 0
+        }
+      },
+      {
+        "id": "17922149019261861",
+        "tipo": "REELS",
+        "fecha": "2026-12-21",
+        "texto": "PARTE2 - Qué información podemos obtener al analizar un gráfico de Bit",
+        "likes": 0,
+        "comentarios": 0,
+        "link": "https://www.instagram.com/reel/DhOpIeCzgj-/",
+        "insights": {
+          "reach": 29,
+          "views": 40,
+          "saved": 0,
+          "shares": 0,
+          "total_interactions": 0
+        }
+      },
+      {
+        "id": "18005553600112644",
+        "tipo": "REELS",
+        "fecha": "2026-12-21",
+        "texto": "¿Qué información podemos obtener al analizar un gráfico de Bitcoin con",
+        "likes": 0,
+        "comentarios": 0,
+        "link": "https://www.instagram.com/reel/DhOpEUvTG4B/",
+        "insights": {
+          "reach": 88,
+          "views": 105,
+          "saved": 0,
+          "shares": 0,
+          "total_interactions": 0
+        }
+      },
+      {
+        "id": "18140515549738046",
+        "tipo": "REELS",
+        "fecha": "2026-12-18",
+        "texto": "¿Dónde están los soportes en este gráfico? 🤖📈",
+        "likes": 1,
+        "comentarios": 0,
+        "link": "https://www.instagram.com/reel/DhFtDFnhP50/",
+        "insights": {
+          "reach": 19,
+          "views": 33,
+          "saved": 0,
+          "shares": 0,
+          "total_interactions": 1
+        }
+      },
+      {
+        "id": "18121446857048618",
+        "tipo": "FEED",
+        "fecha": "2026-12-17",
+        "texto": "3 errores al marcar soportes y resistencias que te pueden costar caro ",
+        "likes": 0,
+        "comentarios": 0,
+        "link": "https://www.instagram.com/p/DhDf9-FjATU/"
+      },
+      {
+        "id": "18125681716954119",
+        "tipo": "REELS",
+        "fecha": "2026-12-16",
+        "texto": "¿Y si tu gráfico te explicara lo que ve? 🤖📈",
+        "likes": 1,
+        "comentarios": 0,
+        "link": "https://www.instagram.com/reel/DhBzGsCzTpU/",
+        "insights": {
+          "reach": 27,
+          "views": 37,
+          "saved": 0,
+          "shares": 0,
+          "total_interactions": 1
+        }
+      },
+      {
+        "id": "18079715000781034",
+        "tipo": "REELS",
+        "fecha": "2026-12-15",
+        "texto": "¿Y si tu gráfico te explicara lo que ve? 🤖📈",
+        "likes": 0,
+        "comentarios": 0,
+        "link": "https://www.instagram.com/reel/Dg-uV71Tu72/"
+      },
+      {
+        "id": "18033392366896537",
+        "tipo": "REELS",
+        "fecha": "2026-10-09",
+        "texto": "🚀 LUX MARKET | Trading automático e inteligente.",
+        "likes": 0,
+        "comentarios": 0,
+        "link": "https://www.instagram.com/reel/DeQap3zNbYb/"
+      },
+      {
+        "id": "17955053730081681",
+        "tipo": "REELS",
+        "fecha": "2026-09-30",
+        "texto": "Así se ve LUX Market en vivo, sobre un gráfico real 📊",
+        "likes": 0,
+        "comentarios": 0,
+        "link": "https://www.instagram.com/reel/Dd6cNZ7zsw0/"
+      }
+    ]
+  },
+  "tiktok": null,
+  "errores": [
+    "tiktok: token: invalid_grant"
+  ]
+}
