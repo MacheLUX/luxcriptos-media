@@ -1,7 +1,7 @@
 {
-  "generado": "2026-12-24T21:17:52.499Z",
+  "generado": "2026-12-24T23:40:18.142Z",
   "youtube": {
-    "permisos": "https://www.googleapis.com/auth/youtube.force-ssl https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/yt-analytics.readonly",
+    "permisos": "https://www.googleapis.com/auth/yt-analytics.readonly https://www.googleapis.com/auth/youtube.force-ssl https://www.googleapis.com/auth/youtube.upload",
     "canal": {
       "id": "UCs5WMDLY5hV6UOlGSQ1KpPw",
       "nombre": "luxcriptos",
@@ -14,8 +14,8 @@
         "id": "WFxPTOzAtp0",
         "titulo": "¿Caíste en la trampa? 👀 #Shorts",
         "fecha": "2026-12-24",
-        "vistas": 0,
-        "likes": 0,
+        "vistas": 212,
+        "likes": 3,
         "comentarios": 0
       },
       {
@@ -30,15 +30,15 @@
         "id": "iO3BlSmCZh4",
         "titulo": "Tu gráfico en el celular, sin distracciones. 📱 #Shorts",
         "fecha": "2026-12-24",
-        "vistas": 24,
-        "likes": 0,
+        "vistas": 26,
+        "likes": 1,
         "comentarios": 0
       },
       {
         "id": "K2z-07QGqsA",
         "titulo": "¿Por qué el mismo gráfico parece subir y bajar a la vez? Por la temporalidad. ⏱️ #Shorts",
         "fecha": "2026-12-23",
-        "vistas": 49,
+        "vistas": 51,
         "likes": 0,
         "comentarios": 0
       },
@@ -148,15 +148,15 @@
         "tipo": "REELS",
         "fecha": "2026-12-24",
         "texto": "¿Caíste en la trampa? 👀",
-        "likes": 0,
+        "likes": 2,
         "comentarios": 0,
         "link": "https://www.instagram.com/reel/DhWJfDHhkM3/",
         "insights": {
-          "reach": 0,
-          "views": 0,
+          "reach": 82,
+          "views": 101,
           "saved": 0,
           "shares": 0,
-          "total_interactions": 0
+          "total_interactions": 2
         }
       },
       {
@@ -168,8 +168,8 @@
         "comentarios": 0,
         "link": "https://www.instagram.com/reel/DhUqAMOTKZt/",
         "insights": {
-          "reach": 7,
-          "views": 12,
+          "reach": 12,
+          "views": 16,
           "saved": 0,
           "shares": 0,
           "total_interactions": 0
@@ -312,71 +312,81 @@
   "tiktok": {
     "permisos": "user.info.basic,user.info.profile,user.info.stats,video.list,video.upload",
     "perfil": {
+      "likes_count": 10,
+      "video_count": 8,
       "display_name": "LUX CRIPTOS",
-      "follower_count": 14,
-      "following_count": 9,
-      "likes_count": 7,
-      "video_count": 7
+      "follower_count": 15,
+      "following_count": 9
     },
     "ultimos": [
       {
+        "title": "¿Caíste en la trampa? 👀 Que el precio pase la resistencia no alcanza: mirá dónde CIERRA la vela. Comentá SÍ o NO 👇 Practicá gratis en luxcriptos.com #trading #aprendetrading #analisistecnico #velasjaponesas #criptomonedas Contenido educativo con gráfico simulado. No es asesoramiento financiero.",
+        "view_count": 36,
+        "comment_count": 0,
+        "create_time": 1798147803,
+        "id": "7722985671979273524",
+        "like_count": 2,
+        "share_count": 0,
+        "fecha": "2026-12-24"
+      },
+      {
+        "comment_count": 0,
         "create_time": 1798095635,
         "id": "7722761873002695988",
         "like_count": 0,
         "share_count": 0,
         "title": "¿Abriste un gráfico y no entendiste nada? 📊 LUX IA lo analiza con vos: tendencia, estructura, soportes, resistencias y posibles escenarios. Y te dibuja los niveles en el gráfico ✍️ La decisión siempre es tuya 🧠 👉 luxcriptos.com ¿Qué es lo que más te cuesta leer en un gráfico? Te leo 👇 Contenido educativo. No es asesoramiento financiero. #trading #criptomonedas #bitcoin #analisistecnico #inteligenciaartificial ",
-        "view_count": 78,
-        "comment_count": 0,
+        "view_count": 79,
         "fecha": "2026-12-24"
       },
       {
-        "create_time": 1798054749,
-        "id": "7722585702910659841",
-        "like_count": 3,
         "share_count": 0,
         "title": "¿Por qué el mismo gráfico parece subir y bajar a la vez? Por la temporalidad. ⏱️ 1D = tendencia grande · 4H = la semana · 15M = el día. Tip: dirección en la mayor, entrada en la menor. Serie «Trading en 30 segundos» #2. #trading #aprendetrading #temporalidades #analisistecnico     Contenido educativo. No es asesoramiento financiero. ",
-        "view_count": 103,
+        "view_count": 119,
         "comment_count": 0,
+        "create_time": 1798054749,
+        "id": "7722585702910659841",
+        "like_count": 4,
         "fecha": "2026-12-23"
       },
       {
+        "like_count": 0,
+        "share_count": 0,
+        "title": "El error #1 del que empieza: entrar sin stop loss. 🛑 El stop loss es tu límite: lo definís ANTES de entrar y sabés exactamente cuánto arriesgás. Serie «Trading en 30 segundos» #1 · Seguinos para la parte 2. #trading #aprendetrading #stoploss       Contenido educativo. No es asesoramiento financiero.  ",
         "view_count": 99,
         "comment_count": 0,
         "create_time": 1797959470,
         "id": "7722177022516120833",
-        "like_count": 0,
-        "share_count": 0,
-        "title": "El error #1 del que empieza: entrar sin stop loss. 🛑 El stop loss es tu límite: lo definís ANTES de entrar y sabés exactamente cuánto arriesgás. Serie «Trading en 30 segundos» #1 · Seguinos para la parte 2. #trading #aprendetrading #stoploss       Contenido educativo. No es asesoramiento financiero.  ",
         "fecha": "2026-12-22"
       },
       {
-        "view_count": 98,
-        "comment_count": 0,
-        "create_time": 1797894795,
         "id": "7721899153961307393",
         "like_count": 1,
         "share_count": 0,
         "title": "¿Qué información podemos obtener al analizar un gráfico de Bitcoin con inteligencia artificial? 📊 Hoy ponemos a prueba una herramienta de análisis técnico y vemos cómo interpreta tendencias, soportes y resistencias. 🤖 #Bitcoin #Trading #AnalisisTecnico #InteligenciaArtificial #Criptomonedas",
+        "view_count": 98,
+        "comment_count": 0,
+        "create_time": 1797894795,
         "fecha": "2026-12-21"
       },
       {
+        "comment_count": 0,
         "create_time": 1797738276,
         "id": "7721226923027795201",
         "like_count": 0,
         "share_count": 0,
         "title": "#ia #trader #analisistecnico #trading Lux Ia ya llegó a las gráficas, haciendo análisis técnico con LUX ",
         "view_count": 88,
-        "comment_count": 0,
         "fecha": "2026-12-20"
       },
       {
+        "like_count": 1,
+        "share_count": 0,
+        "title": "¿Dónde están los soportes en este gráfico? 👀 Se lo pregunté a LUX IA: marcó los niveles y explicó qué mirar en cada uno. La decisión siempre es tuya. Comentá LUX 👇 #trading #analisistecnico #soportesyresistencias #inteligenciaartificial #LuxCriptos",
         "view_count": 79,
         "comment_count": 0,
         "create_time": 1797604245,
         "id": "7720651396978117940",
-        "like_count": 1,
-        "share_count": 0,
-        "title": "¿Dónde están los soportes en este gráfico? 👀 Se lo pregunté a LUX IA: marcó los niveles y explicó qué mirar en cada uno. La decisión siempre es tuya. Comentá LUX 👇 #trading #analisistecnico #soportesyresistencias #inteligenciaartificial #LuxCriptos",
         "fecha": "2026-12-18"
       },
       {
