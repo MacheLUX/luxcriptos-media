@@ -24,3 +24,7 @@
 extras	youtube	short	¿Caíste en la trampa? 👀	videos/extras/lux-la-trampa.mp4	WFxPTOzAtp0
 extras	instagram	reel	¿Caíste en la trampa? 👀	videos/extras/lux-la-trampa.mp4	18081906446783636
 2026-12-24	tiktok	borrador	Tu gráfico en el celular, sin distracciones. 📱	videos/2026-12-24/2026-12-24-modo-foco.mp4	v_inbox_file~v2.7723046035329419284
+2026-12-25	youtube	short	Cada vela cuenta una pelea entre compradores y vendedores. 🕯️	videos/2026-12-25/2026-12-25-velas.mp4	2lmKI0xZhWU
+2026-12-25	instagram	reel	Cada vela cuenta una pelea entre compradores y vendedores. 🕯️	videos/2026-12-25/2026-12-25-velas.mp4	18362053867175791
+2026-12-25	instagram	historia	Cada vela cuenta una pelea entre compradores y vendedores. 🕯️	videos/2026-12-25/2026-12-25-velas.mp4	17884753185634406
+2026-12-25	tiktok	borrador	Cada vela cuenta una pelea entre compradores y vendedores. 🕯️	videos/2026-12-25/2026-12-25-velas.mp4	v_inbox_file~v2.7723142933607696385
