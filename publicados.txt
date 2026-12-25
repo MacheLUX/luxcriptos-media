@@ -23,3 +23,4 @@
 2026-12-24	tiktok	error	Tu gráfico en el celular, sin distracciones. 📱	videos/2026-12-24/2026-12-24-modo-foco.mp4	fallo
 extras	youtube	short	¿Caíste en la trampa? 👀	videos/extras/lux-la-trampa.mp4	WFxPTOzAtp0
 extras	instagram	reel	¿Caíste en la trampa? 👀	videos/extras/lux-la-trampa.mp4	18081906446783636
+2026-12-24	tiktok	borrador	Tu gráfico en el celular, sin distracciones. 📱	videos/2026-12-24/2026-12-24-modo-foco.mp4	v_inbox_file~v2.7723046035329419284
