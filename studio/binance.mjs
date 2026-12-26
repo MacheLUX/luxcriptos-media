@@ -26,8 +26,9 @@ if (fs.readFileSync(REG, "utf8").split("\n").some((l) => { const c = l.split("\t
 const alt = (f) => { const t = path.join(path.dirname(f), "tiktok", path.basename(f)); return fs.existsSync(t) ? t : f; };
 const mp4 = alt(base);
 const jpg = base.replace(/\.mp4$/, ".jpg");
+let nh = 0;   // Binance rechaza demasiados hashtags (error 220094): van los primeros 5
 const texto = fs.readFileSync(alt(base.replace(/\.mp4$/, ".txt")), "utf8")
-  .split("\n").filter((l) => !/👉|https?:|www\.|luxcriptos\.com|@\w/i.test(l)).join("\n").replace(/\n{3,}/g, "\n\n").trim();
+  .split("\n").filter((l) => !/👉|https?:|www\.|luxcriptos\.com|@\w/i.test(l)).join("\n").replace(/ ?#[\p{L}\p{N}_]+/gu, (h) => (++nh > 5 ? "" : h)).replace(/\n{3,}/g, "\n\n").trim();
 const seg = Number(execFileSync("ffprobe", ["-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", mp4]).toString());
 console.log("Video:", mp4, seg.toFixed(1) + " s\n---\n" + texto + "\n---");
 if (!K) { console.log("::warning::Binance Square: falta la clave BINANCE_SQUARE_OPENAPI_KEY, no se publica"); process.exit(0); }
