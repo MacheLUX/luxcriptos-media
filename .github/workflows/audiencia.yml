@@ -1,0 +1,34 @@
+# Lee (sin publicar nada) de qué países son los seguidores de Instagram y a qué hora se conectan, para elegir el horario.
+name: Audiencia
+
+on:
+  workflow_dispatch:
+
+jobs:
+  leer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Leer
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+        run: |
+          node --input-type=module -e '
+          const E = process.env, G = (E.IG_TOKEN.startsWith("IG") ? "https://graph.instagram.com" : "https://graph.facebook.com") + "/v21.0/" + E.IG_USER_ID + "/insights?";
+          const leer = async (n, q) => { try {
+            const r = await (await fetch(G + q + "&access_token=" + encodeURIComponent(E.IG_TOKEN))).json();
+            if (r.error) return console.log("DATO", n, "error", r.error.code, r.error.message);
+            for (const d of r.data) {
+              if (d.values) for (const v of d.values) console.log("DATO", n, v.end_time, JSON.stringify(v.value));
+              const b = d.total_value?.breakdowns?.[0]?.results; if (b) console.log("DATO", n, b.sort((x, y) => y.value - x.value).slice(0, 12).map((x) => x.dimension_values.join("/") + "=" + x.value).join(" "));
+              else if (d.total_value) console.log("DATO", n, JSON.stringify(d.total_value));
+            }
+            if (!r.data.length) console.log("DATO", n, "sin datos");
+          } catch (e) { console.log("DATO", n, "fallo"); } };
+          const h = Math.floor(Date.now() / 1000), dia = 86400;
+          for (let i = 2; i < 9; i++) await leer("conectados", `metric=online_followers&period=lifetime&since=${h - (i + 1) * dia}&until=${h - i * dia}`);
+          for (const b of ["country", "age", "gender"]) { await leer("seguidores-" + b, `metric=follower_demographics&period=lifetime&metric_type=total_value&breakdown=${b}`); }
+          await leer("alcance-28d", `metric=reach&period=day&metric_type=total_value&breakdown=follow_type&since=${h - 28 * dia}&until=${h}`);
+          await leer("clics-web-28d", `metric=website_clicks,profile_views&period=day&metric_type=total_value&since=${h - 28 * dia}&until=${h}`);
+          '
