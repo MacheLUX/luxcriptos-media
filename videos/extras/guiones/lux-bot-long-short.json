@@ -1,0 +1,141 @@
+{
+  "serie": "Bot de LUX",
+  "symbol": "BTCUSDT",
+  "tf": "15m",
+  "scenes": [
+    {
+      "dur": 3,
+      "hook": "¿Cansado de mirar gráficos todo el día?"
+    },
+    {
+      "dur": 4,
+      "hook": "",
+      "cap": "Pone entrada, stop y objetivo. *Nadie tocó nada*"
+    },
+    {
+      "dur": 4,
+      "cap": "Otra vez solo, con el *stop ya puesto*"
+    },
+    {
+      "dur": 4,
+      "cap": "Tocó el stop. *Ningún bot acierta siempre*"
+    },
+    {
+      "dur": 4,
+      "cap": "No se cansa ni se enoja: *sigue las reglas*"
+    },
+    {
+      "dur": 4,
+      "cap": "Automático, en *MT5 y BingX*"
+    },
+    {
+      "dur": 4,
+      "end": {
+        "title": "Conocé el<br>*bot de LUX*",
+        "sub": "luxcriptos.com"
+      }
+    }
+  ],
+  "post": {
+    "caption": "¿Cansado de mirar gráficos todo el día? 👀\nCreamos un bot que opera solo 🤖\nAbre la posición con entrada, stop y objetivo. Y sí: también pierde. Ningún bot acierta siempre.\n\n¿Lo dejarías operar solo? Comentá SÍ o NO 👇\n\n👉 Conocé el bot de LUX: luxcriptos.com",
+    "hashtags": [
+      "trading",
+      "botdetrading",
+      "tradingautomatico",
+      "aprendetrading",
+      "analisistecnico",
+      "gestionderiesgo"
+    ]
+  },
+  "id": "lux-bot-long-short",
+  "velas": {
+    "patron": "bot",
+    "titulos": [
+      [
+        "¿TODO EL DÍA",
+        "*MIRANDO GRÁFICOS?*"
+      ],
+      [
+        "ABRE *LONG*",
+        "ÉL SOLO"
+      ],
+      [
+        "AHORA ABRE",
+        "*SHORT*"
+      ],
+      [
+        "TAMBIÉN",
+        "*PIERDE*"
+      ],
+      [
+        "¿CUÁL ES LA",
+        "*DIFERENCIA?*"
+      ],
+      [
+        "OPERA SOLO,",
+        "*VOS CONTROLÁS*"
+      ]
+    ],
+    "final": [
+      "¿LO DEJARÍAS",
+      "*OPERAR SOLO?*"
+    ],
+    "cta": "Comentá SÍ o NO",
+    "portada": [
+      "¿CANSADO DE",
+      "*MIRAR GRÁFICOS?*"
+    ],
+    "gancho": "Mirá lo que hace este bot",
+    "vela": 31,
+    "lux": {
+      "reto": [
+        "CONOCÉ EL",
+        "*BOT DE LUX*"
+      ],
+      "boton": "Mirá cómo funciona",
+      "url": "luxcriptos.com"
+    },
+    "tiktok": {
+      "titulos": [
+        [
+          "¿TODO EL DÍA",
+          "*MIRANDO GRÁFICOS?*"
+        ],
+        [
+          "ABRE *LONG*",
+          "ÉL SOLO"
+        ],
+        [
+          "AHORA ABRE",
+          "*SHORT*"
+        ],
+        [
+          "TAMBIÉN",
+          "*PIERDE*"
+        ],
+        [
+          "¿CUÁL ES LA",
+          "*DIFERENCIA?*"
+        ],
+        [
+          "OPERA SOLO,",
+          "*VOS CONTROLÁS*"
+        ]
+      ],
+      "textos": [
+        "Pone entrada, stop y objetivo. *Nadie tocó nada*",
+        "Otra vez solo, con el *stop ya puesto*",
+        "Tocó el stop. *Ningún bot acierta siempre*",
+        "No se cansa ni se enoja: *sigue las reglas*",
+        "El riesgo se define *antes de empezar*"
+      ],
+      "portada": [
+        "¿CANSADO DE",
+        "*MIRAR GRÁFICOS?*"
+      ],
+      "caption": "¿Cansado de mirar gráficos todo el día? 👀\nAsí decide un bot automático 🤖\nAbre con entrada, stop y objetivo. Y también pierde: ningún bot acierta siempre.\n\n¿Lo dejarías operar solo? Comentá SÍ o NO 👇"
+    },
+    "caja": true,
+    "cuenta": "Mirá lo que hace *este bot*"
+  }
+}

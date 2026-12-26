@@ -106,6 +106,23 @@ def senales(s,g):
     L=('senal',25,'LONG');S=('senal',38,'SHORT');M=('ma',);C=('ind',g.get('nombre','INDICADOR LUX')+' · EJEMPLO')
     return m,19.,[E(24.95,62,'n',[C,M]),E(35.5,46,'u',[C,M,L],'golpe'),E(40.9,60,'d',[C,M,S]),E(50.5,40,'d',[C,M,S],'golpe'),
       E(41.9,34,'u',[C,S,('zz',[(24,2421,'MÍN'),(36,2483,''),(41,2458,'MÍN MÁS ALTO')],UP)],'rebobinar',[(0,50.5),(.26,38.9),(.55,41.9),(1,41.9)]),E(57,34,'n',[C,M,S])]
+def bot(s,g):
+    """Un bot automático abre LONG y SHORT con entrada, stop y objetivo. La primera llega al objetivo y la segunda toca el stop."""
+    m=Mercado(s,[(0,2392),(7,2424),(12,2410),(18,2440),(24,2424),(25,2432),(30,2456),(32,2450),(36,2480),(38,2468),(41,2461),(44,2478),(46,2474),(51,2506),(54,2494),(60,2520)],1.5,3)
+    def cruce(i0,f):
+        for i in range(i0,len(m.v)):
+            for k,x in enumerate(m.v[i]):
+                if f(x):return i+k/59
+    a,b=25,38;ea,eb=float(m.v[a][30]),float(m.v[b][30]);t1=cruce(a+1,lambda x:x>=ea+30);t2=cruce(b+1,lambda x:x>=eb+16)
+    L=('senal',a,'LONG');S=('senal',b,'SHORT');M=('ma',);C=('ind','INDICADOR LUX CRIPTOS · EJEMPLO')
+    PL=('pos',a+.5,ea,ea-15,ea+30,'ENTRADA','STOP','OBJETIVO');PS=('pos',b+.5,eb,eb+16,eb-32,'ENTRADA','STOP','OBJETIVO')
+    B=lambda *e:('bot',e)
+    return m,19.,[E(24.95,62,'n',[C,M,B((0,'Analizando el gráfico...',ZG))]),
+      E(max(35.5,t1+1),42,'u',[C,M,PL,L,B((0,'Analizando el gráfico...',ZG),(a+.5,'LONG abierto · riesgo 1%',UP),(t1,'Cerró en el objetivo',UP))],'golpe'),
+      E(41.9,50,'d',[C,M,PS,S,B((0,'Analizando el gráfico...',ZG),(b+.5,'SHORT abierto · riesgo 1%',DN))]),
+      E(max(48.5,t2+1.2),40,'d',[C,M,PS,S,B((0,'SHORT abierto · riesgo 1%',DN),(t2,'Cerró en el stop',DN))],'golpe'),
+      E(41.9,50,'n',[C,M,PS,S,B((0,'Rebobinando...',ZG),(38.6,'Stop puesto desde el inicio',UP))],'rebobinar',[(0,max(48.5,t2+1.2)),(.26,37.6),(.6,41.9),(1,41.9)]),
+      E(57,34,'u',[C,M,B((0,'Analizando el gráfico...',ZG))])]
 def objetivos(s,g):
     m=Mercado(s,[(0,2430),(7,2476),(14,2430),(20,2436),(23,2440),(27,2454),(29,2447),(33,2466),(36,2458),(40,2463)],1.6,3)
     z=Z(2472,2479,'PRÓXIMA ZONA');b=('pos',24,2440,2425,2471,'ENTRADA','STOP LOSS','OBJETIVO');c=('pos',24,2440,2425,2448,'ENTRADA','STOP LOSS','MUY CERCA')

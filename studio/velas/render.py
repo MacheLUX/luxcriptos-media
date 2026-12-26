@@ -20,12 +20,15 @@ def partir(h):
 # Gancho a la plataforma: va en el cierre de TODOS los videos. Cada guion puede poner el suyo en velas.lux
 LUX=dict(reto=['AHORA','*PROBALO VOS*'],boton='Entrá sin registrarte',url='luxcriptos.com/probar')
 def plan(g):
-    v=g.get('velas') or {};seed=zlib.crc32(g['id'].encode())
+    v=dict(g.get('velas') or {})
+    if g.get('_tiktok'):v.update(v.get('tiktok') or {})   # velas.tiktok: textos propios para esa red
+    seed=zlib.crc32(g['id'].encode())
     esc=[s for s in g['scenes'] if not s.get('end')]
     caps=[]
     for s in esc[1:]:
         m=re.search(r"S\.cap\('(.+?)'\)",s.get('after') or '');c=s.get('cap') or (m and m.group(1))
         if c:caps.append(limpio(c))
+    caps=v.get('textos') or caps
     pat=v.get('patron');pat=pat if pat in P.TODOS else P.AUTO[seed%len(P.AUTO)]
     m,u0,es=P.TODOS[pat](seed%9973,v.get('datos') or {})
     if not v.get('patron'):es=[dict(e,ov=[o for o in e['ov'] if o[0]=='ma']) for e in es]   # sin patrón elegido: solo el gráfico, sin carteles de otro tema
@@ -96,7 +99,7 @@ class Video:
             hi=max(c.max() for c in q);lo=min(c.min() for c in q)
             for o in e['ov']:
                 if o[0]=='zona':hi=max(hi,o[2]+3);lo=min(lo,o[1]-3)
-                if o[0]=='pos':hi=max(hi,(o[4] or o[2])+4);lo=min(lo,(o[3] or o[2])-4)
+                if o[0]=='pos':q3=[x for x in o[2:5] if x];hi=max(hi,max(q3)+4);lo=min(lo,min(q3)-4)
                 if o[0]=='linea':hi=max(hi,o[1]+3);lo=min(lo,o[1]-3)
                 if o[0]=='rot':hi=max(hi,o[2]+6)
             cx.append(u);mi.append((hi+lo)/2);rg.append(max(34,(hi-lo)*1.2));sp.append(z)
@@ -138,7 +141,7 @@ class Video:
                 x=min(X(o[1]),2000);c.set_dash([10,10]);c.set_source_rgba(*GOLD,.8);c.set_line_width(4);c.move_to(x-sp*.5,Y0-30);c.line_to(x-sp*.5,Y1+90);c.stroke();c.set_dash([])
                 if x<X1+60:text(c,o[2],min(x-sp*.5,X1-90),Y0-44,32,'LuxBlack',GOLD,stroke=9)
             if o[0]=='pos':
-                _,ic,en,sl,tp,l0,l1,l2=o;x=max(0,X(ic-.5));w=(X1-x)*a
+                _,ic,en,sl,tp,l0,l1,l2=o;x=max(0,X(ic-.5));w=(X1-x)*a*ease((u-ic)/.5)
                 for lo,co in((sl,DN),(tp,UP)):
                     if lo:y0,y1=sorted((Y(en),Y(lo)));c.rectangle(x,y0,w,y1-y0);c.set_source_rgba(*co,.2);c.fill()
         lim=int(u)
@@ -171,7 +174,7 @@ class Video:
             if k=='pos':
                 _,ic,en,sl,tp,l0,l1,l2=o
                 for v,l,co in((en,l0,WH),(sl,l1,DN),(tp,l2,UP)):
-                    if v:c.set_line_width(4);c.set_source_rgba(*co,a);c.move_to(max(0,X(ic-.5)),Y(v));c.line_to(X1,Y(v));c.stroke();text(c,l,28,Y(v)+11,31,'LuxBlack',co,a=a,al=0,stroke=10)
+                    if v and u>=ic:c.set_line_width(4);c.set_source_rgba(*co,a);c.move_to(max(0,X(ic-.5)),Y(v));c.line_to(X1,Y(v));c.stroke();text(c,l,28,Y(v)+11,31,'LuxBlack',co,a=a,al=0,stroke=10)
             if k=='zz':
                 pts=[q for q in o[1] if q[0]<=u];c.set_line_width(6);c.set_source_rgba(*o[2],.9);c.set_line_join(C.LINE_JOIN_ROUND)
                 for i,v,_ in pts:c.line_to(X(i),Y(v))
@@ -182,6 +185,15 @@ class Video:
                 q=ease((et-.15)/.35);x=X(o[1])+sp*.33+22;ya,yb=Y(max(o[2:4])),Y(min(o[2:4]));c.set_line_width(6);c.set_source_rgb(*WH);c.move_to(x,ya);c.line_to(x+18,ya);c.line_to(x+18,ya+(yb-ya)*q);c.line_to(x,ya+(yb-ya)*q);c.stroke();text(c,o[4],x+34,(ya+yb)/2+13,38,'LuxBlack',a=q,al=0,stroke=10)
             if k=='circ' and u>=o[1]+.35 and X(o[1])>30:
                 q=back((et-.2)/.3);c.new_path();c.arc(X(o[1]),Y(o[2]),max(1,(max(34,sp*.6)+4*math.sin(t*8))*max(q,0)),0,7);c.set_source_rgb(*WH);c.set_line_width(6);c.stroke()
+            if k=='bot':
+                ud,tx,co=[q for q in o[1] if u>=q[0]][-1];nm='BOT AUTOMÁTICO' if p['tt'] else 'BOT DE LUX · AUTOMÁTICO'
+                rr(c,60,1384,810,124,28);c.set_source_rgba(.03,.035,.05,.97);c.fill_preserve();c.set_source_rgba(*co,.95);c.set_line_width(4);c.stroke()
+                rr(c,86,1412,76,66,18);c.set_source_rgb(*GOLD);c.fill();c.rectangle(121,1398,6,14);c.fill();c.arc(124,1397,7,0,7);c.fill()
+                pe=.12 if (t%2.4)<.12 else 1;c.set_source_rgb(.03,.035,.05)
+                for ex in(108,140):c.save();c.translate(ex,1438);c.scale(1,pe);c.arc(0,0,8,0,7);c.restore();c.fill()
+                rr(c,106,1458,36,7,3);c.fill()
+                text(c,nm,186,1432,36,'LuxBlack',GOLD,al=0);text(c,tx,186,1483,38,'LuxBold',WH if tuple(co)==(1,.80,.30) else co,al=0)
+                c.arc(836,1420,9,0,7);c.set_source_rgba(*UP,.55+.45*math.sin(t*6));c.fill()
             if k=='ind':
                 w=tw(c,o[1],'LuxBold',26)+66;rr(c,60,Y0-34,w,50,25);c.set_source_rgba(.03,.035,.05,.85);c.fill();c.arc(88,Y0-9,8,0,7);c.set_source_rgba(*UP,.55+.45*math.sin(t*5));c.fill();text(c,o[1],110,Y0,26,'LuxBold',al=0)
             if k=='senal' and u>=o[1]+.5 and X(o[1])>-60:
@@ -227,7 +239,7 @@ class Video:
             if pr0 and '?' in ''.join(e['head']):   # desafío: cuenta regresiva para que el espectador se juegue una respuesta
                 d=e['t1']/3;k=3-int(min(t/d,2.99));f=(t/d)%1;rr(c,60,1510,610,150,75);c.set_source_rgba(.03,.035,.05,.93);c.fill();c.set_line_width(11)
                 c.arc(135,1585,54,0,7);c.set_source_rgba(1,1,1,.14);c.stroke();c.arc(135,1585,54,-math.pi/2,-math.pi/2+2*math.pi*(1-f));c.set_source_rgb(*GOLD);c.stroke()
-                z=70*(1+.3*(1-ease(f*4)));text(c,str(k),135,1585+z*.36,z,'LuxBlack');text(c,'Pensá tu *respuesta*',222,1600,40,'LuxBold',al=0)
+                z=70*(1+.3*(1-ease(f*4)));text(c,str(k),135,1585+z*.36,z,'LuxBlack');text(c,p['v'].get('cuenta','Pensá tu *respuesta*'),222,1600,40 if 'cuenta' not in p['v'] else 36,'LuxBold',al=0)
             if e['cap']:
                 L=['']
                 for w in e['cap'].split(' '):
@@ -250,9 +262,15 @@ class Video:
     def portada(s,ruta):
         """Portada 1080x1920; lo importante queda en el centro 3:4 que muestra la grilla de Instagram."""
         p=s.p;v=p['v'];L=v.get('portada') or s.S[0]['head'];e=max(s.S,key=lambda e:abs(s.V[int(e['u'])].max()-s.V[max(0,int(e['ua']))].min()));u=v.get('vela',int(e['u']));a=max(0,u-6);q=s.V[a:u+1]
-        hi=max(x.max() for x in q);lo=min(x.min() for x in q);Y=lambda v:1470-(v-lo)/(hi-lo)*680
+        hi=max(x.max() for x in q);lo=min(x.min() for x in q);lo=min(lo,q[0][-1]-(hi-q[0][-1])*.5) if v.get('caja') else lo;Y=lambda v:1470-(v-lo)/(hi-lo)*680
         up=q[-1][-1]>=q[0][0];col=UP if up else DN;img=cv2.addWeighted(s.BG['u' if up else 'd'],1,s.BG['n'],.5,0);c0,c=surf();gs,gc=surf()
         for k in range(12):c.set_source_rgba(1,1,1,.05);c.set_line_width(2);c.move_to(0,740+k*70);c.line_to(W,740+k*70);c.stroke()
+        if v.get('caja'):   # portada con el dibujo de la posición
+            en,tp=q[0][-1],hi;sl=en-(tp-en)*.45
+            for z0,z1,cc in((tp,en,UP),(en,sl,DN)):c.rectangle(165,Y(z0),W-165,Y(z1)-Y(z0));c.set_source_rgba(*cc,.2);c.fill()
+            for z0,cc,l in((tp,UP,''),(en,WH,'ENTRADA'),(sl,DN,'STOP')):
+                c.set_source_rgb(*cc);c.set_line_width(5);c.move_to(165,Y(z0));c.line_to(W,Y(z0));c.stroke()
+                if l:text(c,l,W-40,Y(z0)+(46 if l=='STOP' else -16),38,'LuxBlack',cc,al=1,stroke=10)
         for i,x in enumerate(q):
             o,k,h,l=x[0],x[-1],x.max(),x.min();cc=UP if k>=o else DN;X=90+i*150
             for g in((c,gc) if i>=len(q)-3 else(c,)):
@@ -284,6 +302,7 @@ def hacer(g,out):
         subprocess.run(['ffmpeg','-v','error','-y','-f','concat','-safe','0','-i',d+'/l.txt','-i',d+'/a.wav','-map','0:v','-map','1:a','-c:v','copy','-af','loudnorm=I=-14:TP=-1.5','-ar','48000','-c:a','aac','-b:a','160k','-movflags','+faststart','-t',f"{v.N/FPS:.3f}",d+'/f.mp4'],check=True)
         subprocess.run(['mv',d+'/f.mp4',b+'.mp4'],check=True)
     q=dict(g.get('post') or {})
+    if p['tt'] and p['v'].get('caption'):q['caption']=p['v']['caption']
     if p['tt']:q['caption']='\n\n'.join(x for x in q.get('caption','').split('\n\n') if 'luxcriptos.com' not in x)
     open(b+'.txt','w',encoding='utf8').write('\n'.join([q.get('caption',''),'',' '.join('#'+h.lstrip('#') for h in q.get('hashtags',[])),'','Contenido educativo con gráfico simulado. No es asesoramiento financiero.']).strip()+'\n')
     print(f"✓ Video {b}.mp4 ({v.N/FPS:.1f} s) + portada")
