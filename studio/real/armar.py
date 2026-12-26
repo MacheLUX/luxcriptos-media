@@ -31,7 +31,7 @@ def cruce(i0,f):
 L=dict(t='LONG',u=35.0,e=49554.,sl=49211.,tp=50240.);S=dict(t='SHORT',u=47.0,e=49729.,sl=50000.,tp=49187.)
 L['x']=cruce(35,lambda v:v>=L['tp']);S['x']=cruce(47,lambda v:v>=S['sl']);print('salidas',L['x'],S['x'])
 # ---- guion: tiempo -> vela
-SP=5.8;FIN=23.0;DUR=26.6
+SP=5.8;FIN=23.0;DUR=27.2
 TU=[(0,30.2),(SP,31.0),(8.5,35.0),(9.3,35.25),(13.4,L['x']),(14.1,45.75),(15.3,47.0),(16.0,47.15),(18.6,S['x']),(19.5,50.1),(FIN,55.2),(DUR,55.9)]
 def U(t):return float(np.interp(t,*zip(*TU)))
 def cuando(u):return next(a[0]+(b[0]-a[0])*(u-a[1])/(b[1]-a[1]) for a,b in zip(TU,TU[1:]) if a[1]<=u<=b[1])
@@ -174,11 +174,16 @@ def cuadro(n):
                 q=ease((et-j*.10)/.32) if e[0]>0 else ease((et+.4-j*.05)/.32)
                 y=yb+j*z*1.13+26*(1-q);c.save();c.rectangle(0,yb+j*z*1.13-z*1.05,W,z*1.42);c.clip();tx(c,l,60,y,'x',z,GOLD if j else WH,q);c.restore()
     else:
-        et=t-FIN;k=ease(et/.5);c.save();z=230/LOGO.get_width();c.translate(W/2-115,470);rr(c,0,0,230,230*LOGO.get_height()/LOGO.get_width(),26);c.clip();c.scale(z,z);c.set_source_surface(LOGO,0,0);c.paint_with_alpha(k);c.restore()
-        for j,l in enumerate(('¿Lo dejarías','operar solo?')):q=ease((et-.1-j*.1)/.35);tx(c,l,W/2,900+j*112+24*(1-q),'x',100,GOLD if j else WH,q,al=.5)
-        q=ease((et-.45)/.35);w=tw(c,'Comentá SÍ o NO','b',42)+96;rr(c,W/2-w/2,1098,w,96,48);c.set_source_rgba(*GOLD,q);c.fill();tx(c,'Comentá SÍ o NO',W/2,1161,'b',42,(.05,.05,.06),q,al=.5)
-        q=ease((et-.7)/.35);tx(c,'Seguinos para ver más' if TT else 'Conocé el bot en luxcriptos.com',W/2,1262,'s',36,WH,q,al=.5)
-        tx(c,'Precio real de BTC. Operaciones de ejemplo, no resultados del bot.',W/2,1420,'r',25,TX,q*.8,al=.5);tx(c,'Contenido educativo. No es asesoramiento financiero. Operar conlleva riesgo.',W/2,1456,'r',25,TX,q*.8,al=.5)
+        import render as R
+        et=t-FIN;cx=W/2;OR=(1,.80,.30);q=R.back(et/.4);k=300/LOGO.get_width()*max(q,.01);c.save();c.translate(cx,500);c.scale(k,k);c.set_source_surface(LOGO,-LOGO.get_width()/2,-LOGO.get_height()/2);c.paint();c.restore()
+        FR=('¿LO DEJARÍAS','*OPERAR SOLO?*') if TT else ('CONOCÉ EL','*BOT DE LUX*');bt='Comentá SÍ o NO' if TT else 'Mirá cómo funciona'
+        for j,l in enumerate(FR):
+            if et>.15+j*.1:z=R.entra(c,l,'LuxBlack',118,900);q=R.back((et-.15-j*.1)/.3);c.save();c.translate(cx,850+j*130);c.scale(max(q,.01),max(q,.01));R.text(c,l,0,0,z,'LuxBlack',stroke=16);c.restore()
+        if et>.6:q=max(.01,R.back((et-.6)/.35)*(1+.02*math.sin(t*7)));z=R.entra(c,bt,'LuxBlack',54,700);w=R.tw(c,bt,'LuxBlack',z)+110;c.save();c.translate(cx,1130);c.scale(q,q);R.rr(c,-w/2,-62,w,124,62);c.set_source_rgb(*OR);c.fill();R.text(c,bt,0,19,z,'LuxBlack',(.04,.04,.05));c.restore()
+        a_=ease((et-.9)/.3)
+        if TT:R.text(c,'Seguinos para aprender más',cx,1285,42,'LuxBold',a=a_)
+        else:R.text(c,'*luxcriptos.com*',cx,1280,64,'LuxBlack',a=a_);R.text(c,'¿Lo dejarías operar solo? Comentá SÍ o NO',cx,1350,34,'LuxSemi',a=a_*.9)
+        R.text(c,'Precio real de BTC. Operaciones de ejemplo, no resultados del bot.',cx,1430,26,'LuxSemi',a=a_*.7);R.text(c,'No es asesoramiento financiero. Operar conlleva riesgo.',cx,1470,26,'LuxSemi',a=a_*.7)
     s.flush();A=np.frombuffer(s.get_data(),np.uint8).reshape(H,W,4)
     return cv2.add(cv2.multiply(out,cv2.cvtColor(255-A[:,:,3],cv2.COLOR_GRAY2BGR),scale=1/255.),A[:,:,:3].copy())
 def tramo(q):
