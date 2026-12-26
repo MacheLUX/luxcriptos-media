@@ -1,0 +1,97 @@
+{
+  "serie": "Indicadores",
+  "symbol": "BTCUSDT",
+  "tf": "15m",
+  "scenes": [
+    {
+      "dur": 3,
+      "hook": "¿*Long* o short?"
+    },
+    {
+      "dur": 4,
+      "hook": "",
+      "cap": "El indicador LUX ve fuerza hacia arriba y marca *LONG*"
+    },
+    {
+      "dur": 4,
+      "cap": "Después marca *SHORT.* ¿Lo seguís a ciegas?"
+    },
+    {
+      "dur": 4,
+      "cap": "El precio siguió subiendo. *Ningún indicador acierta siempre.*"
+    },
+    {
+      "dur": 4,
+      "cap": "El mínimo era *más alto:* el SHORT iba contra la tendencia"
+    },
+    {
+      "dur": 4,
+      "cap": "Usala como alerta: *mirá la tendencia* y definí tu stop antes."
+    },
+    {
+      "dur": 4,
+      "end": {
+        "title": "Probá los<br>*indicadores*",
+        "sub": "luxcriptos.com/probar"
+      }
+    }
+  ],
+  "post": {
+    "caption": "¿Long o short? 👀\nEl indicador marcó dos veces y una falló. La diferencia estaba en la tendencia.\n\nUna marca es una alerta, no una orden. ¿La habrías seguido? Comentá SÍ o NO 👇\n\n👉 Abrí el gráfico y probá los indicadores: luxcriptos.com/probar (sin registrarte)",
+    "hashtags": [
+      "trading",
+      "aprendetrading",
+      "indicadores",
+      "analisistecnico",
+      "gestionderiesgo",
+      "educacionfinanciera"
+    ]
+  },
+  "id": "lux-long-o-short",
+  "velas": {
+    "patron": "senales",
+    "titulos": [
+      [
+        "¿LONG",
+        "O *SHORT?*"
+      ],
+      [
+        "LUX ABRE",
+        "*LONG*"
+      ],
+      [
+        "AHORA ABRE",
+        "*SHORT*"
+      ],
+      [
+        "ESTA VEZ",
+        "*FALLÓ*"
+      ],
+      [
+        "LA PISTA",
+        "*ESTABA ACÁ*"
+      ],
+      [
+        "LA MARCA AVISA,",
+        "*VOS DECIDÍS*"
+      ]
+    ],
+    "final": [
+      "¿LA HABRÍAS",
+      "*SEGUIDO?*"
+    ],
+    "cta": "Comentá SÍ o NO",
+    "portada": [
+      "¿LONG",
+      "O *SHORT?*"
+    ],
+    "gancho": "Una de las dos falla",
+    "vela": 36,
+    "lux": {
+      "reto": [
+        "PROBÁ LOS",
+        "*INDICADORES*"
+      ]
+    }
+  }
+}

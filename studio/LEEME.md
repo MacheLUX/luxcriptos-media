@@ -20,6 +20,8 @@ El guion es el de siempre (`scenes` con `hook`, `cap` y `end`) más un bloque op
 
 - `lux`: gancho a la plataforma, **obligatorio en todos los videos**. `reto` son dos líneas cortas que invitan a hacer en LUX lo que se acaba de explicar (ej. `["MARCÁ VOS", "*LA ZONA*"]`). El cierre muestra el reto, el botón y `luxcriptos.com/probar`; la pregunta para comentar queda abajo, más chica. El texto del posteo repite la invitación con 👉. Prometer solo funciones que existan y no decir que la cuenta demo funciona sin registrarse.
 
+**TikTok** usa otra versión, en `videos/AAAA-MM-DD/tiktok/` (video y texto): sin web ni invitación a registrarse, y cierra con la pregunta. Sus normas no permiten llevar gente afuera hacia servicios financieros de alto riesgo.
+
 Si falta `velas`, se arma solo con los textos del guion. Para usar la grabación vieja de la plataforma: `"formato": "plataforma"`.
 Para ver una hoja de control sin hacer el video: `python3 studio/velas/render.py <guion> <carpeta> --hoja`.
 

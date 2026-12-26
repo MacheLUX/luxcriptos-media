@@ -100,6 +100,12 @@ def ordenes(s,g):
     m=Mercado(s,[(0,2460),(8,2440),(15,2466),(22,2456),(25,2462),(29,2448),(31,2438),(35,2456),(41,2476),(46,2470)],1.6,3)
     L=('linea',2436,'LIMIT: ESPERA ACÁ',ZG)
     return m,19.,[E(23),E(25,64,'n',[('rot',24,2480,'A MERCADO: YA',UP)],'golpe'),E(31.9,56,'n',[L]),E(38,50,'n',[('linea',2424,'NO LLEGÓ',DN)]),E(45,44)]
+def senales(s,g):
+    """Indicador de ejemplo que marca LONG y SHORT; la segunda marca falla a propósito (ningún indicador acierta siempre)."""
+    m=Mercado(s,[(0,2392),(7,2424),(12,2410),(18,2440),(24,2424),(25,2432),(30,2456),(32,2450),(36,2480),(38,2468),(41,2461),(44,2480),(47,2478),(51,2506),(54,2494),(60,2520)],1.5,3)
+    L=('senal',25,'LONG');S=('senal',38,'SHORT');M=('ma',);C=('ind',g.get('nombre','INDICADOR LUX')+' · EJEMPLO')
+    return m,19.,[E(24.95,62,'n',[C,M]),E(35.5,46,'u',[C,M,L],'golpe'),E(40.9,60,'d',[C,M,S]),E(50.5,40,'d',[C,M,S],'golpe'),
+      E(41.9,34,'u',[C,S,('zz',[(24,2421,'MÍN'),(36,2483,''),(41,2458,'MÍN MÁS ALTO')],UP)],'rebobinar',[(0,50.5),(.26,38.9),(.55,41.9),(1,41.9)]),E(57,34,'n',[C,M,S])]
 def objetivos(s,g):
     m=Mercado(s,[(0,2430),(7,2476),(14,2430),(20,2436),(23,2440),(27,2454),(29,2447),(33,2466),(36,2458),(40,2463)],1.6,3)
     z=Z(2472,2479,'PRÓXIMA ZONA');b=('pos',24,2440,2425,2471,'ENTRADA','STOP LOSS','OBJETIVO');c=('pos',24,2440,2425,2448,'ENTRADA','STOP LOSS','MUY CERCA')

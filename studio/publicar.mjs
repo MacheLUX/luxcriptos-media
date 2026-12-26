@@ -125,7 +125,9 @@ async function tiktok() {
       console.log("· TikTok: autorización renovada y guardada");
     } else console.log("⚠ TikTok cambió la autorización (refresh token) y no hay GH_SECRETS_TOKEN para guardarla");
   }
-  const bytes = fs.readFileSync(mp4);
+  // Versión para TikTok (sin web ni invitación a registrarse); si no existe, se usa la común.
+  const paraTikTok = path.join(path.dirname(mp4), "tiktok", path.basename(mp4));
+  const bytes = fs.readFileSync(fs.existsSync(paraTikTok) ? paraTikTok : mp4);
   const ini = await (await fetch("https://open.tiktokapis.com/v2/post/publish/inbox/video/init/", {
     method: "POST", headers: { Authorization: "Bearer " + tk.access_token, "Content-Type": "application/json; charset=UTF-8" },
     body: JSON.stringify({ source_info: { source: "FILE_UPLOAD", video_size: bytes.length, chunk_size: bytes.length, total_chunk_count: 1 } }),
