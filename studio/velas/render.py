@@ -17,6 +17,8 @@ def partir(h):
     k=min(range(1,len(p)),key=lambda i:abs(len(' '.join(p[:i]))-len(' '.join(p[i:]))));a,b=' '.join(p[:k]),' '.join(p[k:])
     if a.count('*')%2:a+='*';b='*'+b
     return[a.upper(),b.upper()]
+# Gancho a la plataforma: va en el cierre de TODOS los videos. Cada guion puede poner el suyo en velas.lux
+LUX=dict(reto=['AHORA','*PROBALO VOS*'],boton='Entrá sin registrarte',url='luxcriptos.com/probar')
 def plan(g):
     v=g.get('velas') or {};seed=zlib.crc32(g['id'].encode())
     esc=[s for s in g['scenes'] if not s.get('end')]
@@ -36,7 +38,7 @@ def plan(g):
         d=3.0 if i==0 else min(4.2,max(2.7,1.35+len(cap)/21))
         e.update(t0=t,t1=t+d,ua=u,head=heads[i],cap=cap);u=e['u'];S.append(e);t+=d
     f=v.get('final') or ['¿QUÉ HARÍAS','*VOS?*'];end=next((s['end'] for s in g['scenes'] if s.get('end')),{})
-    return dict(g=g,v=v,m=m,S=S,fin=t,D=t+3.4,final=f,cta=v.get('cta','Contalo en comentarios'),sub=limpio(end.get('sub','')),seed=seed)
+    return dict(g=g,v=v,m=m,S=S,fin=t,D=t+4.0,final=f,cta=v.get('cta','Contalo en comentarios'),lux={**LUX,**(v.get('lux') or {})},sub=limpio(end.get('sub','')),seed=seed)
 
 # ---------- dibujo base
 ease=lambda x:1-(1-min(max(x,0),1))**3
@@ -209,8 +211,8 @@ class Video:
             b=cv2.resize(cv2.GaussianBlur(cv2.resize(img,(W//6,H//6),interpolation=cv2.INTER_AREA),(0,0),5),(W,H));img=cv2.addWeighted(img,1-end,cv2.convertScaleAbs(b,alpha=.42),end,0)
         sc,c=surf()
         if end<1:
-            c.push_group();rr(c,60,150,300,56,28);c.set_source_rgba(.03,.035,.05,.8);c.fill_preserve();c.set_source_rgba(*GOLD,.8);c.set_line_width(2);c.stroke();text(c,'LUX CRIPTOS',210,188,29,'LuxBlack',GOLD);text(c,'Gráfico simulado',905,187,25,'LuxSemi',a=.6,al=1)
-            hl={'n':GOLD,'u':UP,'d':DN}[e['tono']];pr0=e is s.S[0]
+            pr0=e is s.S[0];c.push_group();rr(c,60,150,300,56,28);c.set_source_rgba(.03,.035,.05,.8);c.fill_preserve();c.set_source_rgba(*GOLD,.8);c.set_line_width(2);c.stroke();text(c,'LUX CRIPTOS' if pr0 else 'LUXCRIPTOS.COM',210,188,29 if pr0 else 26,'LuxBlack',GOLD);text(c,'Gráfico simulado',905,187,25,'LuxSemi',a=.6,al=1)
+            hl={'n':GOLD,'u':UP,'d':DN}[e['tono']]
             for j,l in enumerate(e['head']):
                 q=1 if pr0 else back((et-j*.09)/.24)
                 if not l or(not pr0 and et<j*.09):continue
@@ -229,10 +231,10 @@ class Video:
             x=t/p['fin'];c.rectangle(0,0,W*x,8);c.set_source_rgb(*GOLD);c.fill();c.pop_group_to_source();c.paint_with_alpha(1-end)
         if end>0:
             et=t-p['fin'];cx=W/2;q=back(et/.4);k=300/s.logo.get_width()*max(q,.01);c.save();c.translate(cx,500);c.scale(k,k);c.set_source_surface(s.logo,-s.logo.get_width()/2,-s.logo.get_height()/2);c.paint();c.restore()
-            for j,l in enumerate(p['final']):
+            for j,l in enumerate(p['lux']['reto']):
                 if et>.15+j*.1:z=entra(c,l,'LuxBlack',118,900);q=back((et-.15-j*.1)/.3);c.save();c.translate(cx,850+j*130);c.scale(q,q);text(c,l,0,0,z,'LuxBlack',stroke=16);c.restore()
-            if et>.6:z=entra(c,p['cta'],'LuxBlack',54,700);q=back((et-.6)/.35)*(1+.02*math.sin(t*7));w=tw(c,p['cta'],'LuxBlack',z)+110;c.save();c.translate(cx,1130);c.scale(q,q);rr(c,-w/2,-62,w,124,62);c.set_source_rgb(*GOLD);c.fill();text(c,p['cta'],0,19,z,'LuxBlack',(.04,.04,.05));c.restore()
-            a=ease((et-.9)/.3);text(c,'Practicá gratis en *luxcriptos.com*',cx,1290,42,'LuxBold',a=a);text(c,'Contenido educativo con gráfico simulado.',cx,1420,27,'LuxSemi',a=a*.65);text(c,'No es asesoramiento financiero. Operar conlleva riesgo.',cx,1460,27,'LuxSemi',a=a*.65)
+            if et>.6:z=entra(c,p['lux']['boton'],'LuxBlack',54,700);q=back((et-.6)/.35)*(1+.02*math.sin(t*7));w=tw(c,p['lux']['boton'],'LuxBlack',z)+110;c.save();c.translate(cx,1130);c.scale(q,q);rr(c,-w/2,-62,w,124,62);c.set_source_rgb(*GOLD);c.fill();text(c,p['lux']['boton'],0,19,z,'LuxBlack',(.04,.04,.05));c.restore()
+            a=ease((et-.9)/.3);text(c,'*'+p['lux']['url']+'*',cx,1275,58,'LuxBlack',a=a);text(c,re.sub(r'\w',lambda m:m[0].upper(),limpio(' '.join(p['final'])).replace('*','').lower(),count=1).replace('rsi','RSI').replace('fomo','FOMO')+' '+p['cta'],cx,1350,34,'LuxSemi',a=a*.9);text(c,'Contenido educativo con gráfico simulado.',cx,1420,27,'LuxSemi',a=a*.65);text(c,'No es asesoramiento financiero. Operar conlleva riesgo.',cx,1460,27,'LuxSemi',a=a*.65)
         return over(img,sc)
     def portada(s,ruta):
         """Portada 1080x1920; lo importante queda en el centro 3:4 que muestra la grilla de Instagram."""

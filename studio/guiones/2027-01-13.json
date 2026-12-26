@@ -35,7 +35,7 @@
     }
   ],
   "post": {
-    "caption": "Mercado lateral ↔️\nRebota entre techo y piso. Marcá el rango y mirá de qué lado sale. No operar también es decisión.\n\nSerie «Trading en 30 segundos».",
+    "caption": "Mercado lateral ↔️\nRebota entre techo y piso. Marcá el rango y mirá de qué lado sale. No operar también es decisión.\n\n👉 Abrí el gráfico y marcá el techo y el piso: luxcriptos.com/probar (sin registrarte)\n\nSerie «Trading en 30 segundos».",
     "hashtags": [
       "rango",
       "trading",
@@ -81,6 +81,12 @@
       "O *NADA?*"
     ],
     "gancho": "Mercado lateral",
-    "vela": 43
+    "vela": 43,
+    "lux": {
+      "reto": [
+        "¿HOY ESTÁ",
+        "*LATERAL?*"
+      ]
+    }
   }
 }

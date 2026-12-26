@@ -35,7 +35,7 @@
     }
   ],
   "post": {
-    "caption": "Medias móviles 〰️\nPromedian el precio y muestran la dirección. Van atrasadas: son ayuda, no señal mágica.\n\nSerie «Trading en 30 segundos».",
+    "caption": "Medias móviles 〰️\nPromedian el precio y muestran la dirección. Van atrasadas: son ayuda, no señal mágica.\n\n👉 Abrí el gráfico y mirá los indicadores en vivo: luxcriptos.com/probar (sin registrarte)\n\nSerie «Trading en 30 segundos».",
     "hashtags": [
       "mediasmoviles",
       "indicadores",
@@ -82,6 +82,12 @@
       "*ESA LÍNEA?*"
     ],
     "gancho": "Medias móviles en 20 segundos",
-    "vela": 47
+    "vela": 47,
+    "lux": {
+      "reto": [
+        "MIRALO",
+        "*EN VIVO*"
+      ]
+    }
   }
 }

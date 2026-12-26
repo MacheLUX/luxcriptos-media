@@ -35,7 +35,7 @@
     }
   ],
   "post": {
-    "caption": "Diario de trading 📓\nAnotá por qué entraste, dónde estaba el stop y qué sentiste. En un mes vas a ver tus patrones.\n\nSerie «Trading en 30 segundos».",
+    "caption": "Diario de trading 📓\nAnotá por qué entraste, dónde estaba el stop y qué sentiste. En un mes vas a ver tus patrones.\n\n👉 Abrí el gráfico y anotá tu primer análisis: luxcriptos.com/probar (sin registrarte)\n\nSerie «Trading en 30 segundos».",
     "hashtags": [
       "plandetrading",
       "trading",
@@ -89,6 +89,12 @@
       "*QUE ENSEÑA*"
     ],
     "gancho": "El hábito que más te enseña",
-    "vela": 34
+    "vela": 34,
+    "lux": {
+      "reto": [
+        "ANOTÁ TU",
+        "*PRIMER ANÁLISIS*"
+      ]
+    }
   }
 }

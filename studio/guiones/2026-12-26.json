@@ -35,7 +35,7 @@
     }
   ],
   "post": {
-    "caption": "Tendencia en 30 segundos 📈\nAlcista: máximos y mínimos más altos. Bajista: más bajos. Si no, lateral.\n\nSerie «Trading en 30 segundos».",
+    "caption": "Tendencia en 30 segundos 📈\nAlcista: máximos y mínimos más altos. Bajista: más bajos. Si no, lateral.\n\n👉 ¿Bitcoin está en tendencia ahora? Abrí el gráfico y fijate vos: luxcriptos.com/probar (sin registrarte)\n\nSerie «Trading en 30 segundos».",
     "hashtags": [
       "tendencia",
       "trading",
@@ -81,6 +81,12 @@
       "*TENDENCIA?*"
     ],
     "gancho": "Aprendé a verla en 20 segundos",
-    "vela": 28
+    "vela": 28,
+    "lux": {
+      "reto": [
+        "BUSCALA EN",
+        "*BITCOIN HOY*"
+      ]
+    }
   }
 }

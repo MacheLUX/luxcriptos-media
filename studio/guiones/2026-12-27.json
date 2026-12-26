@@ -35,7 +35,7 @@
     }
   ],
   "post": {
-    "caption": "Soportes y resistencias sin vueltas 🧱\nSon zonas donde el precio reaccionó antes. Pensalas como zonas, no como líneas exactas.\n\nSerie «Trading en 30 segundos».",
+    "caption": "Soportes y resistencias sin vueltas 🧱\nSon zonas donde el precio reaccionó antes. Pensalas como zonas, no como líneas exactas.\n\n👉 Abrí el gráfico y marcá tu primer soporte: luxcriptos.com/probar (sin registrarte)\n\nSerie «Trading en 30 segundos».",
     "hashtags": [
       "soportesyresistencias",
       "trading",
@@ -81,6 +81,12 @@
       "*REBOTA ACÁ?*"
     ],
     "gancho": "El precio tiene memoria",
-    "vela": 26
+    "vela": 26,
+    "lux": {
+      "reto": [
+        "MARCÁ VOS",
+        "*LA ZONA*"
+      ]
+    }
   }
 }

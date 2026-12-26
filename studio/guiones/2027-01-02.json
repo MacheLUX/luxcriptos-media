@@ -35,7 +35,7 @@
     }
   ],
   "post": {
-    "caption": "Checklist antes de entrar ✅\n1) ¿Dónde me equivoco? 2) ¿Cuánto arriesgo? 3) ¿Por qué entro?\n\nSerie «Trading en 30 segundos».",
+    "caption": "Checklist antes de entrar ✅\n1) ¿Dónde me equivoco? 2) ¿Cuánto arriesgo? 3) ¿Por qué entro?\n\n👉 Abrí el gráfico y respondé las 3 preguntas: luxcriptos.com/probar (sin registrarte)\n\nSerie «Trading en 30 segundos».",
     "hashtags": [
       "plandetrading",
       "trading",
@@ -89,6 +89,12 @@
       "*ENTRAR...*"
     ],
     "gancho": "3 preguntas antes de operar",
-    "vela": 34
+    "vela": 34,
+    "lux": {
+      "reto": [
+        "ARMÁ TU PLAN",
+        "*EN EL GRÁFICO*"
+      ]
+    }
   }
 }

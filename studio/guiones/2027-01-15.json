@@ -34,7 +34,7 @@
     }
   ],
   "post": {
-    "caption": "Tipos de orden 🧾\nA mercado: entrás ya. Limit: elegís el precio y esperás. Probalas en el simulador.\n\nSerie «Trading en 30 segundos».",
+    "caption": "Tipos de orden 🧾\nA mercado: entrás ya. Limit: elegís el precio y esperás. Probalas en el simulador.\n\n👉 Abrí el gráfico y marcá dónde pondrías tu orden limit: luxcriptos.com/probar (sin registrarte)\n\nSerie «Trading en 30 segundos».",
     "hashtags": [
       "trading",
       "aprendetrading",
@@ -79,6 +79,12 @@
       "O *ESPERÁS?*"
     ],
     "gancho": "Mercado vs. limit",
-    "vela": 31
+    "vela": 31,
+    "lux": {
+      "reto": [
+        "¿DÓNDE",
+        "*ESPERARÍAS?*"
+      ]
+    }
   }
 }

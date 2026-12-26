@@ -35,7 +35,7 @@
     }
   ],
   "post": {
-    "caption": "FOMO 😰\nEntrar por miedo a quedarte afuera suele ser entrar tarde y sin plan. Si no estaba en tu plan, dejala pasar.\n\nSerie «Trading en 30 segundos».",
+    "caption": "FOMO 😰\nEntrar por miedo a quedarte afuera suele ser entrar tarde y sin plan. Si no estaba en tu plan, dejala pasar.\n\n👉 Abrí el gráfico y mirá si hoy entrarías tarde: luxcriptos.com/probar (sin registrarte)\n\nSerie «Trading en 30 segundos».",
     "hashtags": [
       "psicologiadeltrading",
       "trading",
@@ -81,6 +81,12 @@
       "*AHORA?*"
     ],
     "gancho": "El enemigo silencioso",
-    "vela": 24
+    "vela": 24,
+    "lux": {
+      "reto": [
+        "¿HAY FOMO",
+        "*AHORA MISMO?*"
+      ]
+    }
   }
 }

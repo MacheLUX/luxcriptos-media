@@ -34,7 +34,7 @@
     }
   ],
   "post": {
-    "caption": "Simulador de trading 🎮\nPrecios reales, cuentas de práctica de 5K a 100K y riesgo calculado antes de entrar.\n\nHerramientas LUX #2 · Gratis en luxcriptos.com",
+    "caption": "Simulador de trading 🎮\nPrecios reales, cuentas de práctica de 5K a 100K y riesgo calculado antes de entrar.\n\n👉 Abrí el gráfico sin registrarte; para la cuenta demo, creá tu usuario: luxcriptos.com/probar",
     "hashtags": [
       "simulador",
       "herramientasdetrading",
@@ -81,6 +81,12 @@
       "*ARRIESGAR PLATA*"
     ],
     "gancho": "El simulador de LUX",
-    "vela": 26
+    "vela": 26,
+    "lux": {
+      "reto": [
+        "PROBÁ PRIMERO",
+        "*EL GRÁFICO*"
+      ]
+    }
   }
 }

@@ -35,7 +35,7 @@
     }
   ],
   "post": {
-    "caption": "Pullback ↩️\nUn retroceso dentro de una tendencia. Si rompe la estructura, ya no es pullback.\n\nSerie «Trading en 30 segundos».",
+    "caption": "Pullback ↩️\nUn retroceso dentro de una tendencia. Si rompe la estructura, ya no es pullback.\n\n👉 Abrí el gráfico y decidí: ¿pullback o cambio de tendencia?: luxcriptos.com/probar (sin registrarte)\n\nSerie «Trading en 30 segundos».",
     "hashtags": [
       "tendencia",
       "trading",
@@ -81,6 +81,12 @@
       "O *DESCANSA?*"
     ],
     "gancho": "Pullback explicado fácil",
-    "vela": 29
+    "vela": 29,
+    "lux": {
+      "reto": [
+        "¿HOY CAE",
+        "O *DESCANSA?*"
+      ]
+    }
   }
 }

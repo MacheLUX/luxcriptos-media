@@ -35,7 +35,7 @@
     }
   ],
   "post": {
-    "caption": "Apalancamiento ⚠️\nAgranda la posición… y también las pérdidas. Si estás empezando, practicá primero en un simulador.\n\nSerie «Trading en 30 segundos».",
+    "caption": "Apalancamiento ⚠️\nAgranda la posición… y también las pérdidas. Si estás empezando, practicá primero en un simulador.\n\n👉 Probá con la calculadora de riesgo qué cambia con apalancamiento: luxcriptos.com/probar (sin registrarte)\n\nSerie «Trading en 30 segundos».",
     "hashtags": [
       "apalancamiento",
       "gestionderiesgo",
@@ -86,6 +86,12 @@
       "*APALANCARTE?*"
     ],
     "gancho": "Arma de doble filo",
-    "vela": 34
+    "vela": 34,
+    "lux": {
+      "reto": [
+        "MIRÁ CUÁNTO",
+        "*ARRIESGÁS*"
+      ]
+    }
   }
 }

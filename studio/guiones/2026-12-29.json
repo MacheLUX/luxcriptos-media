@@ -35,7 +35,7 @@
     }
   ],
   "post": {
-    "caption": "Riesgo / beneficio en 30 segundos ⚖️\nEs la relación entre la distancia al stop y la distancia al objetivo. Se define antes de entrar.\n\nSerie «Trading en 30 segundos».",
+    "caption": "Riesgo / beneficio en 30 segundos ⚖️\nEs la relación entre la distancia al stop y la distancia al objetivo. Se define antes de entrar.\n\n👉 Sacá la cuenta con la calculadora de riesgo antes de entrar: luxcriptos.com/probar (sin registrarte)\n\nSerie «Trading en 30 segundos».",
     "hashtags": [
       "gestionderiesgo",
       "trading",
@@ -81,6 +81,12 @@
       "*ENTRAR?*"
     ],
     "gancho": "Riesgo vs. beneficio",
-    "vela": 26
+    "vela": 26,
+    "lux": {
+      "reto": [
+        "HACÉ LA CUENTA",
+        "*ANTES*"
+      ]
+    }
   }
 }

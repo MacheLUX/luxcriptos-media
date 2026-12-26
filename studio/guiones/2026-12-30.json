@@ -35,7 +35,7 @@
     }
   ],
   "post": {
-    "caption": "Volumen 📊\nTe dice cuánta gente participó en un movimiento. Sirve para confirmar, no como señal sola.\n\nSerie «Trading en 30 segundos».",
+    "caption": "Volumen 📊\nTe dice cuánta gente participó en un movimiento. Sirve para confirmar, no como señal sola.\n\n👉 Abrí el gráfico y revisá el último movimiento fuerte: luxcriptos.com/probar (sin registrarte)\n\nSerie «Trading en 30 segundos».",
     "hashtags": [
       "volumen",
       "trading",
@@ -81,6 +81,12 @@
       "*ESTA SUBA?*"
     ],
     "gancho": "El dato que muchos ignoran",
-    "vela": 25
+    "vela": 25,
+    "lux": {
+      "reto": [
+        "MIRÁ LA SUBA",
+        "*DE HOY*"
+      ]
+    }
   }
 }

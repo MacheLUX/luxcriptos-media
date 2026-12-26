@@ -35,7 +35,7 @@
     }
   ],
   "post": {
-    "caption": "RSI 🌡️\nMide la fuerza del movimiento de 0 a 100. En tendencias fuertes puede quedarse en extremos mucho tiempo.\n\nSerie «Trading en 30 segundos».",
+    "caption": "RSI 🌡️\nMide la fuerza del movimiento de 0 a 100. En tendencias fuertes puede quedarse en extremos mucho tiempo.\n\n👉 Abrí el gráfico y probá los indicadores: luxcriptos.com/probar (sin registrarte)\n\nSerie «Trading en 30 segundos».",
     "hashtags": [
       "rsi",
       "indicadores",
@@ -82,6 +82,12 @@
       "*EL RSI?*"
     ],
     "gancho": "El error de leerlo solo",
-    "vela": 28
+    "vela": 28,
+    "lux": {
+      "reto": [
+        "PROBÁ LOS",
+        "*INDICADORES*"
+      ]
+    }
   }
 }

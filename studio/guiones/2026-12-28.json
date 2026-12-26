@@ -34,7 +34,7 @@
     }
   ],
   "post": {
-    "caption": "La regla del 1% 🛡️\nDefinís cuánto arriesgás por operación y el tamaño sale de la distancia al stop loss. Una mala racha no te saca del juego.\n\nPracticalo gratis en el simulador de luxcriptos.com",
+    "caption": "La regla del 1% 🛡️\nDefinís cuánto arriesgás por operación y el tamaño sale de la distancia al stop loss. Una mala racha no te saca del juego.\n\n👉 Calculá tu 1% con la calculadora de riesgo: luxcriptos.com/probar (sin registrarte)",
     "hashtags": [
       "gestionderiesgo",
       "trading",
@@ -83,6 +83,12 @@
       "*ARRIESGÁS?*"
     ],
     "gancho": "La regla del 1%",
-    "vela": 32
+    "vela": 32,
+    "lux": {
+      "reto": [
+        "CALCULÁ",
+        "*TU RIESGO*"
+      ]
+    }
   }
 }

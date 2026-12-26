@@ -35,7 +35,7 @@
     }
   ],
   "post": {
-    "caption": "Cripto 24/7 🌙\nOpera todos los días, pero el fin de semana suele tener menos volumen. Que esté abierto no obliga a operar.\n\nSerie «Trading en 30 segundos».",
+    "caption": "Cripto 24/7 🌙\nOpera todos los días, pero el fin de semana suele tener menos volumen. Que esté abierto no obliga a operar.\n\n👉 El mercado cripto está abierto ahora: miralo en vivo: luxcriptos.com/probar (sin registrarte)\n\nSerie «Trading en 30 segundos».",
     "hashtags": [
       "bitcoin",
       "ethereum",
@@ -89,6 +89,12 @@
       "*NO DUERME*"
     ],
     "gancho": "El finde también se mueve",
-    "vela": 38
+    "vela": 38,
+    "lux": {
+      "reto": [
+        "ESTÁ ABIERTO",
+        "*AHORA*"
+      ]
+    }
   }
 }

@@ -35,7 +35,7 @@
     }
   ],
   "post": {
-    "caption": "Liquidación 💥\nEs el cierre forzado cuando el margen no alcanza. El stop loss tiene que estar siempre antes.\n\nSerie «Trading en 30 segundos».",
+    "caption": "Liquidación 💥\nEs el cierre forzado cuando el margen no alcanza. El stop loss tiene que estar siempre antes.\n\n👉 Calculá tu riesgo antes de entrar, no después: luxcriptos.com/probar (sin registrarte)\n\nSerie «Trading en 30 segundos».",
     "hashtags": [
       "apalancamiento",
       "gestionderiesgo",
@@ -86,6 +86,12 @@
       "*TE LIQUIDEN?*"
     ],
     "gancho": "Que no te pase",
-    "vela": 34
+    "vela": 34,
+    "lux": {
+      "reto": [
+        "CALCULALO",
+        "*ANTES DE ENTRAR*"
+      ]
+    }
   }
 }

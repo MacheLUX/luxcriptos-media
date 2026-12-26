@@ -35,7 +35,7 @@
     }
   ],
   "post": {
-    "caption": "Paciencia ⏳\nNo hace falta operar todos los días. Esperar tu configuración también es trabajo.\n\nSerie «Trading en 30 segundos».",
+    "caption": "Paciencia ⏳\nNo hace falta operar todos los días. Esperar tu configuración también es trabajo.\n\n👉 Abrí el gráfico y decidí: ¿hay algo claro o toca esperar?: luxcriptos.com/probar (sin registrarte)\n\nSerie «Trading en 30 segundos».",
     "hashtags": [
       "psicologiadeltrading",
       "trading",
@@ -81,6 +81,12 @@
       "*CLARO?*"
     ],
     "gancho": "No operes todos los días",
-    "vela": 31
+    "vela": 31,
+    "lux": {
+      "reto": [
+        "¿HOY VES",
+        "*ALGO CLARO?*"
+      ]
+    }
   }
 }

@@ -35,7 +35,7 @@
     }
   ],
   "post": {
-    "caption": "Parciales ✂️\nCerrar una parte antes del objetivo y, muchas veces, mover el stop a la entrada. Siempre definido en el plan.\n\nSerie «Trading en 30 segundos».",
+    "caption": "Parciales ✂️\nCerrar una parte antes del objetivo y, muchas veces, mover el stop a la entrada. Siempre definido en el plan.\n\n👉 Abrí el gráfico y marcá dónde tomarías la primera parte: luxcriptos.com/probar (sin registrarte)\n\nSerie «Trading en 30 segundos».",
     "hashtags": [
       "gestionderiesgo",
       "trading",
@@ -84,6 +84,12 @@
       "O *UNA PARTE?*"
     ],
     "gancho": "Tomar parciales, fácil",
-    "vela": 26
+    "vela": 26,
+    "lux": {
+      "reto": [
+        "PLANIFICÁ",
+        "*TU SALIDA*"
+      ]
+    }
   }
 }

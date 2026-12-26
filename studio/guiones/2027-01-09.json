@@ -35,7 +35,7 @@
     }
   ],
   "post": {
-    "caption": "Ruptura falsa 🪤\nEl precio rompe una zona y vuelve a entrar. Esperar el cierre de la vela filtra varias.\n\nSerie «Trading en 30 segundos».",
+    "caption": "Ruptura falsa 🪤\nEl precio rompe una zona y vuelve a entrar. Esperar el cierre de la vela filtra varias.\n\n👉 Abrí el gráfico y buscá la última ruptura falsa: luxcriptos.com/probar (sin registrarte)\n\nSerie «Trading en 30 segundos».",
     "hashtags": [
       "breakout",
       "trading",
@@ -81,6 +81,12 @@
       "O *ES TRAMPA?*"
     ],
     "gancho": "La pista está en la mecha",
-    "vela": 45
+    "vela": 45,
+    "lux": {
+      "reto": [
+        "ENCONTRÁ",
+        "*UNA TRAMPA*"
+      ]
+    }
   }
 }

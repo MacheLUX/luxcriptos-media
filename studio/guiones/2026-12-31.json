@@ -35,7 +35,7 @@
     }
   ],
   "post": {
-    "caption": "Sesiones del mercado ⏰\nAsia, Londres (3:00 NY / 5:00 ARG) y Nueva York (9:30 NY / 11:30 ARG). Cada una tiene su ritmo.\n\nSerie «Trading en 30 segundos».",
+    "caption": "Sesiones del mercado ⏰\nAsia, Londres (3:00 NY / 5:00 ARG) y Nueva York (9:30 NY / 11:30 ARG). Cada una tiene su ritmo.\n\n👉 Fijate qué bolsas están abiertas en este momento: luxcriptos.com/probar (sin registrarte)\n\nSerie «Trading en 30 segundos».",
     "hashtags": [
       "forex",
       "nuevayork",
@@ -82,6 +82,12 @@
       "*MUEVE AHORA?*"
     ],
     "gancho": "El mercado tiene horarios",
-    "vela": 38
+    "vela": 38,
+    "lux": {
+      "reto": [
+        "MIRÁ QUÉ BOLSA",
+        "*ESTÁ ABIERTA*"
+      ]
+    }
   }
 }

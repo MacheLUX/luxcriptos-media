@@ -35,7 +35,7 @@
     }
   ],
   "post": {
-    "caption": "Después de una pérdida 🧘\nPausa. Nada de operar para recuperar. Revisá si seguiste el plan y volvé tranquilo.\n\nSerie «Trading en 30 segundos».",
+    "caption": "Después de una pérdida 🧘\nPausa. Nada de operar para recuperar. Revisá si seguiste el plan y volvé tranquilo.\n\n👉 Abrí el gráfico y revisá tu última operación con calma: luxcriptos.com/probar (sin registrarte)\n\nSerie «Trading en 30 segundos».",
     "hashtags": [
       "psicologiadeltrading",
       "trading",
@@ -81,6 +81,12 @@
       "*¿Y AHORA?*"
     ],
     "gancho": "Lo primero después de perder",
-    "vela": 29
+    "vela": 29,
+    "lux": {
+      "reto": [
+        "VOLVÉ CON",
+        "*UN PLAN*"
+      ]
+    }
   }
 }

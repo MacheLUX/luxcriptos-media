@@ -35,7 +35,7 @@
     }
   ],
   "post": {
-    "caption": "5 reglas para empezar 🧭\nStop loss siempre · % chico por operación · temporalidad mayor primero · diario · simulador.\n\nSerie «Trading en 30 segundos» · repaso.",
+    "caption": "5 reglas para empezar 🧭\nStop loss siempre · % chico por operación · temporalidad mayor primero · diario · simulador.\n\n👉 Abrí el gráfico y empezá por la regla 1: luxcriptos.com/probar (sin registrarte)\n\nSerie «Trading en 30 segundos» · repaso.",
     "hashtags": [
       "gestionderiesgo",
       "trading",
@@ -89,6 +89,12 @@
       "*EMPEZAR BIEN*"
     ],
     "gancho": "Guardalo para repasar",
-    "vela": 34
+    "vela": 34,
+    "lux": {
+      "reto": [
+        "EMPEZÁ",
+        "*HOY*"
+      ]
+    }
   }
 }

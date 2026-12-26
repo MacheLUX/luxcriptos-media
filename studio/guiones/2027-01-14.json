@@ -36,7 +36,7 @@
     }
   ],
   "post": {
-    "caption": "Análisis top-down 🔭\nDiario para la dirección, 4H para las zonas, 15M para el detalle.\n\nSerie «Trading en 30 segundos».",
+    "caption": "Análisis top-down 🔭\nDiario para la dirección, 4H para las zonas, 15M para el detalle.\n\n👉 Abrí el gráfico y cambiá de temporalidad: la foto cambia: luxcriptos.com/probar (sin registrarte)\n\nSerie «Trading en 30 segundos».",
     "hashtags": [
       "temporalidades",
       "trading",
@@ -82,6 +82,12 @@
       "*DE CERCA?*"
     ],
     "gancho": "Analizá de arriba hacia abajo",
-    "vela": 50
+    "vela": 50,
+    "lux": {
+      "reto": [
+        "PASÁ DE 1D",
+        "*A 15M*"
+      ]
+    }
   }
 }

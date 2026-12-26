@@ -35,7 +35,7 @@
     }
   ],
   "post": {
-    "caption": "Objetivo (take profit) 🎯\nUsá la próxima zona importante y definilo antes de entrar, igual que el stop.\n\nSerie «Trading en 30 segundos».",
+    "caption": "Objetivo (take profit) 🎯\nUsá la próxima zona importante y definilo antes de entrar, igual que el stop.\n\n👉 Abrí el gráfico y marcá tu próximo objetivo: luxcriptos.com/probar (sin registrarte)\n\nSerie «Trading en 30 segundos».",
     "hashtags": [
       "takeprofit",
       "trading",
@@ -81,6 +81,12 @@
       "*EL OBJETIVO?*"
     ],
     "gancho": "¿Dónde poner el objetivo?",
-    "vela": 27
+    "vela": 27,
+    "lux": {
+      "reto": [
+        "MARCÁ VOS",
+        "*EL OBJETIVO*"
+      ]
+    }
   }
 }

@@ -35,7 +35,7 @@
     }
   ],
   "post": {
-    "caption": "Noticias económicas 📰\nEmpleo, inflación, tasas: pueden mover el precio de golpe. Revisá el calendario antes de operar.\n\nSerie «Trading en 30 segundos».",
+    "caption": "Noticias económicas 📰\nEmpleo, inflación, tasas: pueden mover el precio de golpe. Revisá el calendario antes de operar.\n\n👉 Abrí el gráfico y buscá la última vela de noticia: luxcriptos.com/probar (sin registrarte)\n\nSerie «Trading en 30 segundos».",
     "hashtags": [
       "noticias",
       "macroeconomia",
@@ -82,6 +82,12 @@
       "*ACÁ?*"
     ],
     "gancho": "Ojo con las noticias",
-    "vela": 30
+    "vela": 30,
+    "lux": {
+      "reto": [
+        "BUSCÁ LA VELA",
+        "*DE LA NOTICIA*"
+      ]
+    }
   }
 }
