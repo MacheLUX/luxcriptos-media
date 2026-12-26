@@ -59,3 +59,10 @@ El repo es **público**: las claves van solo en **Settings → Secrets and varia
 
 **LUX es el protagonista (26/12/2026):** el objetivo de cada video es que pregunten «¿qué plataforma es esa?». El gráfico se muestra como LUX ANALYST, LUX IA responde en pantalla y al final aparece la plataforma real. Los desafíos se hacen con `studio/real/desafio.py` y un guion de `studio/real/guiones/`.
 **Videos ya terminados:** se dejan en `videos/listos/AAAA-MM-DD/` (mp4, jpg, txt y la carpeta `tiktok/`) y ese día sale ese en lugar del automático. Los videos que graba el dueño van por acá.
+
+## Reglas vigentes (26/12/2026, reemplazan a las anteriores)
+- Del 27/12 al 2/1: sin publicidad directa de LUX (ni web, ni invitación, ni pantalla final de marca). Solo la marca chica arriba.
+- Series: LUX CHALLENGE (desafíos), SIN FILTRO. TRADING (dueño a cámara), DENTRO DE LUX (grabaciones reales de la plataforma).
+- No repetir formato dos días seguidos. No inventar experiencias del dueño. Preferir precios reales; si son simulados, decirlo.
+- Revisar cada video terminado antes de dejarlo en `videos/listos/`.
+- Los videos de la semana 1 se hacen con `studio/real/semana1/` (kit.py tiene las herramientas).
