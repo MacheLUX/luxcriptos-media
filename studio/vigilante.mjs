@@ -4,7 +4,7 @@
 import fs from "node:fs";
 
 const E = process.env;
-const fecha = process.argv[2] || new Intl.DateTimeFormat("en-CA", { timeZone: "America/New_York" }).format(new Date());
+const fecha = process.argv[2] || new Intl.DateTimeFormat("en-CA", { timeZone: "America/New_York" }).format(new Date(Date.now() - 6 * 36e5));   // si GitHub lo corre pasada la medianoche, revisa el día que terminó
 const log = fs.existsSync("publicados.txt") ? fs.readFileSync("publicados.txt", "utf8").split(/\r?\n/) : [];
 const hoy = log.map((l) => l.split("\t")).filter((c) => c[0] === fecha && (c[4] || "").includes(`videos/${fecha}/`));
 const ok = (red, tipo) => hoy.some((c) => c[1] === red && (!tipo || c[2] === tipo) && !/error/.test(c[2]));

@@ -21,7 +21,6 @@ concurrency:
 
 jobs:
   feed:
-    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.event == 'schedule'
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
@@ -36,9 +35,11 @@ jobs:
           BINANCE_SQUARE_OPENAPI_KEY: ${{ secrets.BINANCE_SQUARE_OPENAPI_KEY }}
           VIDEO: ${{ inputs.video }}
         run: |
-          F=$(TZ=America/New_York date +%F)
+          F=$(TZ=America/New_York date -d '6 hours ago' +%F)   # si GitHub se atrasa y pasa la medianoche, sigue siendo el video de ese día
           [ -z "$VIDEO" ] && VIDEO=$(ls videos/$F/*.mp4 2>/dev/null | head -1)
           [ -z "$VIDEO" ] && { echo "No hay video de $F"; exit 0; }
+          # Automático: solo si ese video ya salió en otra red (una prueba sin publicar no se sube).
+          if [ "$GITHUB_EVENT_NAME" = workflow_run ] && ! awk -F'\t' -v v="$VIDEO" '$5==v && $2!="binance" && $3!~/error/{f=1} END{exit !f}' publicados.txt; then echo "Todavía no salió en las otras redes"; exit 0; fi
           which ffprobe >/dev/null || { sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg >/dev/null; }
           node studio/binance.mjs "$VIDEO"
       - name: Anotar
