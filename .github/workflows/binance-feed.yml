@@ -4,7 +4,7 @@ name: Binance feed
 
 on:
   workflow_run:
-    workflows: ["LUX video diario"]
+    workflows: ["LUX video diario", "LUX vigilante"]   # el vigilante hace de reintento; nunca se repite
     types: [completed]
   workflow_dispatch:
     inputs:

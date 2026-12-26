@@ -8,9 +8,9 @@ on:
         description: "Ruta del video en el repo (con su .txt y su .jpg al lado)"
         required: true
       redes:
-        description: "Redes separadas por coma: youtube,instagram,tiktok"
+        description: "Redes separadas por coma: youtube,instagram,tiktok,binance"
         required: true
-        default: "youtube,instagram"
+        default: "youtube,instagram,tiktok,binance"
 
 permissions:
   contents: write
@@ -46,11 +46,20 @@ jobs:
           GH_SECRETS_TOKEN: ${{ secrets.GH_SECRETS_TOKEN }}
         run: |
           FALTAN=""
-          for r in ${REDES//,/ }; do   # nunca publica dos veces el mismo video en la misma red
+          for r in ${REDES//,/ }; do
+            [ "$r" = binance ] && continue   # va en el paso de abajo   # nunca publica dos veces el mismo video en la misma red
             if awk -F'\t' -v v="$VIDEO" -v r="$r" '$5==v && $2==r && $3!="error"{f=1} END{exit !f}' publicados.txt; then echo "· $r: ya estaba publicado"; else FALTAN="$FALTAN,$r"; fi
           done
           FALTAN="${FALTAN#,}"; [ -z "$FALTAN" ] && exit 0
           SOLO="$FALTAN" node studio/publicar.mjs "$VIDEO"
+      - name: Publicar en Binance feed
+        if: ${{ !cancelled() && contains(inputs.redes, 'binance') }}
+        env:
+          BINANCE_SQUARE_OPENAPI_KEY: ${{ secrets.BINANCE_SQUARE_OPENAPI_KEY }}
+          VIDEO: ${{ inputs.video }}
+        run: |
+          which ffprobe >/dev/null || { sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg >/dev/null; }
+          node studio/binance.mjs "$VIDEO"
       - name: Anotar
         if: always()
         run: |

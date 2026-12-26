@@ -24,6 +24,8 @@ if (!mp4) {
   if (ok("instagram", "reel") && !ok("instagram", "historia")) problemas.push("La historia de Instagram de hoy falló (el reel sí salió).");
 }
 
+if (mp4 && !ok("binance") && hoy.some((c) => c[1] === "binance")) problemas.push("El video de hoy falló en Binance Feed. Se vuelve a intentar solo después de esta revisión.");
+
 // Guiones para los próximos 7 días.
 const sinGuion = [];
 for (let i = 1; i <= 7; i++) {
