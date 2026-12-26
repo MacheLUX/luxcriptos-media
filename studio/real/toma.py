@@ -4,7 +4,7 @@ import glob
 M=[f for f in glob.glob('/tmp/r/f/s/**/selfie_segmentation.tflite',recursive=True)][0]
 it=Interpreter(M,num_threads=2);it.allocate_tensors();I=it.get_input_details()[0];O=it.get_output_details()[0]
 # nombre,clip,inicio,frames,(y0,alto),desenfoque
-T=[('s1','7578616',1.2,108,(60,1920)),('s2','7578620',17.5,84,(80,1920)),('s3','7578620',23.9,84,(850,900)),('s4','7578620',4.6,212,(850,900)),('s5','7578620',21.2,112,(850,900)),('s6','7578616',17.0,10,(60,1920))]
+T=[('s1','7578616',1.2,108,(60,1920)),('s2','7578620',17.5,84,(80,1920)),('s3','7578620',23.9,84,(850,900)),('s4','7578620',4.6,212,(850,900)),('s5','7578620',21.2,112,(850,900)),('s6','7578616',17.0,10,(60,1920)),('s5f','7578620',21.0,215,(80,1920))]
 g=np.random.default_rng(1)
 lut=np.arange(256)/255.;c=lut**1.06;c=c+.10*(c-.5)*(1-np.abs(2*c-1));LB=np.uint8(np.clip(c*1.06+.012,0,1)*255);LG=np.uint8(np.clip(c*1.0,0,1)*255);LR=np.uint8(np.clip(c*.985,0,1)*255);LU=np.dstack([LB,LG,LR]).reshape(1,256,3)
 for n,cl,t0,N,(y0,h) in T:
