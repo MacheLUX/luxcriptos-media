@@ -1,0 +1,49 @@
+# Publica en Binance Square (feed) el video del día, después de las otras redes, o uno a mano.
+# SOLO publica en el feed: ver el candado en studio/binance.mjs. Sin la clave en Secrets no hace nada.
+name: Binance feed
+
+on:
+  workflow_run:
+    workflows: ["LUX video diario"]
+    types: [completed]
+  workflow_dispatch:
+    inputs:
+      video:
+        description: "Ruta del video en el repo (vacío = el del día)"
+        required: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: binance-feed
+  cancel-in-progress: false
+
+jobs:
+  feed:
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.event == 'schedule'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Publicar en el feed
+        env:
+          BINANCE_SQUARE_OPENAPI_KEY: ${{ secrets.BINANCE_SQUARE_OPENAPI_KEY }}
+          VIDEO: ${{ inputs.video }}
+        run: |
+          F=$(TZ=America/New_York date +%F)
+          [ -z "$VIDEO" ] && VIDEO=$(ls videos/$F/*.mp4 2>/dev/null | head -1)
+          [ -z "$VIDEO" ] && { echo "No hay video de $F"; exit 0; }
+          which ffprobe >/dev/null || { sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg >/dev/null; }
+          node studio/binance.mjs "$VIDEO"
+      - name: Anotar
+        if: always()
+        run: |
+          git config user.name "LUX STUDIO"; git config user.email "lux-studio@users.noreply.github.com"
+          git add publicados.txt
+          git diff --cached --quiet || { git commit -m "Registro de Binance feed"; git pull --rebase origin main; git push origin HEAD:main; }
