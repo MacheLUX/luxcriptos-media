@@ -56,3 +56,6 @@ El repo es **público**: las claves van solo en **Settings → Secrets and varia
 2. Cargá estos Secrets: `IG_USER_ID` (el id de la cuenta de Instagram) e `IG_TOKEN`.
 
 **Regla del dueño (26/12/2026):** cuando el video habla de algo que LUX tiene (bot, gráficos, indicadores), se lo nombra siempre como propio, en la voz, los carteles y el texto: «el bot de LUX Criptos», nunca «un bot». En TikTok y Binance también va el nombre, pero sin web. Solo quedan afuera los videos puramente educativos sobre algo que no tiene que ver con LUX.
+
+**LUX es el protagonista (26/12/2026):** el objetivo de cada video es que pregunten «¿qué plataforma es esa?». El gráfico se muestra como LUX ANALYST, LUX IA responde en pantalla y al final aparece la plataforma real. Los desafíos se hacen con `studio/real/desafio.py` y un guion de `studio/real/guiones/`.
+**Videos ya terminados:** se dejan en `videos/listos/AAAA-MM-DD/` (mp4, jpg, txt y la carpeta `tiktok/`) y ese día sale ese en lugar del automático. Los videos que graba el dueño van por acá.

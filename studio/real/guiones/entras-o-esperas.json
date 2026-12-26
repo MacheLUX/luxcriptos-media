@@ -1,0 +1,357 @@
+{
+ "id": "2026-12-28-entras-o-esperas",
+ "portada": 0.9,
+ "mercado": {
+  "semilla": 31,
+  "puntos": [
+   [
+    0,
+    955
+   ],
+   [
+    8,
+    985
+   ],
+   [
+    13,
+    1000
+   ],
+   [
+    17,
+    983
+   ],
+   [
+    23,
+    1001
+   ],
+   [
+    27,
+    987
+   ],
+   [
+    31,
+    997
+   ],
+   [
+    33,
+    1013
+   ],
+   [
+    35,
+    1021
+   ],
+   [
+    38,
+    1012
+   ],
+   [
+    41,
+    1005
+   ],
+   [
+    42,
+    1007
+   ],
+   [
+    45,
+    1016
+   ],
+   [
+    48,
+    1030
+   ],
+   [
+    52,
+    1040
+   ],
+   [
+    56,
+    1036
+   ],
+   [
+    60,
+    1040
+   ]
+  ],
+  "ruido": 1.0,
+  "mecha": 2.6
+ },
+ "zona": [
+  1000,
+  1004,
+  13.2,
+  "RESISTENCIA"
+ ],
+ "pos": {
+  "lado": "LONG",
+  "u": 42.0,
+  "e": 1006,
+  "sl": 995,
+  "tp": 1028
+ },
+ "marcas": [
+  {
+   "u": 35,
+   "v": 1024,
+   "texto": "ENTRADA TARDE",
+   "color": "rojo",
+   "desde": 36.0,
+   "hasta": 43
+  }
+ ],
+ "escenas": [
+  {
+   "texto": "¿Entras, o esperas?",
+   "tipo": "g",
+   "titulos": [
+    [
+     0,
+     [
+      "¿ENTRAS",
+      "*O ESPERAS?*"
+     ]
+    ]
+   ],
+   "ruta": [
+    [
+     "ini",
+     31.6
+    ],
+    [
+     "fin",
+     33.7
+    ]
+   ]
+  },
+  {
+   "texto": "Se lo pregunté a la IA de LUX.",
+   "tipo": "luxia",
+   "trans": "flash",
+   "titulos": [
+    [
+     0,
+     [
+      "LE PREGUNTÉ",
+      "A *LUX IA*"
+     ]
+    ]
+   ]
+  },
+  {
+   "texto": "El precio rompe la zona con fuerza. Tienes tres segundos.",
+   "tipo": "g",
+   "trans": "zoom",
+   "cuenta": 1,
+   "extra": 1.6,
+   "titulos": [
+    [
+     0,
+     [
+      "A: *ENTRO YA*",
+      "B: *ESPERO*"
+     ]
+    ]
+   ],
+   "ruta": [
+    [
+     "ini",
+     33.0
+    ],
+    [
+     "fuerza",
+     34.9
+    ],
+    [
+     "fin",
+     35.9
+    ]
+   ]
+  },
+  {
+   "texto": "Muchos entran justo aquí, por miedo a quedarse afuera.",
+   "tipo": "s5f",
+   "trans": "golpe",
+   "titulos": [
+    [
+     0,
+     [
+      "ESO SE LLAMA",
+      "*FOMO*"
+     ]
+    ]
+   ]
+  },
+  {
+   "texto": "La IA de LUX marcó la zona, y me explicó esto: si el precio vuelve, la resistencia puede pasar a ser soporte.",
+   "tipo": "g",
+   "ia": 1,
+   "trans": "luz",
+   "globo": {
+    "y": 1235,
+    "texto": "Si el precio *vuelve* a 100.000, la resistencia puede pasar a ser *soporte*. Mira la reacción."
+   },
+   "titulos": [
+    [
+     0,
+     [
+      "MIRA LO QUE",
+      "*MARCÓ LUX IA*"
+     ]
+    ]
+   ],
+   "ruta": [
+    [
+     "ini",
+     35.5
+    ],
+    [
+     "fin",
+     37.4
+    ]
+   ]
+  },
+  {
+   "texto": "Y volvió. El que esperó tuvo mejor precio, y el stop más cerca.",
+   "tipo": "g",
+   "trans": "barrido",
+   "color": "verde",
+   "titulos": [
+    [
+     0,
+     [
+      "Y EL PRECIO",
+      "*VOLVIÓ*"
+     ]
+    ],
+    [
+     "mejor",
+     [
+      "MEJOR PRECIO",
+      "*STOP MÁS CERCA*"
+     ]
+    ]
+   ],
+   "ruta": [
+    [
+     "ini",
+     37.6
+    ],
+    [
+     "volvi",
+     41.4
+    ],
+    [
+     "mejor",
+     42.3
+    ],
+    [
+     "fin",
+     44.6
+    ]
+   ]
+  },
+  {
+   "texto": "Esta vez funcionó, y no siempre pasa. La IA de LUX no te dice qué comprar: te explica, y decides tú.",
+   "tipo": "g",
+   "trans": "barrido",
+   "color": "verde",
+   "titulos": [
+    [
+     0,
+     [
+      "ESTA VEZ",
+      "*FUNCIONÓ*"
+     ]
+    ],
+    [
+     "dice",
+     [
+      "LUX IA EXPLICA",
+      "*DECIDES TÚ*"
+     ]
+    ]
+   ],
+   "ruta": [
+    [
+     "ini",
+     44.8
+    ],
+    [
+     "siempre",
+     "tp"
+    ],
+    [
+     "fin",
+     51.5
+    ]
+   ]
+  },
+  {
+   "texto": "Esto es LUX ANALYST, la plataforma de LUX Criptos. Gráficos, alertas, y la IA de LUX, en tu celular.",
+   "tipo": "celular",
+   "trans": "luz",
+   "titulos": [
+    [
+     0,
+     [
+      "ESTO ES",
+      "*LUX ANALYST*"
+     ]
+    ]
+   ],
+   "chips": [
+    [
+     "Cripto · Oro · Forex",
+     300,
+     800
+    ],
+    [
+     "Alertas",
+     900,
+     960
+    ],
+    [
+     "LUX IA",
+     190,
+     1130
+    ],
+    [
+     "Cuenta demo",
+     860,
+     1300
+    ]
+   ]
+  },
+  {
+   "texto": "Pruébala gratis, sin registrarte, en luxcriptos.com",
+   "voz": "Pruébala gratis, sin registrarte, en Lux Criptos punto com.",
+   "tipo": "fin",
+   "trans": "luz",
+   "tt": {
+    "texto": "¿Ya la conocías? Cuéntame en los comentarios.",
+    "voz": "¿Ya la conocías? Cuéntame en los comentarios."
+   }
+  }
+ ],
+ "cierre": {
+  "ig": {
+   "titulo": [
+    "PRUEBA",
+    "*LUX ANALYST*"
+   ],
+   "boton": "Gratis y sin registrarte",
+   "linea": "*luxcriptos.com*",
+   "abajo": "¿Entraste o esperaste? Comenta A o B"
+  },
+  "tt": {
+   "titulo": [
+    "LUX",
+    "*ANALYST*"
+   ],
+   "boton": "by LUX CRIPTOS",
+   "linea": "¿Ya la conocías? Te leo"
+  }
+ },
+ "texto": "¿Entras o esperas? Se lo pregunté a LUX IA 🤖📈\nMarcó la zona y me explicó qué mirar. No te dice «compra» ni «vende»: te explica el gráfico y decides tú.\n\n¿Qué hiciste? Comenta A (entro ya) o B (espero) 👇\n\n👉 El gráfico es LUX ANALYST, la plataforma de LUX Criptos. Pruébala gratis y sin registrarte: luxcriptos.com/probar\n\n#trading #bitcoin #inteligenciaartificial #analisistecnico #luxcriptos\n\nContenido educativo con gráfico y operaciones simuladas. No es asesoramiento financiero. Operar conlleva riesgo. Voz generada con IA.",
+ "texto_tt": "¿Entras o esperas? Se lo pregunté a LUX IA 🤖📈\nComenta A (entro ya) o B (espero) 👇\n\nEl gráfico es LUX ANALYST, de LUX Criptos. LUX IA te explica lo que ve y decides tú.\n\n#trading #bitcoin #inteligenciaartificial #analisistecnico #luxcriptos\n\nContenido educativo con gráfico y operaciones simuladas. No es asesoramiento financiero. Operar conlleva riesgo. Voz generada con IA."
+}

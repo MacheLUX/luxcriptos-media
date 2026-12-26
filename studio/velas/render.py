@@ -230,7 +230,7 @@ class Video:
             b=cv2.resize(cv2.GaussianBlur(cv2.resize(img,(W//6,H//6),interpolation=cv2.INTER_AREA),(0,0),5),(W,H));img=cv2.addWeighted(img,1-end,cv2.convertScaleAbs(b,alpha=.42),end,0)
         sc,c=surf()
         if end<1:
-            pr0=e is s.S[0];c.push_group();rr(c,60,150,300,56,28);c.set_source_rgba(.03,.035,.05,.8);c.fill_preserve();c.set_source_rgba(*GOLD,.8);c.set_line_width(2);c.stroke();text(c,'LUX CRIPTOS' if pr0 or p['tt'] else 'LUXCRIPTOS.COM',210,188,29 if pr0 or p['tt'] else 26,'LuxBlack',GOLD);text(c,'Gráfico simulado',905,187,25,'LuxSemi',a=.6,al=1)
+            pr0=e is s.S[0];c.push_group();rr(c,60,150,300,56,28);c.set_source_rgba(.03,.035,.05,.8);c.fill_preserve();c.set_source_rgba(*GOLD,.8);c.set_line_width(2);c.stroke();text(c,'LUX CRIPTOS' if pr0 else 'LUX ANALYST',210,188,29,'LuxBlack',GOLD);text(c,'Gráfico simulado',905,187,25,'LuxSemi',a=.6,al=1)
             hl={'n':GOLD,'u':UP,'d':DN}[e['tono']]
             for j,l in enumerate(e['head']):
                 q=1 if pr0 else back((et-j*.09)/.24)

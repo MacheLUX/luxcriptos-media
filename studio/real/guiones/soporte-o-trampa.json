@@ -1,0 +1,364 @@
+{
+ "id": "2026-12-30-soporte-o-trampa",
+ "portada": 0.9,
+ "reloj": [
+  815,
+  1010
+ ],
+ "mercado": {
+  "semilla": 44,
+  "puntos": [
+   [
+    0,
+    1012
+   ],
+   [
+    5,
+    992
+   ],
+   [
+    9,
+    980
+   ],
+   [
+    14,
+    963
+   ],
+   [
+    18,
+    984
+   ],
+   [
+    24,
+    963
+   ],
+   [
+    28,
+    978
+   ],
+   [
+    32,
+    966
+   ],
+   [
+    33,
+    963
+   ],
+   [
+    34,
+    966
+   ],
+   [
+    36,
+    974
+   ],
+   [
+    40,
+    986
+   ],
+   [
+    44,
+    982
+   ],
+   [
+    48,
+    1000
+   ],
+   [
+    53,
+    1010
+   ],
+   [
+    60,
+    1016
+   ]
+  ],
+  "ruido": 1.0,
+  "mecha": 2.4,
+  "fijas": {
+   "34": [
+    [
+     0.3,
+     952
+    ],
+    [
+     0.45,
+     946
+    ],
+    [
+     0.55,
+     947
+    ],
+    [
+     0.8,
+     960
+    ],
+    [
+     1,
+     967
+    ]
+   ]
+  }
+ },
+ "zona": [
+  958,
+  962,
+  14.2,
+  "SOPORTE"
+ ],
+ "marcas": [
+  {
+   "u": 34,
+   "v": 945,
+   "texto": "VENTA POR MIEDO",
+   "color": "rojo",
+   "desde": 34.555,
+   "hasta": 34.72,
+   "arriba": false
+  },
+  {
+   "u": 34,
+   "v": 945,
+   "texto": "LA TRAMPA",
+   "color": "verde",
+   "desde": 34.95,
+   "arriba": false
+  }
+ ],
+ "escenas": [
+  {
+   "texto": "¿Esto es un soporte, o una trampa?",
+   "tipo": "g",
+   "color": "rojo",
+   "titulos": [
+    [
+     0,
+     [
+      "¿SOPORTE",
+      "*O TRAMPA?*"
+     ]
+    ]
+   ],
+   "ruta": [
+    [
+     "ini",
+     32.3
+    ],
+    [
+     "fin",
+     34.35
+    ]
+   ]
+  },
+  {
+   "texto": "El precio perfora la zona. Tienes tres segundos.",
+   "tipo": "g",
+   "trans": "zoom",
+   "titulos": [
+    [
+     0,
+     [
+      "A: *VENDO*",
+      "B: *ESPERO*"
+     ]
+    ]
+   ],
+   "ruta": [
+    [
+     "ini",
+     33.4
+    ],
+    [
+     "zona",
+     34.38
+    ],
+    [
+     "fin",
+     34.55
+    ]
+   ],
+   "cuenta": 1,
+   "extra": 1.6
+  },
+  {
+   "texto": "Muchos venden con miedo, justo aquí.",
+   "tipo": "s1",
+   "trans": "golpe",
+   "color": "rojo",
+   "titulos": [
+    [
+     0,
+     [
+      "VENDER",
+      "*CON MIEDO*"
+     ]
+    ]
+   ]
+  },
+  {
+   "texto": "La IA de LUX marcó el soporte, y me explicó qué mirar: no el toque, sino el cierre de la vela.",
+   "tipo": "g",
+   "ia": 1,
+   "trans": "luz",
+   "globo": {
+    "y": 1340,
+    "texto": "Mira dónde *cierra* la vela, *no el toque*."
+   },
+   "titulos": [
+    [
+     0,
+     [
+      "MIRA LO QUE",
+      "*MARCÓ LUX IA*"
+     ]
+    ]
+   ],
+   "ruta": [
+    [
+     "ini",
+     34.52
+    ],
+    [
+     "fin",
+     34.6
+    ]
+   ]
+  },
+  {
+   "texto": "Y mira. La vela vuelve a cerrar arriba. Era una trampa.",
+   "tipo": "g",
+   "trans": "barrido",
+   "color": "verde",
+   "titulos": [
+    [
+     0,
+     [
+      "PERO MIRA",
+      "*EL CIERRE*"
+     ]
+    ],
+    [
+     "era",
+     [
+      "ERA",
+      "*UNA TRAMPA*"
+     ]
+    ]
+   ],
+   "ruta": [
+    [
+     "ini",
+     34.6
+    ],
+    [
+     "vela",
+     34.72
+    ],
+    [
+     "arriba",
+     35.1
+    ],
+    [
+     "fin",
+     40.5
+    ]
+   ]
+  },
+  {
+   "texto": "Otras veces, sí se rompe de verdad. Por eso, siempre con stop.",
+   "tipo": "trafico",
+   "trans": "barrido",
+   "color": "rojo",
+   "titulos": [
+    [
+     0,
+     [
+      "A VECES",
+      "SE ROMPE"
+     ]
+    ],
+    [
+     "stop",
+     [
+      "SIEMPRE",
+      "*CON STOP*"
+     ]
+    ]
+   ]
+  },
+  {
+   "texto": "¿Qué plataforma es? LUX ANALYST, de LUX Criptos. Gráficos, alertas, y la IA de LUX, en tu celular.",
+   "tipo": "celular",
+   "trans": "luz",
+   "titulos": [
+    [
+     0,
+     [
+      "¿QUÉ",
+      "*PLATAFORMA ES?*"
+     ]
+    ],
+    [
+     "analyst",
+     [
+      "ESTO ES",
+      "*LUX ANALYST*"
+     ]
+    ]
+   ],
+   "chips": [
+    [
+     "Cripto · Oro · Forex",
+     300,
+     800
+    ],
+    [
+     "Alertas",
+     900,
+     960
+    ],
+    [
+     "LUX IA",
+     190,
+     1130
+    ],
+    [
+     "Cuenta demo",
+     860,
+     1300
+    ]
+   ]
+  },
+  {
+   "texto": "Pruébala gratis, sin registrarte, en luxcriptos.com",
+   "voz": "Pruébala gratis, sin registrarte, en Lux Criptos punto com.",
+   "tipo": "fin",
+   "trans": "luz",
+   "tt": {
+    "texto": "¿Ya la conocías? Cuéntame en los comentarios.",
+    "voz": "¿Ya la conocías? Cuéntame en los comentarios."
+   }
+  }
+ ],
+ "cierre": {
+  "ig": {
+   "titulo": [
+    "PRUEBA",
+    "*LUX ANALYST*"
+   ],
+   "boton": "Gratis y sin registrarte",
+   "linea": "*luxcriptos.com*",
+   "abajo": "¿Caíste en la trampa? SÍ o NO"
+  },
+  "tt": {
+   "titulo": [
+    "LUX",
+    "*ANALYST*"
+   ],
+   "boton": "by LUX CRIPTOS",
+   "linea": "¿Ya la conocías? Te leo"
+  }
+ },
+ "texto": "¿Soporte o trampa? LUX IA marcó la zona 🤖📉\nEl precio perfora, muchos venden con miedo y la vela cierra arriba. Otras veces se rompe de verdad: por eso siempre va el stop.\n\n¿Caíste? Comenta SÍ o NO 👇\n\n👉 El gráfico es LUX ANALYST, la plataforma de LUX Criptos. Pruébala gratis y sin registrarte: luxcriptos.com/probar\n\n#trading #bitcoin #inteligenciaartificial #analisistecnico #luxcriptos\n\nContenido educativo con gráfico y operaciones simuladas. No es asesoramiento financiero. Operar conlleva riesgo. Voz generada con IA.",
+ "texto_tt": "¿Soporte o trampa? LUX IA marcó la zona 🤖📉\n¿Caíste? Comenta SÍ o NO 👇\n\nEl gráfico es LUX ANALYST, de LUX Criptos. LUX IA te explica lo que ve y decides tú.\n\n#trading #bitcoin #inteligenciaartificial #analisistecnico #luxcriptos\n\nContenido educativo con gráfico y operaciones simuladas. No es asesoramiento financiero. Operar conlleva riesgo. Voz generada con IA."
+}

@@ -64,7 +64,11 @@ jobs:
           # Con esta clave graba el Trading REAL de LUX (sesión de 1 h, solo lectura); sin ella, /probar.
           LUX_STUDIO_TOKEN: ${{ secrets.LUX_STUDIO_TOKEN }}
         run: |
-          bash studio/generar.sh "studio/guiones/$FECHA.json" "videos/$FECHA"
+          if ls "videos/listos/$FECHA"/*.mp4 >/dev/null 2>&1; then   # video ya terminado (estilo nuevo o grabado por el dueño): va ese
+            echo "Uso el video listo de $FECHA"; mkdir -p "videos/$FECHA"; cp -r "videos/listos/$FECHA"/. "videos/$FECHA"/
+          else
+            bash studio/generar.sh "studio/guiones/$FECHA.json" "videos/$FECHA"
+          fi
           ls -la "videos/$FECHA"
           test -n "$(ls videos/$FECHA/*.mp4 2>/dev/null)"
 

@@ -68,7 +68,7 @@ def uu(e,t):
     k=next(j for j,q in enumerate(A) if q is e)
     if k in CLAVE:return float(np.interp(t,*zip(*CLAVE[k])))
     x=min(max((t-e[0]+.25)/(e[1]-e[0]+.25),0),1.06);return e[3][0]+(e[3][1]-e[3][0])*(.75*x+.25*sm(x))
-CW,CH=1300,2160;NOM='BOT AUTOMÁTICO' if TT else 'BOT DE LUX'
+CW,CH=1300,2160;NOM='BOT DE LUX CRIPTOS'
 Y0,Y1,X1=880,1500,975
 def grafico(e,t):
     """Plataforma dibujada en un lienzo más grande y filmada en perspectiva, como una pantalla de verdad."""
@@ -157,7 +157,7 @@ def titulo(c,e,t):
     if not e[4]:return
     T=e[4];et=t-e[0]-.10
     if e is A[2]:
-        if t<tAB-.1:T=('ASÍ TRABAJA','*UN BOT*') if TT else ('CREAMOS UN BOT','*QUE OPERA SOLO*')
+        if t<tAB-.1:T=('EL BOT DE','*LUX CRIPTOS*')
         else:et=t-tAB+.1
     if e is A[4] and t<tOB-.1:T=('LA POSICIÓN','*SIGUE ABIERTA*')
     elif e is A[4]:et=t-tOB+.1
@@ -175,12 +175,12 @@ def titulo(c,e,t):
         x=sm((t-e[0])/(e[1]-e[0]));mi=int(2*60+30+x*140);l=f'{mi//60:02d}:{mi%60:02d}';R.text(c,l,W/2,1130,250,'LuxBlack',a=ease(et/.3)*.96,stroke=14)
 def fin(c,t):
     et=t-FIN-.1;cx=W/2;q=back(et/.4);k=300/LOGO.get_width()*max(q,.01);c.save();c.translate(cx,500);c.scale(k,k);c.set_source_surface(LOGO,-LOGO.get_width()/2,-LOGO.get_height()/2);c.paint();c.restore()
-    FR=('¿LO DEJARÍAS','*OPERAR SOLO?*') if TT else ('CONOCE EL','*BOT DE LUX*');bt='Comenta SÍ o NO' if TT else 'Mira cómo funciona'
+    FR=('EL BOT DE','*LUX CRIPTOS*');bt='¿Lo dejarías operar solo?' if TT else 'Mira cómo funciona'
     for j,l in enumerate(FR):
         if et>.15+j*.1:z=R.entra(c,l,'LuxBlack',118,900);q=back((et-.15-j*.1)/.3);c.save();c.translate(cx,850+j*130);c.scale(max(q,.01),max(q,.01));R.text(c,l,0,0,z,'LuxBlack',stroke=16);c.restore()
     if et>.6:q=max(.01,back((et-.6)/.35)*(1+.02*math.sin(t*7)));z=R.entra(c,bt,'LuxBlack',54,700);w=R.tw(c,bt,'LuxBlack',z)+110;c.save();c.translate(cx,1130);c.scale(q,q);R.rr(c,-w/2,-62,w,124,62);c.set_source_rgb(*OR);c.fill();R.text(c,bt,0,19,z,'LuxBlack',(.04,.04,.05));c.restore()
     a=ease((et-.9)/.3)
-    if TT:R.text(c,'Síguenos para aprender más',cx,1285,42,'LuxBold',a=a)
+    if TT:R.text(c,'Sigue a LUX CRIPTOS',cx,1285,42,'LuxBold',a=a)
     else:R.text(c,'*luxcriptos.com*',cx,1280,64,'LuxBlack',a=a);R.text(c,'¿Lo dejarías operar solo? Comenta SÍ o NO',cx,1350,34,'LuxSemi',a=a*.9)
     R.text(c,'Contenido educativo con gráfico y operaciones simuladas.',cx,1430,26,'LuxSemi',a=a*.7);R.text(c,'No es asesoramiento financiero. Operar conlleva riesgo.',cx,1470,26,'LuxSemi',a=a*.7)
 def escena(e,t):

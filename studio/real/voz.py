@@ -1,11 +1,11 @@
 import json,wave,subprocess,sys,numpy as np,soundfile as sf
 # (texto que se lee en pantalla, texto como se pronuncia)
 G=[("¿Cansado de mirar gráficos todo el día?",)*2,("El mercado no duerme. Pero tú sí lo necesitas.",)*2,
- {"ig":("Por eso creamos un bot que opera solo. Aquí abre un long, con el stop y el objetivo ya definidos.",)*2,"tt":("Así trabaja un bot automático. Aquí abre un long, con el stop y el objetivo ya definidos.",)*2},
+ ("Por eso creamos el bot de LUX Criptos, y opera solo. Aquí abre un long, con el stop y el objetivo ya definidos.","Por eso creamos el bot de Lux Criptos, y opera solo. Aquí abre un long, con el stop y el objetivo ya definidos."),
  ("Pasan las horas, y sigue ahí. No se cansa, ni se desespera.",)*2,("El precio llega al objetivo, y cierra solo.",)*2,
  ("Después abre un short. Y esta vez, toca el stop.",)*2,
- ("Sí, también pierde. Ningún sistema acierta siempre. Por eso el stop va primero.",)*2,("Y mientras tanto, tu día sigue.",)*2,
- {"ig":("Conoce el bot de LUX, en luxcriptos.com","Conoce el bot de Lux, en Lux Criptos punto com."),"tt":("¿Lo dejarías operar solo? Cuéntame en los comentarios.",)*2}]
+ ("Sí, también pierde. Ningún sistema acierta siempre. Por eso el stop va primero.",)*2,("Y mientras el bot de LUX trabaja, tu día sigue.","Y mientras el bot de Lux trabaja, tu día sigue."),
+ {"ig":("Conoce el bot de LUX Criptos, en luxcriptos.com","Conoce el bot de Lux Criptos, en Lux Criptos punto com."),"tt":("Es el bot de LUX Criptos. ¿Lo dejarías operar solo?","Es el bot de Lux Criptos. ¿Lo dejarías operar solo?")}]
 from faster_whisper import WhisperModel
 W=WhisperModel('small',device='cpu',compute_type='int8',cpu_threads=2)
 def daniela(t,o):
