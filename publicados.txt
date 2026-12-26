@@ -32,3 +32,7 @@ extras	youtube	short	¿Cansado de mirar gráficos todo el día? 👀	videos/extr
 extras	instagram	reel	¿Cansado de mirar gráficos todo el día? 👀	videos/extras/lux-bot-cine.mp4	18095065016704672
 extras	tiktok	borrador	¿Cansado de mirar gráficos todo el día? 👀	videos/extras/lux-bot-cine.mp4	v_inbox_file~v2.7723482784286722069
 extras	binance	video	¿Cansado de mirar gráficos todo el día? 👀	videos/extras/lux-bot-cine.mp4	402935482931964
+2026-12-26	youtube	short	Tendencia en 30 segundos 📈	videos/2026-12-26/2026-12-26-tendencia.mp4	C3SD9l5GIgE
+2026-12-26	instagram	reel	Tendencia en 30 segundos 📈	videos/2026-12-26/2026-12-26-tendencia.mp4	18056058560829209
+2026-12-26	instagram	historia	Tendencia en 30 segundos 📈	videos/2026-12-26/2026-12-26-tendencia.mp4	18397806766225042
+2026-12-26	tiktok	borrador	Tendencia en 30 segundos 📈	videos/2026-12-26/2026-12-26-tendencia.mp4	v_inbox_file~v2.7723507800965384193
