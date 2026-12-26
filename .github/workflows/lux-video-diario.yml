@@ -1,16 +1,17 @@
 # LUX STUDIO · un video educativo por día, con la PC apagada.
-# 11:00 NY (13:00 ARG): graba luxcriptos.com/probar, arma el video, lo guarda en videos/AAAA-MM-DD/
+# Domingo a jueves, 19:00 ARG: graba luxcriptos.com/probar, arma el video, lo guarda en videos/AAAA-MM-DD/
 # y lo publica en YouTube Shorts e Instagram Reels si están las claves en Secrets.
 # TikTok: llega como borrador a la bandeja de @lux.criptos (se publica con un toque) hasta que aprueben la app.
 name: LUX video diario
 
 on:
   schedule:
-    # GitHub atrasa (y a veces saltea) los horarios "en punto". Por eso: uno principal a las 12:37 ARG
-    # (sale publicado cerca de las 13:00 ARG) y dos de respaldo. Si ya se publicó ese día, los respaldos no hacen nada.
-    - cron: "37 15 * * *"  # 15:37 UTC = 10:37 NY (12:37 ARG)
-    - cron: "13 17 * * *"  # respaldo 14:13 ARG
-    - cron: "43 19 * * *"  # respaldo 16:43 ARG
+    # Plan de contenido: 5 por semana, domingo a jueves, publicado a las 19:00 ARG (22:00 UTC).
+    # GitHub arranca con atraso (a veces horas): se empieza temprano, se graba y se ESPERA hasta las 19:00.
+    # Los respaldos no hacen nada si ya se publicó.
+    - cron: "20 19 * * 0-4"  # 16:20 ARG
+    - cron: "37 21 * * 0-4"  # respaldo 18:37 ARG
+    - cron: "17 23 * * 0-4"  # respaldo 20:17 ARG
   workflow_dispatch:
     inputs:
       fecha:
@@ -29,7 +30,7 @@ concurrency: lux-video-diario
 jobs:
   video:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 240
     steps:
       - uses: actions/checkout@v4
 
@@ -75,6 +76,12 @@ jobs:
           git add "videos/$FECHA"
           git commit -q -m "Video del dia $FECHA" || echo "sin cambios"
           git push -q
+
+      - name: Esperar a las 19:00 de Argentina
+        if: env.SIN_GUION != '1' && github.event_name == 'schedule'
+        run: |
+          FALTA=$(( $(date -u -d "$(date -u +%F) 22:00" +%s) - $(date -u +%s) ))
+          if [ "$FALTA" -gt 0 ] && [ "$FALTA" -lt 12600 ]; then echo "Espero $((FALTA/60)) min"; sleep "$FALTA"; else echo "Publico ya"; fi
 
       - name: Publicar
         if: env.SIN_GUION != '1' && (github.event_name == 'schedule' || github.event.inputs.publicar == 'true')

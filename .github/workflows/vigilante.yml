@@ -5,8 +5,8 @@ name: LUX vigilante
 
 on:
   schedule:
-    - cron: "17 21 * * *"  # 16:17 NY (18:17 ARG), después de los respaldos del video diario
-    - cron: "7 1 * * *"    # 20:07 NY (22:07 ARG), segunda pasada
+    - cron: "47 0 * * 1-5"  # 21:47 ARG de domingo a jueves (en UTC ya es el día siguiente)
+    - cron: "37 2 * * 1-5"  # 23:37 ARG, segunda pasada
   workflow_dispatch:
     inputs:
       fecha:
