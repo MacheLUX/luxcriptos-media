@@ -39,8 +39,29 @@ async function youtube() {
     const a = await j(await fetch("https://youtubeanalytics.googleapis.com/v2/reports?" + q, { headers: H }));
     if (a.rows) yt.ultimos28dias = Object.fromEntries(a.columnHeaders.map((h, i) => [h.name, a.rows[0][i]]));
     else out.errores.push("youtube analytics: " + JSON.stringify(a.error || a).slice(0, 200));
+    // Retención de cada video (YouTube la entrega con 2 o 3 días de atraso)
+    const qv = new URLSearchParams({ ids: "channel==MINE", startDate: dia(28), endDate: dia(0), dimensions: "video", sort: "-views", maxResults: "25",
+      metrics: "views,averageViewDuration,averageViewPercentage,likes,comments,shares,subscribersGained" });
+    const v = await j(await fetch("https://youtubeanalytics.googleapis.com/v2/reports?" + qv, { headers: H }));
+    if (v.rows) yt.porVideo = v.rows.map((r) => Object.fromEntries(v.columnHeaders.map((h, i) => [h.name, r[i]])));
+    else out.errores.push("youtube por video: " + JSON.stringify(v.error || v).slice(0, 200));
   }
   out.youtube = yt;
+}
+
+// Tiempo de reproducción de cada reel, resumen del perfil y si se pueden leer los comentarios.
+async function instagramDetalle(ig) {
+  const G = "https://graph.facebook.com/v21.0/", T = "access_token=" + encodeURIComponent(E.IG_TOKEN);
+  for (const m of ig.ultimos || []) {
+    if (m.tipo !== "REELS") continue;
+    const r = await j(await fetch(`${G}${m.id}/insights?metric=ig_reels_avg_watch_time,reach,views,saved,shares&${T}`));
+    if (r.data) { m.insights = m.insights || {}; for (const d of r.data) m.insights[d.name] = d.values?.[0]?.value; }
+    else m.sinDatos = (r.error?.message || "?").slice(0, 120);
+  }
+  const con = (ig.ultimos || []).find((m) => m.comentarios > 0);
+  if (con) { const c = await j(await fetch(`${G}${con.id}/comments?fields=id&${T}`)); ig.leeComentarios = c.error ? c.error.message.slice(0, 120) : (c.data || []).length; }
+  const u = Math.floor(Date.now() / 1000), p = await j(await fetch(`${G}${E.IG_USER_ID}/insights?metric=website_clicks,profile_views,reach,follows_and_unfollows&period=day&metric_type=total_value&since=${u - 28 * 86400}&until=${u}&${T}`));
+  ig.perfil28dias = p.data ? Object.fromEntries(p.data.map((d) => [d.name, d.total_value?.value])) : (p.error?.message || "?").slice(0, 120);
 }
 
 async function instagram() {
@@ -59,6 +80,7 @@ async function instagram() {
     if (r.data) x.insights = Object.fromEntries(r.data.map((d) => [d.name, d.values?.[0]?.value]));
     else { out.errores.push("instagram insights: " + (r.error?.message || "?").slice(0, 150)); break; }
   }
+  await instagramDetalle(ig).catch((e) => out.errores.push("instagram detalle: " + e.message));
   out.instagram = ig;
 }
 
