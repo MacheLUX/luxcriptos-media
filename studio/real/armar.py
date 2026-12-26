@@ -144,9 +144,9 @@ def cuadro(n):
     out=np.zeros((H,W,3),np.uint8)
     if t<SP:out[:]=zoom(f,z)
     elif t<FIN:
-        g=f if f.shape[0]==900 else f[770:1670];g=zoom(g,z);d=ease((t-SP)/.55)
+        g=f if f.shape[0]==900 else f[770:1670];g=zoom(g,z);d=ease((t-SP+.04)/.34)
         yb=int(1920-(1920-860)*d);top=g[20:880]
-        if d<1:out[:]=(22,16,13);out[:860]=top;hb=min(860,H-860);lo=cv2.resize(top[-6:],(W,H-860));out[860:]=cv2.multiply(cv2.GaussianBlur(lo,(0,0),9),np.linspace(1,.1,H-860)[:,None,None]*np.ones((1,W,3)),dtype=cv2.CV_8U)
+        if d<1:out[:]=(22,16,13);out[:860]=top
         else:out[:860]=top
         if yb<H:out[yb:]=plataforma(t)[:H-yb]
         # borde de luz fino entre los dos mundos
