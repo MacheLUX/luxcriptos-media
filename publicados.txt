@@ -31,3 +31,4 @@ extras	instagram	reel	¿Caíste en la trampa? 👀	videos/extras/lux-la-trampa.m
 extras	youtube	short	¿Cansado de mirar gráficos todo el día? 👀	videos/extras/lux-bot-cine.mp4	KIWzdjCeC1I
 extras	instagram	reel	¿Cansado de mirar gráficos todo el día? 👀	videos/extras/lux-bot-cine.mp4	18095065016704672
 extras	tiktok	borrador	¿Cansado de mirar gráficos todo el día? 👀	videos/extras/lux-bot-cine.mp4	v_inbox_file~v2.7723482784286722069
+extras	binance	video	¿Cansado de mirar gráficos todo el día? 👀	videos/extras/lux-bot-cine.mp4	402935482931964
