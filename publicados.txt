@@ -36,3 +36,4 @@ extras	binance	video	¿Cansado de mirar gráficos todo el día? 👀	videos/extr
 2026-12-26	instagram	reel	Tendencia en 30 segundos 📈	videos/2026-12-26/2026-12-26-tendencia.mp4	18056058560829209
 2026-12-26	instagram	historia	Tendencia en 30 segundos 📈	videos/2026-12-26/2026-12-26-tendencia.mp4	18397806766225042
 2026-12-26	tiktok	borrador	Tendencia en 30 segundos 📈	videos/2026-12-26/2026-12-26-tendencia.mp4	v_inbox_file~v2.7723507800965384193
+2026-12-26	binance	error	Tendencia en 30 segundos 📈	videos/2026-12-26/2026-12-26-tendencia.mp4	fallo
