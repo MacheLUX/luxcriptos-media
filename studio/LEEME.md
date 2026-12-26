@@ -54,3 +54,5 @@ El repo es **público**: las claves van solo en **Settings → Secrets and varia
 **Instagram** (cuenta profesional vinculada a una página de Facebook)
 1. En developers.facebook.com, en una app con *Instagram Graph API*, generá un token de larga duración con los permisos `instagram_content_publish`, `instagram_basic` y `pages_show_list`.
 2. Cargá estos Secrets: `IG_USER_ID` (el id de la cuenta de Instagram) e `IG_TOKEN`.
+
+**Regla del dueño (26/12/2026):** cuando el video habla de algo que LUX tiene (bot, gráficos, indicadores), se lo nombra siempre como propio, en la voz, los carteles y el texto: «el bot de LUX Criptos», nunca «un bot». En TikTok y Binance también va el nombre, pero sin web. Solo quedan afuera los videos puramente educativos sobre algo que no tiene que ver con LUX.

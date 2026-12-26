@@ -186,7 +186,7 @@ class Video:
             if k=='circ' and u>=o[1]+.35 and X(o[1])>30:
                 q=back((et-.2)/.3);c.new_path();c.arc(X(o[1]),Y(o[2]),max(1,(max(34,sp*.6)+4*math.sin(t*8))*max(q,0)),0,7);c.set_source_rgb(*WH);c.set_line_width(6);c.stroke()
             if k=='bot':
-                ud,tx,co=[q for q in o[1] if u>=q[0]][-1];nm='BOT AUTOMÁTICO' if p['tt'] else 'BOT DE LUX · AUTOMÁTICO'
+                ud,tx,co=[q for q in o[1] if u>=q[0]][-1];nm='BOT DE LUX CRIPTOS'
                 rr(c,60,1384,810,124,28);c.set_source_rgba(.03,.035,.05,.97);c.fill_preserve();c.set_source_rgba(*co,.95);c.set_line_width(4);c.stroke()
                 rr(c,86,1412,76,66,18);c.set_source_rgb(*GOLD);c.fill();c.rectangle(121,1398,6,14);c.fill();c.arc(124,1397,7,0,7);c.fill()
                 pe=.12 if (t%2.4)<.12 else 1;c.set_source_rgb(.03,.035,.05)
@@ -255,7 +255,7 @@ class Video:
             bt=p['cta'] if p['tt'] else p['lux']['boton']
             if et>.6:z=entra(c,bt,'LuxBlack',54,700);q=back((et-.6)/.35)*(1+.02*math.sin(t*7));w=tw(c,bt,'LuxBlack',z)+110;c.save();c.translate(cx,1130);c.scale(q,q);rr(c,-w/2,-62,w,124,62);c.set_source_rgb(*GOLD);c.fill();text(c,bt,0,19,z,'LuxBlack',(.04,.04,.05));c.restore()
             a=ease((et-.9)/.3)
-            if p['tt']:text(c,'Seguinos para aprender más',cx,1285,42,'LuxBold',a=a)
+            if p['tt']:text(c,'Seguí a LUX CRIPTOS',cx,1285,42,'LuxBold',a=a)
             else:text(c,'*'+p['lux']['url']+'*',cx,1275,58,'LuxBlack',a=a);text(c,re.sub(r'\w',lambda m:m[0].upper(),limpio(' '.join(p['final'])).replace('*','').lower(),count=1).replace('rsi','RSI').replace('fomo','FOMO')+' '+p['cta'],cx,1350,34,'LuxSemi',a=a*.9)
             text(c,'Contenido educativo con gráfico simulado.',cx,1420,27,'LuxSemi',a=a*.65);text(c,'No es asesoramiento financiero. Operar conlleva riesgo.',cx,1460,27,'LuxSemi',a=a*.65)
         return over(img,sc)
