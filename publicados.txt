@@ -48,3 +48,4 @@ extras	youtube	short	¿Querés hacer trading pero no sabés dónde entrar? 📈	
 extras	instagram	reel	¿Querés hacer trading pero no sabés dónde entrar? 📈	videos/extras/lux-radar.mp4	17988597737900584
 extras	tiktok	borrador	¿Querés hacer trading pero no sabés dónde entrar? 📈	videos/extras/lux-radar.mp4	v_inbox_file~v2.7724242356786120710
 extras	binance	video	¿Querés hacer trading pero no sabés dónde entrar? 📈	videos/extras/lux-radar.mp4	403657668149579
+extras	binance	video	$BTC pasó de 50.419 a 47.676 en menos de un día 👀	videos/extras/lux-radar-binance.mp4	403854092128003
