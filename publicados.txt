@@ -44,3 +44,7 @@ extras	binance	video	¿Estás aprendiendo análisis técnico? 📈	videos/extras
 extras	instagram	reel	¿Estás aprendiendo análisis técnico? 📈	videos/extras/aprendes-analisis-tecnico-ig.mp4	18103958528555676
 binance	binance	texto	$BTC pasó los 50.000 el 25, el 26 y el 27 de diciembre 👀	binance/2026-12-28-btc-50mil.txt	403591900979292
 2026-12-27	binance	texto	$XRP movió 44 millones de dólares en Binance en 24 horas 👀	binance/2026-12-27/tendencia.txt	403598182612439
+extras	youtube	short	¿Querés hacer trading pero no sabés dónde entrar? 📈	videos/extras/lux-radar.mp4	39aOxEJ28as
+extras	instagram	reel	¿Querés hacer trading pero no sabés dónde entrar? 📈	videos/extras/lux-radar.mp4	17988597737900584
+extras	tiktok	borrador	¿Querés hacer trading pero no sabés dónde entrar? 📈	videos/extras/lux-radar.mp4	v_inbox_file~v2.7724242356786120710
+extras	binance	video	¿Querés hacer trading pero no sabés dónde entrar? 📈	videos/extras/lux-radar.mp4	403657668149579
