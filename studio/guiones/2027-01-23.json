@@ -1,0 +1,93 @@
+{
+  "serie": "Herramientas LUX #3",
+  "symbol": "ETHUSDT",
+  "tf": "1h",
+  "scenes": [
+    {
+      "dur": 3.4,
+      "hook": "Analizá más rápido<br>*con LUX IA* 🤖"
+    },
+    {
+      "dur": 4.4,
+      "hook": "",
+      "cap": "*LUX IA* te ayuda a leer el gráfico sin vueltas."
+    },
+    {
+      "dur": 4.4,
+      "do": "S.tf('1h')",
+      "cap": "Te marca zonas y contexto para *que aprendas a mirarlo.*"
+    },
+    {
+      "dur": 4.4,
+      "cap": "Es una ayuda educativa: *la decisión es siempre tuya.*"
+    },
+    {
+      "dur": 4.4,
+      "do": "S.tf('4h')",
+      "cap": "Probala en el gráfico y *practicá con tu plan.*"
+    },
+    {
+      "dur": 3.8,
+      "end": {
+        "title": "Conocé todas las<br>*herramientas de LUX*",
+        "sub": "luxcriptos.com"
+      }
+    }
+  ],
+  "post": {
+    "caption": "LUX IA en el gráfico 🤖\nUna ayuda para aprender a leer el gráfico. Es educativa: no es una señal ni consejo de inversión.\n\n👉 Conocé todas las herramientas en luxcriptos.com/probar",
+    "hashtags": [
+      "luxia",
+      "herramientasdetrading",
+      "trading",
+      "aprendetrading",
+      "analisistecnico",
+      "educacionfinanciera",
+      "traderprincipiante",
+      "criptomonedas"
+    ]
+  },
+  "id": "2027-01-23-lux-ia",
+  "velas": {
+    "patron": "posicion",
+    "titulos": [
+      [
+        "ANALIZÁ MÁS",
+        "*RÁPIDO*"
+      ],
+      [
+        "LUX IA",
+        "*EN EL GRÁFICO*"
+      ],
+      [
+        "ZONAS Y",
+        "*CONTEXTO*"
+      ],
+      [
+        "LA DECISIÓN",
+        "*ES TUYA*"
+      ],
+      [
+        "PROBALA",
+        "*GRATIS*"
+      ]
+    ],
+    "final": [
+      "¿YA LA",
+      "*PROBASTE?*"
+    ],
+    "cta": "Comentá SÍ o NO",
+    "portada": [
+      "ANALIZÁ MÁS",
+      "*RÁPIDO*"
+    ],
+    "gancho": "Analizá más rápido con LUX IA",
+    "vela": 26,
+    "lux": {
+      "reto": [
+        "MIRÁ EL",
+        "*GRÁFICO*"
+      ]
+    }
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "serie": "Errores comunes de principiantes",
+  "symbol": "BTCUSDT",
+  "tf": "15m",
+  "scenes": [
+    {
+      "dur": 3.4,
+      "hook": "¿Movés el stop<br>*a último momento*? 😬"
+    },
+    {
+      "dur": 4.4,
+      "hook": "",
+      "cap": "Es un error muy común: *alejar el stop* para no salir."
+    },
+    {
+      "dur": 4.4,
+      "do": "S.tf('15m')",
+      "cap": "El stop se define *antes* de entrar, con el riesgo en %."
+    },
+    {
+      "dur": 4.4,
+      "cap": "Si lo movés cuando el precio se acerca, *tu plan deja de valer.*"
+    },
+    {
+      "dur": 4.4,
+      "cap": "Practicalo con una *cuenta de práctica de 5K* en LUX."
+    },
+    {
+      "dur": 3.8,
+      "end": {
+        "title": "Seguí la serie<br>*Errores comunes*",
+        "sub": "Practicá gratis en luxcriptos.com"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Mover el stop 😬\nDefinilo antes de entrar y respetalo: el riesgo se mide en %, no en esperanza.\n\n👉 Practicá sin riesgo en una cuenta de práctica: luxcriptos.com/probar\n\nContenido educativo, no es consejo de inversión.",
+    "hashtags": [
+      "stoploss",
+      "gestiondelriesgo",
+      "trading",
+      "aprendetrading",
+      "analisistecnico",
+      "educacionfinanciera",
+      "traderprincipiante",
+      "criptomonedas"
+    ]
+  },
+  "id": "2027-01-22-mover-stop",
+  "velas": {
+    "patron": "objetivos",
+    "titulos": [
+      [
+        "¿MOVÉS EL",
+        "*STOP?*"
+      ],
+      [
+        "ERROR MUY",
+        "*COMÚN*"
+      ],
+      [
+        "SE DEFINE",
+        "*ANTES*"
+      ],
+      [
+        "SI LO MOVÉS",
+        "*NO HAY PLAN*"
+      ],
+      [
+        "PRACTICALO",
+        "*EN LUX*"
+      ]
+    ],
+    "final": [
+      "¿LO",
+      "*RESPETÁS?*"
+    ],
+    "cta": "Contalo en comentarios",
+    "portada": [
+      "¿MOVÉS EL",
+      "*STOP?*"
+    ],
+    "gancho": "¿Movés el stop a último momento?",
+    "vela": 26,
+    "lux": {
+      "reto": [
+        "RESPETÁ",
+        "*TU STOP*"
+      ]
+    }
+  }
+}
