@@ -38,3 +38,6 @@ extras	binance	video	¿Cansado de mirar gráficos todo el día? 👀	videos/extr
 2026-12-26	tiktok	borrador	Tendencia en 30 segundos 📈	videos/2026-12-26/2026-12-26-tendencia.mp4	v_inbox_file~v2.7723507800965384193
 2026-12-26	binance	error	Tendencia en 30 segundos 📈	videos/2026-12-26/2026-12-26-tendencia.mp4	fallo
 2026-12-26	binance	video	Tendencia en 30 segundos 📈	videos/2026-12-26/2026-12-26-tendencia.mp4	403067967147863
+extras	youtube	short	¿Estás aprendiendo análisis técnico? 📈	videos/extras/aprendes-analisis-tecnico.mp4	X6w-iI8UR5Q
+extras	tiktok	borrador	¿Estás aprendiendo análisis técnico? 📈	videos/extras/aprendes-analisis-tecnico.mp4	v_inbox_file~v2.7724151879805978631
+extras	binance	video	¿Estás aprendiendo análisis técnico? 📈	videos/extras/aprendes-analisis-tecnico.mp4	403571566606677
