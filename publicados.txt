@@ -42,3 +42,4 @@ extras	youtube	short	¿Estás aprendiendo análisis técnico? 📈	videos/extras
 extras	tiktok	borrador	¿Estás aprendiendo análisis técnico? 📈	videos/extras/aprendes-analisis-tecnico.mp4	v_inbox_file~v2.7724151879805978631
 extras	binance	video	¿Estás aprendiendo análisis técnico? 📈	videos/extras/aprendes-analisis-tecnico.mp4	403571566606677
 extras	instagram	reel	¿Estás aprendiendo análisis técnico? 📈	videos/extras/aprendes-analisis-tecnico-ig.mp4	18103958528555676
+binance	binance	texto	$BTC pasó los 50.000 el 25, el 26 y el 27 de diciembre 👀	binance/2026-12-28-btc-50mil.txt	403591900979292
