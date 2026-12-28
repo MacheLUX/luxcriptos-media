@@ -1,0 +1,47 @@
+# Publica en el feed de Binance un texto (con hasta 4 imágenes) o un artículo de la carpeta binance/.
+# Por defecto es una PRUEBA: solo muestra lo que saldría. SOLO publica en el feed (ver el candado en studio/binance.mjs).
+name: Binance texto
+
+on:
+  workflow_dispatch:
+    inputs:
+      archivo:
+        description: "Ruta del texto, por ejemplo binance/2026-12-28-btc.txt"
+        required: true
+      publicar:
+        description: "si = publica de verdad"
+        required: true
+        default: "no"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: binance-feed
+  cancel-in-progress: false
+
+jobs:
+  texto:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Publicar en el feed
+        env:
+          BINANCE_SQUARE_OPENAPI_KEY: ${{ secrets.BINANCE_SQUARE_OPENAPI_KEY }}
+          ARCHIVO: ${{ inputs.archivo }}
+          PRUEBA: ${{ inputs.publicar == 'si' && '0' || '1' }}
+        run: |
+          case "$ARCHIVO" in *..*) echo "Ruta no válida"; exit 1;; binance/*.txt) ;; *) echo "Tiene que ser un .txt de la carpeta binance/"; exit 1;; esac
+          node studio/binance.mjs "$ARCHIVO"
+      - name: Anotar
+        if: always()
+        run: |
+          git config user.name "LUX STUDIO"; git config user.email "lux-studio@users.noreply.github.com"
+          git add publicados.txt
+          git diff --cached --quiet || { git commit -m "Registro de Binance feed"; git pull --rebase origin main; git push origin HEAD:main; }
