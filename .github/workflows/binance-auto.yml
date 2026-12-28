@@ -1,0 +1,71 @@
+# Publicaciones automáticas del feed de Binance, autorizadas por el dueño el 28/12/2026:
+#   tendencia  12:20 ARG  la moneda que más se mueve, cruzada con los titulares
+#   serie      19:40 ARG  Bitcoin y ETH: desafío y, dos días después, el resultado
+# Cada una tiene una segunda pasada por si falla; nunca publica dos veces lo mismo.
+# Para pausarlo: Actions > Binance automático > ... > Disable workflow.
+# SOLO publica en el feed (ver el candado en studio/binance.mjs).
+name: Binance automático
+
+on:
+  schedule:
+    - cron: "20 15 * * *"
+    - cron: "50 16 * * *"
+    - cron: "40 22 * * *"
+    - cron: "10 0 * * *"
+  workflow_dispatch:
+    inputs:
+      modo:
+        description: "serie o tendencia"
+        required: true
+        default: "tendencia"
+      publicar:
+        description: "si = publica de verdad"
+        required: true
+        default: "no"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: binance-feed
+  cancel-in-progress: false
+
+jobs:
+  auto:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Armar la publicación
+        id: armar
+        env:
+          MODO: ${{ inputs.modo || (contains(github.event.schedule, ' 15 ') || contains(github.event.schedule, ' 16 ')) && 'tendencia' || 'serie' }}
+        run: node studio/binance-auto.mjs "$MODO" || { echo "Reintento"; sleep 20; node studio/binance-auto.mjs "$MODO"; }
+      - name: Guardar la imagen para revisarla
+        if: steps.armar.outputs.archivo != ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: publicacion
+          path: binance/20*/
+          retention-days: 7
+      - name: Publicar en el feed
+        if: steps.armar.outputs.archivo != ''
+        env:
+          BINANCE_SQUARE_OPENAPI_KEY: ${{ secrets.BINANCE_SQUARE_OPENAPI_KEY }}
+          PRUEBA: ${{ (github.event_name == 'schedule' || inputs.publicar == 'si') && '0' || '1' }}
+          ARCHIVO: ${{ steps.armar.outputs.archivo }}
+        run: |
+          node studio/binance.mjs "$ARCHIVO"
+          # El desafío queda anotado solo si Binance lo publicó de verdad.
+          if awk -F'\t' -v v="$ARCHIVO" '$2=="binance" && $3!="error" && $5==v{f=1} END{exit !f}' publicados.txt; then cp binance/estado.nuevo.json binance/estado.json; fi
+      - name: Anotar
+        if: always()
+        run: |
+          git config user.name "LUX STUDIO"; git config user.email "lux-studio@users.noreply.github.com"
+          git add publicados.txt binance/estado.json
+          git diff --cached --quiet || { git commit -m "Registro de Binance automático"; git pull --rebase origin main; git push origin HEAD:main; }

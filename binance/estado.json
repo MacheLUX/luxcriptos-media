@@ -1,0 +1,5 @@
+{
+ "serie": { "BTC": { "fecha": "2026-12-28", "r": true, "nivel": 50000, "min": 50000, "max": 50720 }, "ETH": null },
+ "tendencia": [],
+ "vuelta": 0
+}
