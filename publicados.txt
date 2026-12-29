@@ -53,3 +53,7 @@ binance	binance	texto	🚨 EE. UU. bombardeó una instalación militar en La Hab
 binance	binance	texto	🚨 Mt. Gox movió 34.358 $BTC: unos 1.660 millones de dólares	binance/2026-12-28-mtgox-btc.txt	403897831143021
 2026-12-28	binance	texto	$ZEC sube 3,7% en 24 horas 👀	binance/2026-12-28/tendencia.txt	403915062348971
 2026-12-29	binance	texto	$ETH otra vez cerca de una zona importante 👀	binance/2026-12-29/serie.txt	403976710291574
+extras	youtube	short	Estas operaciones no las abrí yo 👀	videos/extras/bot-lux-mt5.mp4	gs5E6EydoNc
+extras	instagram	reel	Estas operaciones no las abrí yo 👀	videos/extras/bot-lux-mt5.mp4	18031864301937692
+extras	tiktok	borrador	Estas operaciones no las abrí yo 👀	videos/extras/bot-lux-mt5.mp4	v_inbox_file~v2.7724812703654610951
+extras	binance	video	Estas operaciones no las abrí yo 👀	videos/extras/bot-lux-mt5.mp4	404201718172273
