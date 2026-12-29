@@ -57,3 +57,4 @@ extras	youtube	short	Estas operaciones no las abrí yo 👀	videos/extras/bot-lu
 extras	instagram	reel	Estas operaciones no las abrí yo 👀	videos/extras/bot-lux-mt5.mp4	18031864301937692
 extras	tiktok	borrador	Estas operaciones no las abrí yo 👀	videos/extras/bot-lux-mt5.mp4	v_inbox_file~v2.7724812703654610951
 extras	binance	video	Estas operaciones no las abrí yo 👀	videos/extras/bot-lux-mt5.mp4	404201718172273
+2026-12-29	binance	texto	$NEAR sube 4,8% en 24 horas 👀	binance/2026-12-29/tendencia.txt	404234193055276
