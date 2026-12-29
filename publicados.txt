@@ -51,3 +51,4 @@ extras	binance	video	¿Querés hacer trading pero no sabés dónde entrar? 📈	
 extras	binance	video	$BTC pasó de 50.419 a 47.676 en menos de un día 👀	videos/extras/lux-radar-binance.mp4	403854092128003
 binance	binance	texto	🚨 EE. UU. bombardeó una instalación militar en La Habana y $BTC tocó 47.676	binance/2026-12-28-habana-btc.txt	403856081276968
 binance	binance	texto	🚨 Mt. Gox movió 34.358 $BTC: unos 1.660 millones de dólares	binance/2026-12-28-mtgox-btc.txt	403897831143021
+2026-12-28	binance	texto	$ZEC sube 3,7% en 24 horas 👀	binance/2026-12-28/tendencia.txt	403915062348971
