@@ -1,1 +1,8 @@
 __pycache__/
+altolio/estudio/modelos/
+altolio/estudio/*/voz/
+altolio/estudio/*/fr/
+altolio/estudio/*/st/
+altolio/estudio/*/*.wav
+altolio/estudio/*/*.jpg
+altolio/estudio/*/p.html
