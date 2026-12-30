@@ -21,6 +21,8 @@ Copiar `estudio/001/` a `estudio/NNN/`, escribir la historia en `voz.py`, dibuja
 - **Alicia**, `alicia(o)`: la abuela. Dulce, pero la descubre siempre. Voz `ef_dora`, -2,5 tonos, velocidad 0.9.
 - **Mache**, `mache(o)`: el que se la da de valiente y se asusta primero. Voz `em_alex`, sin cambio de tono.
 - **Zapi**, `esc(o)`, y **Caracol**, `cara0(o)` (están en `estudio/001/esc.js`).
+- **Laisa**, `laisa(o)`: la perra dóberman de la familia. Grandota, mimosa y buenaza. No habla: ladra y hace caras. Nunca muerde ni da miedo. Tamaño al lado de Mache: escala .8.
+- **Claudio**, `claudio(o)`: el gallo blanco. Se cree el jefe del patio y canta a cualquier hora. Puede hablar (voz `em_alex`, +2 tonos, velocidad 1.05) o solo cacarear. Escala .5. Siempre suelto en el patio, sin cadenas ni jaulas, y nada de peleas de gallos.
 - Si hay narrador y habla Joel o Alicia en el mismo capítulo, narrar con `em_alex` +2 tonos o no usar narrador, para que no se confundan las voces.
 - Personajes nuevos: los inventa Claude (originales) o salen de fotos que manda el dueño en el chat. Se agregan acá y en `estudio/lib.js`. Las fotos nunca se suben al repo.
 
