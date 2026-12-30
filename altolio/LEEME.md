@@ -6,6 +6,9 @@ Dibujitos cortos para chicos, uno por día. Este repo es PÚBLICO: nunca subir c
 - Voces (las de la familia, abajo en Elenco): narradora `ef_dora`, Zapi `em_alex` (+6,5 tonos), Caracol `em_santa` (-2 tonos). Modelos (no se suben al repo, van en `estudio/modelos/`): `kokoro-v1.0.onnx` y `voices-v1.0.bin` de https://github.com/thewh1teagle/kokoro-onnx/releases/tag/model-files-v1.0
 - Letra de los subtítulos: Anton (instalada en el sistema; si falta, está en Google Fonts).
 
+## Ejemplos
+`estudio/001/` (Zapi y Caracol) y `estudio/000/` (toda la familia: patio, cocina, mesa, comida, corridas, voces de cada uno y canto del gallo). Se usan como base, sin repetir la trama.
+
 ## Hacer un capítulo
 Copiar `estudio/001/` a `estudio/NNN/`, escribir la historia en `voz.py`, dibujar las escenas en `esc.js`, y desde esa carpeta: `mkdir voz; python3 voz.py`, `python3 render.py still` (mirar `h.jpg` y corregir), `python3 render.py all 0 2` y `all 1 2`, `python3 mus.py` (ajustar los tiempos de los efectos a la historia), y unir con ffmpeg a 1080x1920, 30 fps, -14 LUFS, menos de 25 MB.
 
@@ -13,7 +16,7 @@ Copiar `estudio/001/` a `estudio/NNN/`, escribir la historia en `voz.py`, dibuja
 - Historia inventada, distinta de las anteriores, 25 a 40 s: gancho en los primeros 2 s, problema, vuelta divertida y remate. Español rioplatense con voseo, frases cortas, sin mostrar carteles que inviten a suscribirse o comentar.
 - Apto para chicos: sin violencia, miedo, malas palabras, burlas, retos peligrosos, marcas, compras ni personajes de otros. Nada que un chico pueda imitar y lastimarse.
 - Zapi es amigable, pero en la descripción va siempre: «Los escorpiones de verdad no se tocan: ¡avisale a un grande!».
-- La familia (Joel, Alicia, Mache) aparece SOLO como dibujo y por ese nombre, con permiso del dueño. Nunca apellido, edad, escuela, barrio, fotos ni voz real. Joel siempre queda bien parado: es curioso y tiene ideas, nadie se burla de él, no corre peligro y no está asustado o llorando mucho tiempo.
+- La familia aparece SOLO como dibujo y por ese nombre, con permiso confirmado por el dueño (30/12/2026). Nunca apellido, edad, escuela, barrio, fotos ni voz real. Joel siempre queda bien parado: es curioso y tiene ideas, nadie se burla de él, no corre peligro y no está asustado o llorando mucho tiempo.
 - `ninos: true` en todos los dibujitos.
 
 ## Elenco (ver `estudio/elenco.png`)
@@ -24,6 +27,17 @@ Copiar `estudio/001/` a `estudio/NNN/`, escribir la historia en `voz.py`, dibuja
 - **Laisa**, `laisa(o)`: la perra dóberman de los abuelos. Grandota y buenaza, quiere cariño TODO el tiempo: se tira encima, pone la panza, mete la cabeza abajo de la mano en el peor momento. No habla: ladra, llora de mimosa y hace caras. Nunca muerde ni da miedo. Escala .8 al lado de Mache.
 - **Claudio**, `claudio(o)`: el gallo blanco de los abuelos, el terror del patio. Corre y pica a todos los nenes; Joel le tiene miedo, y cada tanto también pica a los abuelos. Es humor de persecución: carreras, saltos, escondites, un piquito en la cola con ruido gracioso; nunca lastima, no hay sangre ni llanto largo, y a veces Joel le gana con una idea. No enseñar a molestar, patear ni encerrar animales. Puede hablar (`em_alex`, +2 tonos, velocidad 1.05) o solo cacarear. Escala .5. Sin cadenas ni jaulas, y nada de peleas de gallos.
 - **Pepe**, `pepe(o)`, **Lulu**, `lulu(o)` y **Morita**, `morita(o)`: los tres loros de los abuelos. Gritan y repiten todo lo que escuchan, siempre en el peor momento. Escala .32 al lado de Mache. Pepe (sombrero) es el charlatán: repite todo y manda al frente a todos. Lulu (moño) es la presumida y cantora. Morita (copete violeta, ojos de sueño) es la tranquila que tira la frase justa. Voces: Pepe `em_alex` +8 tonos, Lulu `ef_dora` +7, Morita `ef_dora` +2 y velocidad .85. `vuelo:1` abre las alas. Siempre sueltos, sin jaula ni alas cortadas. Gag fijo: los loros cuentan el secreto que nadie tenía que saber.
+- **Oscar**, `oscar(o)`: abuelo medio refunfuñón, se queja de todo pero se derrite con los nietos. Claudio lo pica cada tanto y él lo reta en vano. em_alex -4, vel .88. Escala 1.
+- **Mía**, `mia(o)`: prima, un personaje, le gusta molestar a Joel (cargadas buenas, nunca crueles; son compinches). También le tiene miedo a Claudio. ef_dora +5, vel 1.08. Escala .74.
+- **Uma**, `uma(o)`: la más grande de los cuatro chicos y la más seria; pone orden. ef_dora +2.5, vel .95. Escala .78.
+- **Camilo**, `camilo(o)`: re cargoso, vive corriendo y haciendo monadas. ef_dora +6.5, vel 1.12. Escala .7.
+- **Abiel**, `abiel(o)`: fanático de los juegos del celular y súper inteligente; resuelve el lío sin levantar la vista. em_alex +5. Escala .76.
+- **Ale**, `ale(o)` (Alejandro): el más grande de los primos, juega al básquet. em_alex +1.5. Escala 1.
+- **Pifi**, `pifi(o)` (Priscila): hace uñas, a cualquiera, hasta a Laisa. ef_dora +1, vel 1.05. Escala .9.
+- **Brisa**, `brisa(o)`: vive haciendo bailes, videítos y pavadas (no nombrar TikTok). ef_dora +2, vel 1.1. Escala .94.
+- **Sergy**, `sergy(o)`: tío galán y canchero, pareja de Belén. em_alex -1.5. Escala 1.02.
+- **Belén**, `belen(o)`: consiente a todos; tiene la casa con pileta (siempre un adulto en escena cuando hay pileta). ef_dora -1. Escala .95.
+- **Quién sale:** ir alternando. La mayoría de los capítulos con 2 a 5 personajes; cada tanto, uno con todos. Que todos tengan su turno de protagonista.
 - **Lugar fijo:** la casa de los abuelos, con patio, donde viven Laisa, Claudio y los loros. Dibujar un patio inventado, no el real.
 - Si hay narrador y habla Joel o Alicia en el mismo capítulo, narrar con `em_alex` +2 tonos o no usar narrador, para que no se confundan las voces.
 - Personajes nuevos: los inventa Claude (originales) o salen de fotos que manda el dueño en el chat. Se agregan acá y en `estudio/lib.js`. Las fotos nunca se suben al repo.
