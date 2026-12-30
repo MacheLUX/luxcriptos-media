@@ -177,3 +177,20 @@ function esc(o={}){const {t=0,v=8,cola=0,lentes=0,ojos='malo',zap=1}=o;const c='
  s+=q=='triste'&&mm<.1?LN('M92,30 Q124,6 156,28',9):boca(124,8,.62,mm,.35)+(mm<.07?'':'');
  return s;}
 function rayos(t,c1,c2,cx=540,cy=850){let s=R(-400,-400,1900,2800,0,c1,0);for(let i=0;i<18;i++){const a=i*20/57.3+t*.5,b=a+10/57.3;s+=P(`M${cx},${cy} L${cx+2400*Math.cos(a)},${cy+2400*Math.sin(a)} L${cx+2400*Math.cos(b)},${cy+2400*Math.sin(b)}Z`,c2,0);}return s;}
+
+// ================= ELENCO DE LA FAMILIA (cuerpo entero; centro en la cintura; alto aprox. 760) =================
+// o = {t, m (boca 0..1), r, e (ojos 1..1.3), lx, ly, bl, br, tilt, v (velocidad de caminata, 0 quieto), bI/bD (mano izq/der: [x,y] relativo)}
+const pieZ=(x,y,c,r=0)=>G(P('M-34,-30 H12 C22,-14 56,-10 62,14 V26 H-40 C-44,4 -42,-20 -34,-30Z',c,7)+P('M-42,14 H64 V30 Q64,36 56,36 H-34 Q-42,36 -42,30Z','#fff',6),x,y,1,r);
+const patas=(o,pant,zap,sep=52)=>{const p=(o.t||0)*(o.v||0);return [-1,1].map(q=>{const a=o.v?Math.sin(p+(q>0?3.14:0)):0,l=o.v?Math.max(0,Math.cos(p+(q>0?3.14:0)))*34:0,x=q*sep+a*40;return limb(`M${q*sep},90 Q${q*sep+a*10},180 ${x},${268-l}`,54,pant)+pieZ(x,296-l,zap,a*14)}).join('')};
+const brazoM=(x0,y0,h,piel,manga)=>{const mx=(x0+h[0])/2+(x0<0?-26:26),my=(y0+h[1])/2+22;return limb(`M${x0},${y0} Q${mx},${my} ${h[0]},${h[1]}`,44,piel)+limb(`M${x0},${y0} Q${lerp(x0,mx,.5)},${lerp(y0,my,.5)} ${lerp(x0,mx,.62)},${lerp(y0,my,.72)}`,58,manga)+EL(h[0],h[1],32,30,piel)};
+const balanceo=(o,q)=>o.v?[q*150+Math.sin((o.t||0)*o.v+(q>0?0:3.14))*50,60]:[q*158,70];
+function joel(o={}){const hI=o.bI||balanceo(o,-1),hD=o.bD||balanceo(o,1);
+ return patas(o,'#3b4a6b','#ff3b57')+P('M-118,-96 C-138,-20 -130,60 -124,116 Q0,140 124,116 C130,60 138,-20 118,-96 Q60,-122 0,-122 Q-60,-122 -118,-96Z','#2b2d36')+P('M70,-112 C108,-40 100,60 92,124 L124,116 C130,60 138,-20 118,-96Z','#1b1c23',0)+LN('M-46,-116 Q0,-76 46,-116',9)+
+  brazoM(-112,-74,hI,PN,'#2b2d36')+brazoM(112,-74,hD,PN,'#2b2d36')+G(neneCabeza(o),0,-300,.98,o.tilt||0);}
+function alicia(o={}){const hI=o.bI||balanceo(o,-1),hD=o.bD||balanceo(o,1),id='al'+(boca.n=(boca.n||0)+1);
+ const busto=`<clipPath id="${id}"><rect x="-420" y="-420" width="840" height="650"/></clipPath><g clip-path="url(#${id})">${abuela({...o,tilt:o.tilt||0})}</g>`;
+ return patas(o,'#5b6f9c','#b58cff',50)+P('M-130,-90 C-150,0 -136,80 -130,124 Q0,150 130,124 C136,80 150,0 130,-90Z','#fdfcf8')+[-80,-40,0,40,80].map(x=>LN(`M${x},-60 V128`,4,'#dcd9e0')).join('')+
+  G(P('M-150,40 C-250,90 -262,250 -214,360 C-196,410 -210,450 -176,486 C-140,440 -112,380 -124,300 C-132,230 -128,160 -110,110Z','#d9a94e')+LN('M-168,110 C-220,200 -200,300 -174,430 M-140,130 C-172,220 -160,300 -150,380',7,'#b07f2f'),0,-262,.74)+G(busto,0,-262,.74)+brazoM(-128,-44,hI,PA,'#fdfcf8')+brazoM(128,-44,hD,PA,'#fdfcf8');}
+// Tamaños relativos en una misma escena: Mache 1, Alicia .95, Joel .74 (es un nene: siempre más bajo).
+// Mache = tio(o) (ya es de cuerpo entero): caras feliz, comer, dormir, angel, grito, tira.
+const mache=o=>tio(o);

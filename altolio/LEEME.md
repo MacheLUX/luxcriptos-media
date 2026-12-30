@@ -3,7 +3,7 @@ Dibujitos cortos para chicos, uno por día. Este repo es PÚBLICO: nunca subir c
 
 - `cola/NNN-nombre.mp4` + `.json` (`titulo`, `descripcion`, `tags`, `ninos`): el workflow *Alto Lío diario* sube el primero que falte, uno por día, cerca de las 18:00 ARG. Lo subido queda en `publicados.txt`.
 - `estudio/lib.js`: dibujos base. `estudio/001/`: capítulo completo de ejemplo (`esc.js` escenas y personajes, `voz.py` voces, `render.py` cuadros, `mus.py` música y efectos).
-- Voces: narradora `ef_dora`, Zapi `em_alex` (+6,5 tonos), Caracol `em_santa` (-2 tonos). Modelos (no se suben al repo, van en `estudio/modelos/`): `kokoro-v1.0.onnx` y `voices-v1.0.bin` de https://github.com/thewh1teagle/kokoro-onnx/releases/tag/model-files-v1.0
+- Voces (las de la familia, abajo en Elenco): narradora `ef_dora`, Zapi `em_alex` (+6,5 tonos), Caracol `em_santa` (-2 tonos). Modelos (no se suben al repo, van en `estudio/modelos/`): `kokoro-v1.0.onnx` y `voices-v1.0.bin` de https://github.com/thewh1teagle/kokoro-onnx/releases/tag/model-files-v1.0
 - Letra de los subtítulos: Anton (instalada en el sistema; si falta, está en Google Fonts).
 
 ## Hacer un capítulo
@@ -13,5 +13,22 @@ Copiar `estudio/001/` a `estudio/NNN/`, escribir la historia en `voz.py`, dibuja
 - Historia inventada, distinta de las anteriores, 25 a 40 s: gancho en los primeros 2 s, problema, vuelta divertida y remate. Español rioplatense con voseo, frases cortas, sin mostrar carteles que inviten a suscribirse o comentar.
 - Apto para chicos: sin violencia, miedo, malas palabras, burlas, retos peligrosos, marcas, compras ni personajes de otros. Nada que un chico pueda imitar y lastimarse.
 - Zapi es amigable, pero en la descripción va siempre: «Los escorpiones de verdad no se tocan: ¡avisale a un grande!».
-- No usar al hijo del dueño, ni su cara, nombre o voz, salvo que él lo pida para ese video.
+- La familia (Joel, Alicia, Mache) aparece SOLO como dibujo y por ese nombre, con permiso del dueño. Nunca apellido, edad, escuela, barrio, fotos ni voz real. Joel siempre queda bien parado: es curioso y tiene ideas, nadie se burla de él, no corre peligro y no está asustado o llorando mucho tiempo.
 - `ninos: true` en todos los dibujitos.
+
+## Elenco (ver `estudio/elenco.png`)
+- **Joel**, `joel(o)`: el nene, protagonista. Exagera todo y tiene ideas locas. Voz `ef_dora`, +4 tonos, velocidad 1.0.
+- **Alicia**, `alicia(o)`: la abuela. Dulce, pero la descubre siempre. Voz `ef_dora`, -2,5 tonos, velocidad 0.9.
+- **Mache**, `mache(o)`: el que se la da de valiente y se asusta primero. Voz `em_alex`, sin cambio de tono.
+- **Zapi**, `esc(o)`, y **Caracol**, `cara0(o)` (están en `estudio/001/esc.js`).
+- Si hay narrador y habla Joel o Alicia en el mismo capítulo, narrar con `em_alex` +2 tonos o no usar narrador, para que no se confundan las voces.
+- Personajes nuevos: los inventa Claude (originales) o salen de fotos que manda el dueño en el chat. Se agregan acá y en `estudio/lib.js`. Las fotos nunca se suben al repo.
+
+## Qué funciona (revisado 30/12/2026)
+- Personajes fijos con personalidad: los chicos vuelven por el personaje. Que se repita el elenco, no la trama.
+- Gags que se entienden sin hablar: acción clara, caras exageradas, sonido en cada golpe de humor.
+- Arrancar con el lío ya pasando en el primer segundo, sin presentación.
+- Vuelta inesperada al final y, si se puede, que el final enganche con el principio.
+- Temas: animales, comida, rutinas (dientes, baño, dormir), escuela, compartir, escondidas, abuela y nieto. Canciones cortas propias, con melodía y letra originales.
+- YouTube recomienda menos lo repetitivo, lo muy comercial y lo que no aporta nada: cada capítulo deja una idea linda (ayudar, compartir, animarse, decir la verdad) sin dar sermón.
+- No copiar canales, canciones, personajes ni títulos de otros.
