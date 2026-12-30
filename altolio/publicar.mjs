@@ -7,7 +7,7 @@ const reg = fs.existsSync(REG) ? fs.readFileSync(REG, "utf8") : "";
 if (!E.YT_REFRESH_TOKEN_ALTOLIO) { console.log("::notice::Falta autorizar el canal: no se publica."); process.exit(0); }
 const pedido = (E.VIDEO || "").trim(); // subida puntual pedida por el dueño: no cuenta el límite diario
 if (!pedido && reg.split("\n").some((l) => l.startsWith(hoy + "\t"))) { console.log("Hoy ya se publicó."); process.exit(0); }
-const v = fs.readdirSync(D).filter((f) => f.endsWith(".mp4") && (!pedido || f === pedido)).sort().find((f) => !reg.includes("\t" + f + "\t"));
+const v = fs.readdirSync(D).filter((f) => f.endsWith(".mp4") && (pedido ? f === pedido : !f.startsWith("L"))).sort().find((f) => !reg.includes("\t" + f + "\t"));
 if (!v) { console.log("::warning::No quedan videos en la cola de Alto Lío."); process.exit(0); }
 const j = JSON.parse(fs.readFileSync(`${D}/${v.replace(/\.mp4$/, ".json")}`, "utf8"));
 if (typeof j.ninos !== "boolean") throw new Error("Falta indicar si es contenido para niños (ninos: true/false)");
@@ -21,5 +21,10 @@ const i = await fetch("https://www.googleapis.com/upload/youtube/v3/videos?uploa
 const loc = i.headers.get("location"); if (!loc) throw new Error("YouTube inicio: " + i.status + " " + (await i.text()).slice(0, 300));
 const o = await (await fetch(loc, { method: "PUT", headers: { "Content-Type": "video/mp4" }, body: b })).json();
 if (!o.id) throw new Error("YouTube subida: " + JSON.stringify(o).slice(0, 300));
+const mini = `${D}/${v.replace(/\.mp4$/, ".jpg")}`; // miniatura opcional (capítulos largos)
+if (fs.existsSync(mini)) {
+  const r = await fetch("https://www.googleapis.com/upload/youtube/v3/thumbnails/set?uploadType=media&videoId=" + o.id, { method: "POST", headers: { Authorization: "Bearer " + tk.access_token, "Content-Type": "image/jpeg" }, body: fs.readFileSync(mini) });
+  console.log(r.ok ? "✓ miniatura" : "::warning::Miniatura: " + r.status + " " + (await r.text()).slice(0, 200));
+}
 fs.appendFileSync(REG, [hoy, v, o.id, j.titulo].join("\t") + "\n");
 console.log("✓ https://youtube.com/shorts/" + o.id);

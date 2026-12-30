@@ -1,6 +1,7 @@
 from motor import *
 # personaje: (motor, voz, velocidad, tono Hz, tamaño, entonación, efecto)
-V={'joel':('sup',8,1.08,300,1.30,1.25,None),'camilo':('sup',5,1.12,345,1.40,1.35,None),'abiel':('sup',9,1.12,262,1.27,1.1,None),
+V={'rosaura':('sup',1,.95,232,1.02,1.7,None),'huevito':('sup',3,.95,430,1.42,1.2,None),
+'joel':('sup',8,1.08,300,1.30,1.25,None),'camilo':('sup',5,1.12,345,1.40,1.35,None),'abiel':('sup',9,1.12,262,1.27,1.1,None),
 'mia':('sup',1,1.06,318,1.20,1.3,None),'uma':('sup',4,1.0,258,1.12,.95,None),'brisa':('sup',3,1.15,262,1.07,1.35,None),'pifi':('sup',2,1.12,240,1.05,1.25,None),
 'alicia':('es_AR-daniela-high',0,1.02,205,.97,1.3,None),'belen':('sup',0,1.05,212,1.0,1.2,None),
 'ale':('sup',7,1.05,142,1.06,1.1,None),'mache':('sup',6,1.08,124,1.0,1.25,None),'sergy':('sup',9,.98,108,.97,1.2,None),'oscar':('sup',5,.92,98,.90,1.1,None),
