@@ -74,6 +74,12 @@ Duración 30 a 60 s. Modelo a seguir: `estudio/002/` ("El gallo no me devuelve l
 - Crédito obligatorio en la descripción si habla Alicia: "Voz de Alicia: Piper es_AR daniela, CC BY-SA 4.0 (modificada)".
 - Orden: `guion.py` (graba voces), `render.py still` (revisar tomas), `mus.py`, `render.py full k n`, unir con ffmpeg.
 
+# PLAN DE CRECIMIENTO (30/12/2026, el dueño quiere monetizar y le encarga a Claude ser el community manager)
+- Meta: 1.000 suscriptores y 8.000 horas públicas en 12 meses (requisito para canales nuevos desde el 1/2/2027), o 20 millones de vistas de Shorts en 90 días.
+- Un corto por día, cerca de las 18:00, y un capítulo largo horizontal de 4 a 5 minutos por semana, los domingos. El primero es `estudio/L01/guion.md`: espera aprobación.
+- La mejor escena del largo sale antes como corto y deja con ganas de ver el resto.
+- Cada lunes, en el resumen: suscriptores, vistas por video, qué rindió más y qué se cambia. Nunca comprar vistas o suscriptores, hacer sub por sub ni comentar en cuentas ajenas en forma automática.
+
 # RUMBO (pedido por el dueño el 30/12/2026): comedia familiar para todo público
 El modelo de tono es el final de "El gallo no me devuelve la pelota": Claudio cree que la pelota es su huevo. Vale desde el 005 y manda sobre lo de más arriba que diga "para chicos".
 - **El mundo visto por los nenes.** Entienden al pie de la letra lo que dicen los grandes, sacan una conclusión disparatada y actúan con total seriedad. Lo cotidiano se vuelve una aventura enorme: una siesta es una bestia, una bolsa de bolsas es una selva.
