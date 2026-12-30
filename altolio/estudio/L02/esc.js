@@ -3,7 +3,6 @@ const P1=479,P2=3335;   // puertas de las dos casas
 const pat=(t,cx,cy,z,s,r=0,o={})=>cw(cx,cy,z,mundo(t,cx,{...o})+casa2(o)+s,r)+(o.sinLuz?'':solFrente(t,.75));
 const nen=(q,o,x,y,k=.62,f=1)=>som(x,y,95*k*1.4)+pj(q,o,x,y,k,0,f);
 const marcoP=(c='#4b8f93')=>R(-40,-40,230,1200,0,c,12)+R(1730,-40,230,1200,0,c,12)+R(-40,-40,2000,90,0,c,12);
-const LINEAr=(t)=>[...Array(22)].map((_,i)=>{const a=i/22*6.283+hash(i)*.2,u=(t*3+hash(i+7))%1,r=420+u*800;return LN(`M${960+Math.cos(a)*r*1.25},${540+Math.sin(a)*r*.8} l${Math.cos(a)*190},${Math.sin(a)*120}`,9,`rgba(255,255,255,${.65*u})`)}).join('');
 Object.assign(SUBH,{ojosj:900,ojosc:900});
 Object.assign(TOMAS,{
 desierto(q,L,t){const z=lerp(.5,.62,q/L),u=q/L;let s=pat(t,1900,600,z,P(`M${lerp(3300,700,u)},980`,'#000',0)+[0,1,2].map(i=>G([...Array(9)].map((_,j)=>{const a=j*.7;return LN(`M${Math.cos(a)*70},${Math.sin(a)*70} Q0,${30*Math.cos(j)} ${-Math.cos(a+.8)*70},${-Math.sin(a+.8)*70}`,7,'#a87a3a')}).join(''),lerp(3400,300,(u*1.3+i*.33)%1),1010+i*50-Math.abs(Math.sin(q*5+i*2))*70,1,-q*300)).join('')+cl2({t,br:-20},2000,1010,.42),0,{tarde:1});

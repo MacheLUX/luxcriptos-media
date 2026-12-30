@@ -140,3 +140,6 @@ const linea=(k,q)=>{const i=ORD.indexOf(k);let n=-1;VO.filter(v=>v[4]==i).forEac
 const picoPOV=(b=0,m=0)=>P(`M700,1140 Q760,${930+b} 960,${900+b} Q1160,${930+b} 1220,1140Z`,'#f7a823',13)+LN(`M770,1100 Q960,${1020+b+30*m} 1150,1100`,10,'#b86f10')+EL(905,985+b,12,8,K,0)+EL(1015,985+b,12,8,K,0); // primera persona de Claudio
 // cierre de los adelantos verticales (centro x=960)
 TOMAS.tarjeta=(q,L,t)=>rayos(t*.5,'#ffb01f','#ffc94d',960,560)+cMalo({t,br:-26,m:.3+.3*Math.sin(t*9)},930,690,.72)+G(T('EL CAPÍTULO',0,0,92,'#fff',18)+T('ENTERO ESTÁ',0,100,92,'#fff',18)+T('EN EL CANAL',0,205,104,'#ff3b57',20),960,250,pop(cl(q/.3)),-3);
+// inicio de la frase n de la toma k, y fin de su última frase (segundos desde que arranca la toma)
+const vo0=(k,n=0)=>{const i=ORD.indexOf(k),v=VO.filter(v=>v[4]==i);return v[Math.min(n,v.length-1)][0]-T0[i]},vf0=(k)=>{const i=ORD.indexOf(k),v=VO.filter(v=>v[4]==i);return v[v.length-1][1]-T0[i]};
+const LINEAr=(t)=>[...Array(22)].map((_,i)=>{const a=i/22*6.283+hash(i)*.2,u=(t*3+hash(i+7))%1,r=420+u*800;return LN(`M${960+Math.cos(a)*r*1.25},${540+Math.sin(a)*r*.8} l${Math.cos(a)*190},${Math.sin(a)*120}`,9,`rgba(255,255,255,${.65*u})`)}).join('');

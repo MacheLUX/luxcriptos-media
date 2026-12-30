@@ -45,7 +45,6 @@ const casaM=(t)=>FULL('#1d1640')+R(1180,120,520,300,20,'#2a2058',10)+[...Array(5
 const silla=(x,y,k)=>G(R(-260,-560,520,760,120,'#2b2f3d',12)+R(-200,-520,400,700,90,'#e0263f',10)+LN('M-80,-500 V160 M80,-500 V160',9,'#a5182c'),x,y,k);
 const frazada=(t,x,y,k,i,c)=>G(P(`M-420,60 C-420,${-130-i} -180,${-190-i*1.2} 0,${-180-i*1.3} C200,${-190-i*1.1} 420,${-130-i} 430,60Z`,c,11)+[-240,-60,130,290].map((a,j)=>EL(a,-60-i*.5+(j%2)*40,24,24,'rgba(255,255,255,.35)',0)).join(''),x,y,k);
 const almoh=(x,y,k)=>R(x-230*k,y-90*k,460*k,190*k,70*k,'#eef2ff',10);
-const vo0=(k,n)=>{const i=ORD.indexOf(k),v=VO.filter(v=>v[4]==i);return v[n][0]-T0[i]};
 Object.assign(TOMAS,{
 hora(q,L,t){const z=lerp(1,2.6,eo(cl((q-1.7)/(L-1.7))));return cw(lerp(960,970,cl(q)),lerp(540,300,eo(cl((q-1.7)/(L-1.7)))),z,fachada(t,0)+R(905,268,130,96,6,`hsl(200,90%,${66+Math.sin(t*13)*8}%)`,9)+LN('M970,268 V364',7)+P('M905,268 L700,-60 H1240 L1035,268Z','rgba(150,220,255,.12)',0))+vin(.7)+(q<2.2?plac('23:47',q-.3,960,900,130)+plac('TODOS DUERMEN',q-1,960,985,64,'#cfd8ff'):plac('CASI TODOS',q-2.3,960,985,80,'#ffd83f'));},
 carpa(q,L,t){return dentroCarpa(t,pj('mia',{t,m:M('mia'),e:1.1,br:6,lx:M('joel')?10:6,ly:4,bI:[-90,30],bD:[90,30]},620,1390,1.55)+pj('joel',{t,m:M('joel'),e:1.1,br:12,lx:-10,ly:4,bI:[-90,30],bD:[90,30]},1330,1390,1.6)+tablet(620,1010,.8,-3,t)+tablet(1330,1010,.8,3,t+2))+vin(.6);},
