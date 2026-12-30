@@ -23,6 +23,7 @@ Copiar `estudio/001/` a `estudio/NNN/`, escribir la historia en `voz.py`, dibuja
 - **Zapi**, `esc(o)`, y **Caracol**, `cara0(o)` (están en `estudio/001/esc.js`).
 - **Laisa**, `laisa(o)`: la perra dóberman de la familia. Grandota, mimosa y buenaza. No habla: ladra y hace caras. Nunca muerde ni da miedo. Tamaño al lado de Mache: escala .8.
 - **Claudio**, `claudio(o)`: el gallo blanco. Se cree el jefe del patio y canta a cualquier hora. Puede hablar (voz `em_alex`, +2 tonos, velocidad 1.05) o solo cacarear. Escala .5. Siempre suelto en el patio, sin cadenas ni jaulas, y nada de peleas de gallos.
+- **Pepe**, `pepe(o)`, **Lulu**, `lulu(o)` y **Morita**, `morita(o)`: los tres loros. Escala .32 al lado de Mache. Pepe (sombrero) es el charlatán: repite todo y manda al frente a todos. Lulu (moño) es la presumida y cantora. Morita (copete violeta, ojos de sueño) es la tranquila que tira la frase justa. Voces: Pepe `em_alex` +8 tonos, Lulu `ef_dora` +7, Morita `ef_dora` +2 y velocidad .85. `vuelo:1` abre las alas. Siempre sueltos, sin jaula ni alas cortadas. Gag fijo: los loros cuentan el secreto que nadie tenía que saber.
 - Si hay narrador y habla Joel o Alicia en el mismo capítulo, narrar con `em_alex` +2 tonos o no usar narrador, para que no se confundan las voces.
 - Personajes nuevos: los inventa Claude (originales) o salen de fotos que manda el dueño en el chat. Se agregan acá y en `estudio/lib.js`. Las fotos nunca se suben al repo.
 
