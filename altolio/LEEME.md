@@ -81,7 +81,12 @@ Duración 30 a 60 s. Modelo a seguir: `estudio/002/` ("El gallo no me devuelve l
 4. Zapi busca la zapatilla ocho (Zapi, Caracol): Caracol la encontró hace tres días, pero recién llega a avisar.
 5. El baile perfecto (Brisa, Claudio): graba veinte veces y siempre gana el gallo que baila atrás.
 6. Uma la jefa (Uma, Camilo, Abiel): arma un plan para dormir la siesta y la única que se duerme es ella.
-7. Oscar contra la reposera (Oscar, Mache): nadie logra abrirla; Joel la abre con un dedo.
+7. ~~Oscar contra la reposera (Oscar, Mache)~~ hecha en 004: se abre si se lo piden por favor.
 8. Uñas frescas (Pifi, Laisa): no puede tocar nada por un minuto y justo la perra quiere mimos.
 9. Un tiro más (Ale, los loros): la pelota cae en todos lados menos en el aro, hasta que emboca Morita durmiendo.
 10. (esperar unas semanas: el 003 ya usa la pileta) La pileta está "tibia" (Sergy, Belén, Mía): todos fingen que no está helada.
+11. El hipo de Lulu (Lulu, Pepe, Morita, Alicia): Lulu tiene hipo justo antes de cantar; todos prueban un remedio y el hipo se contagia hasta que hacen una canción a puro hipo.
+
+## Objetos fijos
+- **La reposera** (`repF()` plegada de frente, `rep()` en 3/4 y sus formas `CF`, en `004/esc.js`): tela a rayas naranja y crema, madera, y dos tornillos que son los ojos (`ex`: bored, angry, happy, wide, mira). No habla: hace ¡CLAC!. Los chicos nunca la abren ni la pliegan con las manos.
+- `enojo:1` en Oscar y Mache: boca hacia abajo cuando están callados y molestos.
