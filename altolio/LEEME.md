@@ -52,3 +52,28 @@ Copiar `estudio/001/` a `estudio/NNN/`, escribir la historia en `voz.py`, dibuja
 - Temas: animales, comida, rutinas (dientes, baño, dormir), escuela, compartir, escondidas, abuela y nieto. Canciones cortas propias, con melodía y letra originales.
 - YouTube recomienda menos lo repetitivo, lo muy comercial y lo que no aporta nada: cada capítulo deja una idea linda (ayudar, compartir, animarse, decir la verdad) sin dar sermón.
 - No copiar canales, canciones, personajes ni títulos de otros.
+
+
+# ESTILO NUEVO (30/12/2026, a la espera del visto bueno del dueño)
+Modelo a seguir: `estudio/002/` ("El gallo no me devuelve la pelota"). Reemplaza al estilo de `000`.
+- Regla de oro: no personajes hablando, sino viviendo situaciones graciosas. Primero la historia, después las tomas, al final animar.
+- Estructura: gancho en 2 s, problema, complicación, giro, remate. 2 a 4 personajes por corto; rotar elenco y tipo de historia (no siempre persecución).
+- Cámaras: primera persona, primer plano, plano general, desde arriba, seguimiento lateral, cámara fija para el chiste. Una toma cada 2 a 4 s.
+- El patio es siempre `mundo()` de `002/esc.js` (casa a la izquierda, soga, nido, gallinero, árbol a la derecha) y la cámara se mueve con `cam()`.
+- La boca solo se mueve en quien habla (`M('nombre')`). Subtítulo con color por personaje, abajo, sin tapar caras.
+- Música distinta por escena, con silencios antes del chiste; cada efecto pegado a una acción (`002/mus.py`).
+- Voces: `estudio/elenco.py` (una por personaje) con `estudio/motor.py`. Necesita `pip install piper-tts sherpa-onnx pyworld librosa faster-whisper` y, en la carpeta de la variable VOCES, los modelos `sherpa-onnx-supertonic-3-tts-int8-2026-05-11` y `vits-piper-es_AR-daniela-high`, de https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/NOMBRE.tar.bz2
+- Crédito obligatorio en la descripción si habla Alicia: "Voz de Alicia: Piper es_AR daniela, CC BY-SA 4.0 (modificada)".
+- Orden: `guion.py` (graba voces), `render.py still` (revisar tomas), `mus.py`, `render.py full k n`, unir con ffmpeg.
+
+## Próximas historias
+1. La última empanada (Mache, Sergy, Oscar): los tres dicen que no la quieren y la vigilan toda la noche. Se la comió Alicia.
+2. Laisa y la visita (Laisa, Belén): cada mimo que recibe la agranda, hasta que no entra por la puerta.
+3. El loro sabe todo (Pepe, Joel, Alicia): Joel rompe un florero y Pepe ofrece callarse a cambio de galletitas.
+4. Zapi busca la zapatilla ocho (Zapi, Caracol): Caracol la encontró hace tres días, pero recién llega a avisar.
+5. El baile perfecto (Brisa, Claudio): graba veinte veces y siempre gana el gallo que baila atrás.
+6. Uma la jefa (Uma, Camilo, Abiel): arma un plan para dormir la siesta y la única que se duerme es ella.
+7. Oscar contra la reposera (Oscar, Mache): nadie logra abrirla; Joel la abre con un dedo.
+8. Uñas frescas (Pifi, Laisa): no puede tocar nada por un minuto y justo la perra quiere mimos.
+9. Un tiro más (Ale, los loros): la pelota cae en todos lados menos en el aro, hasta que emboca Morita durmiendo.
+10. La pileta está "tibia" (Sergy, Belén, Mía): todos fingen que no está helada.
