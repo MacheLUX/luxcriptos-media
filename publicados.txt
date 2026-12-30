@@ -64,3 +64,4 @@ extras	binance	video	Estas operaciones no las abrí yo 👀	videos/extras/bot-lu
 2026-12-29	tiktok	borrador	Yo hablando con mi plan de trading 💬	videos/2026-12-29/2026-12-29-yo-y-mi-plan.mp4	v_inbox_file~v2.7724890572883773446
 2026-12-29	binance	video	Yo hablando con mi plan de trading 💬	videos/2026-12-29/2026-12-29-yo-y-mi-plan.mp4	404276192287420
 2026-12-30	binance	texto	$BTC: así terminó el desafío del 28/12 👀	binance/2026-12-30/serie.txt	404356136146353
+2026-12-30	binance	texto	$SOL está en las noticias de hoy 👀	binance/2026-12-30/tendencia.txt	404598187513313
