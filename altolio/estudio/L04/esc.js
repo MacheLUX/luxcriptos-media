@@ -1,5 +1,5 @@
 // SOLO CHICAS · L04
-const ext=(t,cx,cy,z,s,o={},r=0)=>cw(cx,cy,z,casaB(t,o)+s,r)+(o.tarde?'':solFrente(t,.55));
+const ext=(t,cx,cy,z,s,o={},r=0)=>cw(cx,cy,z,casaB(t,o)+s,r)+(o.tarde?R(0,0,1920,1080,0,'rgba(255,120,50,.17)',0)+solFrente(t,.9):solFrente(t,.55));
 const sentado=(q,o,x,y,k)=>{const kk=k*ESC[q];return `<clipPath id="cs${boca.n=(boca.n||0)+1}"><rect x="${x-500}" y="${y-1200}" width="1000" height="1200"/></clipPath><g clip-path="url(#cs${boca.n})">`+pj(q,o,x,y+170*kk,k)+`</g>`+[-1,1].map(g=>limb(`M${x+g*50*kk},${y-20*kk} L${x+g*76*kk},${y+70*kk}`,70*kk,q=='joel'?'#3b4a6b':'#4a5f8a')+G(pieZ(0,0,q=='joel'?'#ff3b57':'#e8edf8'),x+g*84*kk,y+90*kk,1.5*kk)).join('')};
 const chicasBail=(t,L)=>L.map((c,i)=>{const b=Math.sin(t*7.3+i);return c[0]({t:t+i,m:.4*Math.abs(b),e:1.1,br:14,tilt:b*8,bI:[-190,-150+b*50],bD:[190,-150-b*50]},c[1],c[2]-Math.abs(b)*24,c[3])}).join('');
 const miaF=(o,x,y,k,r=0)=>pj('mia',o,x,y,k,r)+G(P('M-90,0 L-100,-70 -50,-30 0,-90 50,-30 100,-70 90,0Z','#ffd23f',9)+EL(0,-24,12,12,'#ff3b57',5),x,y-622*k*.74-172*k*.74+(0),k*.74,(o.tilt||0)+r);

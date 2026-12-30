@@ -25,7 +25,7 @@ T=[
 ('deseo',[L('belen','¡Pedí un deseo!',None,1,1.05)],1.6,2.6,0),
 ('ylatorta',[L('mia','¿Y la torta?',None,.95,1.05)],.7,.9,0),
 ('corrida',4.0),
-('vuela',[L('sergy','¡Laaa tooortaaa!',['¡LAAA TOOORTAAA!'],.6,.75)],1.6,1.4,0),
+('vuela',[L('sergy','¡Nooo! ¡La torta!',['¡NOOO!','¡LA TOOORTAAA!'],.66,.75)],1.6,1.4,0),
 ('latengo',[L('sergy','La tengo.',None,.9,1)],1.5,1.1,0),
 ('estatua',[L('laisa','¿Mimo?',None,.9,1)],.8,1.9,0),
 ('anotado',[L('uma','Bueno... Anotado.',['BUENO…','ANOTADO'],.88,.92)],2.0,.8,0),
