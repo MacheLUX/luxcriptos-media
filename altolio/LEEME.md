@@ -83,6 +83,16 @@ El modelo de tono es el final de "El gallo no me devuelve la pelota": Claudio cr
 - Nada de moralejas ni enseñanzas para chicos. Siempre apto para que lo vea un nene (siguen las reglas de contenido).
 - Es una serie propia: no copiar personajes, diseños, tramas ni frases de ninguna serie conocida, ni nombrarlas en títulos, descripciones o etiquetas.
 
+## CLAUDIO, EL VILLANO, Y LAISA, SU KRIPTONITA (pedido por el dueño)
+- **Claudio es siempre el villano.** Se cree el emperador del patio y para él los nenes son invasores. Arma planes grandiosos por motivos ridículos (recuperar la reposera, quedarse con el control remoto).
+- Entradas de villano: sombra enorme en la pared, contraluz, música grave, silencio… y resulta ser un gallo chiquito. Mirada de costado, monólogo cortito, risa que termina en cacareo.
+- **Claudio le tiene pánico a Laisa.** Apenas la ve o la escucha se congela, se le caen las plumas, se hace la estatua o sale corriendo. No lo admite: "No le tengo miedo. Le tengo… respeto".
+- **Laisa es re bobona** y no se entera de nada: cree que Claudio es su mejor amigo y que las corridas son un juego. Le arruina los planes sin querer, para un mimo o un lengüetazo. Se distrae con cualquier cosa, festeja cosas que no entiende y tarda en caer. Es dulce, nunca mala, y no lo muerde ni lo ataca.
+- Los chicos pueden usarlo: cuando Claudio los tiene acorralados, alcanza con decir "Laaaisa…".
+- Punto débil secreto de Claudio: el huevito (la pelota del 002). A solas es tierno; si alguien lo descubre, "¡Shhh!". Usarlo de vez en cuando.
+- Todo da risa: nadie lastima ni maltrata a nadie. Que Claudio esté en la mayoría de los cortos, aunque sea espiando un segundo; si la historia funciona mejor sin él, no forzarlo.
+- No resolver siempre con Laisa: variar (los loros lo delatan, el plan le sale mal solo, los grandes no se enteran). Puede jurar venganza al final de un corto y cumplirla (mal) en otro.
+
 ## Marca "para niños" (`ninos`): decidirla con honestidad, nunca por las vistas
 YouTube considera infantil lo dirigido a chicos, y también el público mixto. Va `ninos: false` SOLO si se cumple todo:
 1. La idea y el chiste principal están pensados para adultos y familias, y un chico solo se perdería buena parte.
@@ -92,16 +102,18 @@ Ante la duda, `ninos: true`. Los capítulos 000, 002, 003 y 004 se hicieron como
 Etiquetas sugeridas para público general: humor argentino, comedia familiar, animación, familia argentina, alto lio.
 
 ## Próximas historias (usar una por día, tachar la hecha y sumar otra original)
-1. **La bolsa de bolsas** (Joel, Mía, Alicia, Oscar): Alicia pide "una bolsita". Joel y Mía se meten a buscarla en la bolsa llena de bolsas como exploradores, cada vez más adentro. Encuentran a Oscar, que entró a buscar una hace tres días. (Imaginación evidente: nadie se pone una bolsa en la cabeza.)
+1. **La bolsa de bolsas** (Joel, Mía, Alicia, Oscar): Alicia pide "una bolsita". Joel y Mía se meten a buscarla en la bolsa llena de bolsas como exploradores, cada vez más adentro. Encuentran a Oscar, que entró a buscar una hace tres días, y al fondo el trono secreto de Claudio. (Imaginación evidente: nadie se pone una bolsa en la cabeza.)
 2. **En cinco minutos nos vamos** (Joel, Mía, Mache, Alicia, Belén): los grandes se despiden en la puerta. A los nenes les crece la barba esperando. Cuando por fin arrancan: "¡Ay, me olvidé de contarte!".
 3. **La bestia de la siesta** (Joel, Mía, Camilo, Oscar): un rugido sale del cuarto y van con ollas de casco a salvar al abuelo. La que ronca es Alicia, y Oscar pide que lo rescaten.
-4. **Estoy llegando** (Mache, Joel, Sergy): Mache dice por teléfono "estoy llegando" desde la ducha. Joel busca en un mapa dónde queda Llegando.
-5. **Opinólogos del asado** (Sergy, Oscar, Mache, Laisa): cada uno que pasa toca el fuego "un poquito". El único que lo sabe hacer es Claudio.
+4. **Estoy llegando** (Mache, Joel, Sergy): Mache dice por teléfono "estoy llegando" desde la ducha. Joel busca en un mapa dónde queda Llegando; Claudio aprovecha y ocupa el sillón.
+5. **Opinólogos del asado** (Sergy, Oscar, Mache, Laisa): cada uno que pasa toca el fuego "un poquito". Todo era un sabotaje de Claudio, que quiere que se vayan de su patio; Laisa se come la prueba.
 6. **La última empanada** (Mache, Sergy, Oscar): los tres juran que no la quieren y la vigilan toda la noche. Se la comió Alicia.
 7. **El audio de siete minutos** (Alicia, Mache, los loros): Alicia manda un audio eterno para decir una sola cosa; los loros lo resumen en tres palabras.
 8. **Se cortó la luz** (todos, en grupos chicos): los grandes entran en pánico sin wifi y los nenes la pasan bárbaro. Vuelve la luz y alguien la apaga a propósito.
 9. **Uma la jefa** (Uma, Camilo, Abiel): les cobra a los grandes las promesas de "después vemos" con planilla y todo.
-10. **El baile perfecto** (Brisa, Claudio): graba veinte veces y siempre se luce el gallo que baila atrás.
+10. **El baile perfecto** (Brisa, Claudio): graba veinte veces y Claudio le arruina todas para echarla del patio, hasta que aparece Laisa a bailar y él huye en pleno plano.
+
+11. **El plan maestro** (Claudio, Laisa, Joel, Mía): Claudio presenta su plan perfecto para conquistar el patio, con maqueta y todo. Contempla cada detalle menos uno: Laisa se durmió arriba de la maqueta.
 
 ## Objetos fijos
 - **La reposera** (`repF()` plegada de frente, `rep()` en 3/4 y sus formas `CF`, en `004/esc.js`): tela a rayas naranja y crema, madera, y dos tornillos que son los ojos (`ex`: bored, angry, happy, wide, mira). No habla: hace ¡CLAC!. Los chicos nunca la abren ni la pliegan con las manos.
