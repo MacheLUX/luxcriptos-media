@@ -58,3 +58,7 @@ extras	instagram	reel	Estas operaciones no las abrí yo 👀	videos/extras/bot-l
 extras	tiktok	borrador	Estas operaciones no las abrí yo 👀	videos/extras/bot-lux-mt5.mp4	v_inbox_file~v2.7724812703654610951
 extras	binance	video	Estas operaciones no las abrí yo 👀	videos/extras/bot-lux-mt5.mp4	404201718172273
 2026-12-29	binance	texto	$NEAR sube 4,8% en 24 horas 👀	binance/2026-12-29/tendencia.txt	404234193055276
+2026-12-29	youtube	short	Yo hablando con mi plan de trading 💬	videos/2026-12-29/2026-12-29-yo-y-mi-plan.mp4	Cf0mGXYMEgQ
+2026-12-29	instagram	reel	Yo hablando con mi plan de trading 💬	videos/2026-12-29/2026-12-29-yo-y-mi-plan.mp4	17912748645603396
+2026-12-29	instagram	historia	Yo hablando con mi plan de trading 💬	videos/2026-12-29/2026-12-29-yo-y-mi-plan.mp4	18119553847873239
+2026-12-29	tiktok	borrador	Yo hablando con mi plan de trading 💬	videos/2026-12-29/2026-12-29-yo-y-mi-plan.mp4	v_inbox_file~v2.7724890572883773446
