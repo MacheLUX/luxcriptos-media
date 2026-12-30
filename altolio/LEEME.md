@@ -83,6 +83,13 @@ El modelo de tono es el final de "El gallo no me devuelve la pelota": Claudio cr
 - Nada de moralejas ni enseñanzas para chicos. Siempre apto para que lo vea un nene (siguen las reglas de contenido).
 - Es una serie propia: no copiar personajes, diseños, tramas ni frases de ninguna serie conocida, ni nombrarlas en títulos, descripciones o etiquetas.
 
+## LA FÓRMULA (la que más le gusta al dueño)
+- **Una cosa simple de todos los días, exagerada al máximo.** Una pelota que cae en el patio termina en operativo secreto. Cuanto más chiquito el problema, más épica la reacción.
+- Pasos: 1) pasa una pavada; 2) los nenes sacan la conclusión equivocada y vemos lo que ELLOS se imaginan (cámara, luz y música de película); 3) arman un plan serio; 4) se complica; 5) vemos la realidad, chiquita y tonta; 6) un remate deja la duda de que quizás tenían algo de razón.
+- **El corazón es la dupla Joel y Mía en la casa de los abuelos.** No viven ahí, pero pasan mucho tiempo: es su base. Joel se lo cree todo y tiene miedo; Mía lo manda al frente y también tiene miedo. Los demás entran y salen de esa casa, y a veces la historia es de otros.
+- La casa se conoce de a poco: patio, cocina, galpón, abajo de la mesa, atrás del sillón. Siempre igual de un corto a otro.
+- El nombre del canal sigue siendo Alto Lío por ahora (decisión del dueño, 30/12/2026).
+
 ## CLAUDIO, EL VILLANO, Y LAISA, SU KRIPTONITA (pedido por el dueño)
 - **Claudio es siempre el villano.** Se cree el emperador del patio y para él los nenes son invasores. Arma planes grandiosos por motivos ridículos (recuperar la reposera, quedarse con el control remoto).
 - Entradas de villano: sombra enorme en la pared, contraluz, música grave, silencio… y resulta ser un gallo chiquito. Mirada de costado, monólogo cortito, risa que termina en cacareo.
@@ -102,6 +109,7 @@ Ante la duda, `ninos: true`. Los capítulos 000, 002, 003 y 004 se hicieron como
 Etiquetas sugeridas para público general: humor argentino, comedia familiar, animación, familia argentina, alto lio.
 
 ## Próximas historias (usar una por día, tachar la hecha y sumar otra original)
+0. **HACER PRIMERO: La taza** (Joel, Alicia, Mache, Zapi, Laisa; basada en algo que le pasó a la familia): Joel le cuenta a la abuela que el tío encontró un escorpión. Cada vez que lo cuenta es más grande: como un perro, como un auto, como un edificio, y lo vemos así, estilo película de monstruos, con Mache de héroe exagerado. La realidad: Mache gritando arriba de una silla y un bichito que lo tapa con una taza, de lejos y con una escoba larga. Alicia, tranquila, toma un té. Joel: "¿Y sabés en qué taza lo puso?". Silencio. Alicia mira su taza. Remate: adentro no hay nada… y Zapi pasa caminando por atrás con sus zapatillas. Nadie lo toca nunca ni lo toma; lo maneja un adulto. En la descripción: «Los escorpiones de verdad no se tocan: ¡avisale a un grande!». No usar el audio real ni repetir el video viejo del canal.
 1. **La bolsa de bolsas** (Joel, Mía, Alicia, Oscar): Alicia pide "una bolsita". Joel y Mía se meten a buscarla en la bolsa llena de bolsas como exploradores, cada vez más adentro. Encuentran a Oscar, que entró a buscar una hace tres días, y al fondo el trono secreto de Claudio. (Imaginación evidente: nadie se pone una bolsa en la cabeza.)
 2. **En cinco minutos nos vamos** (Joel, Mía, Mache, Alicia, Belén): los grandes se despiden en la puerta. A los nenes les crece la barba esperando. Cuando por fin arrancan: "¡Ay, me olvidé de contarte!".
 3. **La bestia de la siesta** (Joel, Mía, Camilo, Oscar): un rugido sale del cuarto y van con ollas de casco a salvar al abuelo. La que ronca es Alicia, y Oscar pide que lo rescaten.
