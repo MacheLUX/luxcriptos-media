@@ -135,7 +135,7 @@ fin(q,L,t){const f=q>L-1.05;if(!f)return rayos(t*.2,'#7b6bd6','#8a7ae0',540,900)
 };
 let AHORA=0,ENVm=0;const M=(p)=>{const v=VO.find(v=>AHORA>=v[0]&&AHORA<v[1]);return v&&v[3]==p?ENVm:0};
 function escena(t,m){AHORA=t;ENVm=m;const n=T0.filter(x=>t>=x).length-1,i=Math.min(n,ORD.length-1);return TOMAS[ORD[i]](t-T0[i],T0[i+1]-T0[i],t);}
-const COLT={joel:'#ffd83f',mia:'#ff9ad0',claudio:'#ff8a6b',laisa:'#c9b6ff',pepe:'#b6ff9e',oscar:'#cfd8ff'};
+const SUBY={};const COLT={joel:'#ffd83f',mia:'#ff9ad0',claudio:'#ff8a6b',laisa:'#c9b6ff',pepe:'#b6ff9e',oscar:'#cfd8ff'};
 function subt(t){const v=VO.find(v=>t>=v[0]&&t<v[1]+.12);if(!v)return'';const n=v[2].length,tot=v[2].reduce((a,b)=>a+b.length+4,0);let a=v[0],j=0;for(;j<n;j++){const d=(v[1]-v[0])*(v[2][j].length+4)/tot;if(t<a+d||j==n-1)break;a+=d}
- const s=v[2][j],z=Math.min(128,1430/s.length*1.36);return G(T(s,0,0,z,COLT[v[3]]||'#fff',26),540,1735,.8+.2*pop(cl((t-a)/.2)),0);}
+ const s=v[2][j],z=Math.min(128,1430/s.length*1.36);return G(T(s,0,0,z,COLT[v[3]]||'#fff',26),540,SUBY[ORD[v[4]]]||1735,.8+.2*pop(cl((t-a)/.2)),0);}
 function cuadro(t){boca.n=0;const m=ENV[Math.min(ENV.length-1,Math.round(t*FPS))];return `<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">${escena(t,m)}${subt(t)}</svg>`;}
