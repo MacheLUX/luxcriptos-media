@@ -3,7 +3,7 @@ from playwright.sync_api import sync_playwright
 from guion import T,tiempos
 FPS=30;T0,VO=tiempos();DUR=T0[-1];n=int(DUR*FPS);ENV=np.zeros(n+2)
 for v in VO:
-    x,r=sf.read(f'voz/{v[4]}.wav')
+    x,r=sf.read(f'voz/{v[5]}.wav')
     for i in range(int(v[0]*FPS),min(n,int(v[1]*FPS)+1)):
         c=int((i/FPS-v[0])*r);y=x[max(0,c-900):c+1300];ENV[i]=min(1,(np.sqrt(np.mean(y**2)) if len(y) else 0)/.2)
 json.dump(dict(T0=T0,VO=VO,DUR=DUR,ORD=[x[0] for x in T]),open('t.json','w'))

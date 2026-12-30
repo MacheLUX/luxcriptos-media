@@ -1,6 +1,6 @@
 > **ESTILO VIGENTE (aprobado por el dueño el 30/12/2026):** el de `estudio/002/`, explicado al final en "ESTILO NUEVO". Si algo de más arriba lo contradice (voces Kokoro `ef_dora`/`em_alex`, narrador, base `000`/`001`, duración), vale lo del final. Le hizo gracia sobre todo el remate: cuidar siempre el final.
 
-> **Número 003 reservado (30/12/2026):** el dueño pidió un capítulo de Navidad y se está haciendo aparte (`cola/003-*`, `estudio/003/`). La tarea diaria usa 004 en adelante y no hace nada de Navidad, pileta ni dolor de panza.
+> El 003 (Navidad) ya está en la cola: no repetir por unas semanas Navidad, pileta ni dolor de panza.
 
 # ALTO LÍO · canal de YouTube (@AltoLioOk)
 Dibujitos cortos para chicos, uno por día. Este repo es PÚBLICO: nunca subir claves, datos ni fotos de la familia.
@@ -55,6 +55,12 @@ Copiar `estudio/001/` a `estudio/NNN/`, escribir la historia en `voz.py`, dibuja
 - YouTube recomienda menos lo repetitivo, lo muy comercial y lo que no aporta nada: cada capítulo deja una idea linda (ayudar, compartir, animarse, decir la verdad) sin dar sermón.
 - No copiar canales, canciones, personajes ni títulos de otros.
 
+
+## Parentescos (dichos por el dueño, respetarlos siempre)
+- Alicia y Oscar son los papás de Belén, Mache y Brisa (hermanos entre ellos) y los abuelos de todos los nenes, de Ale y de Pifi.
+- Mache es el papá de Abiel y Camilo, y el tío de los demás. **Joel es su sobrino: le dice "tío", nunca "papá".** No mostrar ni nombrar por ahora al papá de Joel.
+- Belén es la mamá de Uma y la tía de los demás. Sergy es la pareja de Belén. Brisa es tía, no prima.
+- La comida preferida de Joel es el sanguchito de carne.
 
 # ESTILO NUEVO (30/12/2026, aprobado)
 Duración 30 a 60 s. Modelo a seguir: `estudio/002/` ("El gallo no me devuelve la pelota"). Reemplaza al estilo de `000`.
