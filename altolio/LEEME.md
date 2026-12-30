@@ -3,7 +3,7 @@
 > El 003 (Navidad) ya está en la cola: no repetir por unas semanas Navidad, pileta ni dolor de panza.
 
 # ALTO LÍO · canal de YouTube (@AltoLioOk)
-Dibujitos cortos para chicos, uno por día. Este repo es PÚBLICO: nunca subir claves, datos ni fotos de la familia.
+Comedia familiar animada, un corto por día (ver RUMBO, al final). Este repo es PÚBLICO: nunca subir claves, datos ni fotos de la familia.
 
 - `cola/NNN-nombre.mp4` + `.json` (`titulo`, `descripcion`, `tags`, `ninos`): el workflow *Alto Lío diario* sube el primero que falte, uno por día, cerca de las 18:00 ARG. Lo subido queda en `publicados.txt`.
 - `estudio/lib.js`: dibujos base. `estudio/001/`: capítulo completo de ejemplo (`esc.js` escenas y personajes, `voz.py` voces, `render.py` cuadros, `mus.py` música y efectos).
@@ -21,7 +21,7 @@ Copiar `estudio/001/` a `estudio/NNN/`, escribir la historia en `voz.py`, dibuja
 - Apto para chicos: sin violencia, miedo, malas palabras, burlas, retos peligrosos, marcas, compras ni personajes de otros. Nada que un chico pueda imitar y lastimarse.
 - Zapi es amigable, pero en la descripción va siempre: «Los escorpiones de verdad no se tocan: ¡avisale a un grande!».
 - La familia aparece SOLO como dibujo y por ese nombre, con permiso confirmado por el dueño (30/12/2026). Nunca apellido, edad, escuela, barrio, fotos ni voz real. Joel siempre queda bien parado: es curioso y tiene ideas, nadie se burla de él, no corre peligro y no está asustado o llorando mucho tiempo.
-- `ninos: true` en todos los dibujitos.
+- `ninos`: se decide capítulo por capítulo con la regla de RUMBO.
 
 ## Elenco (ver `estudio/elenco.png`)
 - **Joel**, `joel(o)`: el nene, protagonista. Todo un personaje y re inocente: se cree cualquier cosa y la cuenta exagerada, con total sinceridad. El humor sale de su lógica, nunca de burlarse de él. Voz `ef_dora`, +4 tonos, velocidad 1.0.
@@ -74,18 +74,34 @@ Duración 30 a 60 s. Modelo a seguir: `estudio/002/` ("El gallo no me devuelve l
 - Crédito obligatorio en la descripción si habla Alicia: "Voz de Alicia: Piper es_AR daniela, CC BY-SA 4.0 (modificada)".
 - Orden: `guion.py` (graba voces), `render.py still` (revisar tomas), `mus.py`, `render.py full k n`, unir con ffmpeg.
 
+# RUMBO (pedido por el dueño el 30/12/2026): comedia familiar para todo público
+El modelo de tono es el final de "El gallo no me devuelve la pelota": Claudio cree que la pelota es su huevo. Vale desde el 005 y manda sobre lo de más arriba que diga "para chicos".
+- **El mundo visto por los nenes.** Entienden al pie de la letra lo que dicen los grandes, sacan una conclusión disparatada y actúan con total seriedad. Lo cotidiano se vuelve una aventura enorme: una siesta es una bestia, una bolsa de bolsas es una selva.
+- **Los grandes, en la suya.** No se enteran de nada o se comportan peor que los nenes.
+- **Dos capas de chiste.** Una visual, y otra que entiende el adulto porque la vivió: "estoy llegando", la despedida que dura dos horas, el que opina del asado, el audio de siete minutos. El chiste principal es para el adulto que lo va a compartir con su familia.
+- **Un momento tierno** cerca del final y después el remate, que cambia lo que creíamos.
+- Nada de moralejas ni enseñanzas para chicos. Siempre apto para que lo vea un nene (siguen las reglas de contenido).
+- Es una serie propia: no copiar personajes, diseños, tramas ni frases de ninguna serie conocida, ni nombrarlas en títulos, descripciones o etiquetas.
+
+## Marca "para niños" (`ninos`): decidirla con honestidad, nunca por las vistas
+YouTube considera infantil lo dirigido a chicos, y también el público mixto. Va `ninos: false` SOLO si se cumple todo:
+1. La idea y el chiste principal están pensados para adultos y familias, y un chico solo se perdería buena parte.
+2. No hay moraleja, juego, canción, juguete ni enseñanza infantil, y no lo protagonizan Zapi y Caracol.
+3. Título, descripción y etiquetas hablan de humor y familia, no de "infantil", "para chicos" ni "dibujitos".
+Ante la duda, `ninos: true`. Los capítulos 000, 002, 003 y 004 se hicieron como infantiles y quedan en true. En el resumen diario decir cuál se puso y por qué.
+Etiquetas sugeridas para público general: humor argentino, comedia familiar, animación, familia argentina, alto lio.
+
 ## Próximas historias (usar una por día, tachar la hecha y sumar otra original)
-1. La última empanada (Mache, Sergy, Oscar): los tres dicen que no la quieren y la vigilan toda la noche. Se la comió Alicia.
-2. Laisa y la visita (Laisa, Belén): cada mimo que recibe la agranda, hasta que no entra por la puerta.
-3. El loro sabe todo (Pepe, Joel, Alicia): Joel rompe un florero y Pepe ofrece callarse a cambio de galletitas.
-4. Zapi busca la zapatilla ocho (Zapi, Caracol): Caracol la encontró hace tres días, pero recién llega a avisar.
-5. El baile perfecto (Brisa, Claudio): graba veinte veces y siempre gana el gallo que baila atrás.
-6. Uma la jefa (Uma, Camilo, Abiel): arma un plan para dormir la siesta y la única que se duerme es ella.
-7. ~~Oscar contra la reposera (Oscar, Mache)~~ hecha en 004: se abre si se lo piden por favor.
-8. Uñas frescas (Pifi, Laisa): no puede tocar nada por un minuto y justo la perra quiere mimos.
-9. Un tiro más (Ale, los loros): la pelota cae en todos lados menos en el aro, hasta que emboca Morita durmiendo.
-10. (esperar unas semanas: el 003 ya usa la pileta) La pileta está "tibia" (Sergy, Belén, Mía): todos fingen que no está helada.
-11. El hipo de Lulu (Lulu, Pepe, Morita, Alicia): Lulu tiene hipo justo antes de cantar; todos prueban un remedio y el hipo se contagia hasta que hacen una canción a puro hipo.
+1. **La bolsa de bolsas** (Joel, Mía, Alicia, Oscar): Alicia pide "una bolsita". Joel y Mía se meten a buscarla en la bolsa llena de bolsas como exploradores, cada vez más adentro. Encuentran a Oscar, que entró a buscar una hace tres días. (Imaginación evidente: nadie se pone una bolsa en la cabeza.)
+2. **En cinco minutos nos vamos** (Joel, Mía, Mache, Alicia, Belén): los grandes se despiden en la puerta. A los nenes les crece la barba esperando. Cuando por fin arrancan: "¡Ay, me olvidé de contarte!".
+3. **La bestia de la siesta** (Joel, Mía, Camilo, Oscar): un rugido sale del cuarto y van con ollas de casco a salvar al abuelo. La que ronca es Alicia, y Oscar pide que lo rescaten.
+4. **Estoy llegando** (Mache, Joel, Sergy): Mache dice por teléfono "estoy llegando" desde la ducha. Joel busca en un mapa dónde queda Llegando.
+5. **Opinólogos del asado** (Sergy, Oscar, Mache, Laisa): cada uno que pasa toca el fuego "un poquito". El único que lo sabe hacer es Claudio.
+6. **La última empanada** (Mache, Sergy, Oscar): los tres juran que no la quieren y la vigilan toda la noche. Se la comió Alicia.
+7. **El audio de siete minutos** (Alicia, Mache, los loros): Alicia manda un audio eterno para decir una sola cosa; los loros lo resumen en tres palabras.
+8. **Se cortó la luz** (todos, en grupos chicos): los grandes entran en pánico sin wifi y los nenes la pasan bárbaro. Vuelve la luz y alguien la apaga a propósito.
+9. **Uma la jefa** (Uma, Camilo, Abiel): les cobra a los grandes las promesas de "después vemos" con planilla y todo.
+10. **El baile perfecto** (Brisa, Claudio): graba veinte veces y siempre se luce el gallo que baila atrás.
 
 ## Objetos fijos
 - **La reposera** (`repF()` plegada de frente, `rep()` en 3/4 y sus formas `CF`, en `004/esc.js`): tela a rayas naranja y crema, madera, y dos tornillos que son los ojos (`ex`: bored, angry, happy, wide, mira). No habla: hace ¡CLAC!. Los chicos nunca la abren ni la pliegan con las manos.
