@@ -7,3 +7,6 @@ altolio/estudio/*/*.wav
 altolio/estudio/*/*.jpg
 altolio/estudio/*/p.html
 altolio/estudio/x/
+altolio/estudio/*/fr_v/
+altolio/estudio/*/p_v.html
+altolio/estudio/*/m.html

@@ -27,7 +27,7 @@ json.dump(dict(T0=T0,VO=VO,DUR=DUR,ORD=[x[0] for x in TT]),open(f't{X}.json','w'
 def html():
     js=''.join(open(p).read() for p in('../lib.js','../001/esc.js','../000/esc.js','../002/esc.js','../largo/base.js','../largo/vida.js','esc.js'))
     ex=(f"const VERT=1,CXV={corto.CX};" if V else '')
-    open(f'p{X}.html','w').write(f"<body style='margin:0'><div id=a></div><script>{ex}const FPS={FPS},ENV={json.dumps([round(float(e),3) for e in ENV])},ENVS={json.dumps([round(float(e),3) for e in ENVS])},VIS={json.dumps(VIS)},T0={json.dumps(T0)},VO={json.dumps(VO)},ORD={json.dumps([x[0] for x in TT])};{js}</script>")
+    open(f'p{X}.html','w').write(f"<body style='margin:0'><div id=a></div><script>{ex}const FPS={FPS},ENV={json.dumps([round(float(e),3) for e in ENV])},ENVS={json.dumps([round(float(e),3) for e in ENVS])},VIS={json.dumps(VIS)},T0={json.dumps(T0)},VO={json.dumps(VO)},ORD={json.dumps([x[0] for x in TT])},ENG={json.dumps(getattr(guion,'EN',{}))};{js}</script>")
 def go(fr,out):
     with sync_playwright() as p:
         b=p.chromium.launch(executable_path='/usr/bin/google-chrome',args=['--no-sandbox']);g=b.new_page(viewport=dict(width=W,height=H));g.on('pageerror',lambda e:print('ERR',e));g.goto('file://'+os.path.abspath(f'p{X}.html'))

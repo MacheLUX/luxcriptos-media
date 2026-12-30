@@ -65,7 +65,8 @@ const fachada=(t,luz=1)=>{let s=FULL('#141a3f')+[...Array(50)].map((_,i)=>EL(has
 const SUBV={},SUBH={};
 function escena(t,m){AHORA=t;ENVm=m;const n=T0.filter(x=>t>=x).length-1,i=Math.min(n,ORD.length-1);return TOMAS[ORD[i]](t-T0[i],T0[i+1]-T0[i],t);}
 function subt(t){const v=VO.find(v=>t>=v[0]&&t<v[1]+.12);if(!v||!v[2].length)return'';const n=v[2].length,tot=v[2].reduce((a,b)=>a+b.length+4,0);let a=v[0],j=0;for(;j<n;j++){const d=(v[1]-v[0])*(v[2][j].length+4)/tot;if(t<a+d||j==n-1)break;a+=d}
- const s=v[2][j],V=typeof VERT!='undefined',z=V?Math.min(118,1350/s.length*1.36):88;return G(T(s,0,0,z,COLT[v[3]]||'#fff',V?26:22),V?540:960,V?(SUBV[ORD[v[4]]]||1640):(SUBH[ORD[v[4]]]||1015),.8+.2*pop(cl((t-a)/.2)));}
+ const s=v[2][j],V=typeof VERT!='undefined',z=V?Math.min(118,1350/s.length*1.36):88;const en=typeof ENG!='undefined'&&ENG[v[5]],y=V?(SUBV[ORD[v[4]]]||1640):(SUBH[ORD[v[4]]]||1015)-(en?44:0); // con traducción: inglés chico debajo
+ return G(T(s,0,0,z,COLT[v[3]]||'#fff',V?26:22),V?540:960,y,.8+.2*pop(cl((t-a)/.2)))+(en?T(en,V?540:960,y+(V?92:56),V?Math.min(72,2150/en.length):Math.min(46,3600/en.length),'#fff',V?15:11):'');}
 
 function cuadro(t){boca.n=0;vidaPaso(t);const m=ENV[Math.min(ENV.length-1,Math.round(t*FPS))];
  if(typeof VERT=='undefined')return `<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">${escena(t,m)}${subt(t)}</svg>`;

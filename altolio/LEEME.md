@@ -193,3 +193,11 @@ Etiquetas sugeridas para público general: humor argentino, comedia familiar, an
 ## Objetos fijos
 - **La reposera** (`repF()` plegada de frente, `rep()` en 3/4 y sus formas `CF`, en `004/esc.js`): tela a rayas naranja y crema, madera, y dos tornillos que son los ojos (`ex`: bored, angry, happy, wide, mira). No habla: hace ¡CLAC!. Los chicos nunca la abren ni la pliegan con las manos.
 - `enojo:1` en Oscar y Mache: boca hacia abajo cuando están callados y molestos.
+
+## Público mundial (pedido del dueño, 30/12/2026)
+- Hashtags: #animation #funny #comedy #cartoon (y #shorts en los cortos). Nada de hashtags solo argentinos.
+- Todo video nuevo lleva subtítulos en inglés dentro de la imagen (`EN` en `guion.py`) y `idiomas` en el .json (en, pt, fr, it, hi, id).
+- Priorizar humor que se entienda sin palabras: caras, caídas, el gallo.
+## L08 El secreto de Joel
+- Hecho con frases reales de Joel (`REAL` en `guion.py`): se usan tal cual, nunca se imitan ni se vuelven a grabar. No se nombra a nadie de afuera.
+- El próximo largo es L09.
