@@ -110,7 +110,7 @@ Duración 30 a 60 s. Modelo a seguir: `estudio/002/` ("El gallo no me devuelve l
 - **Bocas por sonido** (`largo/bocas.py` + `bocaV`): alinea cada letra con el audio (modelo Apache 2.0) y usa 11 formas (A, E, I, O, U, M-B-P cerrada, F, L, S, LL-CH, R). No tocar `m:M('quien')`.
 - `enI:` / `enD:` dibujan un objeto en la mano izquierda / derecha y lo mueven con ella.
 - **Siempre la imaginación exagerada de Joel** (pedido del dueño): lo que él cree que pasa se ve en pantalla (la parrilla es un volcán, el audio es una bomba, el gallo gigante). Sumar misterio y emociones variadas, no solo risa.
-- **Cómo habla Sergy:** a sus suegros (Alicia y Oscar) los trata de usted; a los demás les dice "guachín". Belén, y solo ella, lo llama "Hernán".
+- **Cómo habla Sergy:** a sus suegros (Alicia y Oscar) los trata de "usted, Alicia" y "usted, Oscar"; Alicia le dice "Sergio", nunca "mi amor"; a los demás les dice "guachín". Belén, y solo ella, lo llama "Hernán".
 - **Hilo abierto (L07):** en la última escena, algo con ojos adentro de la parrilla se come el plato y dice "Gracias, guachín". Joel cree que es don Hernán. Se puede retomar.
 - Piezas nuevas en L07: `parrilla` (con `ojos`, `noche`, `fuego`), `carne`, `chatP` (chat inventado, sin marca), `invisible`, `mesaA`, `cel`, `volcan`, `nubeR`.
 - Los cortos nuevos se hacen con `largo/render.py` y `VERT=1` para tener el mismo motor.

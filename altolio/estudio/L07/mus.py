@@ -17,8 +17,8 @@ def piano(a,z,g=1):   # la tristeza de Sergy: notas solas
 v=lambda k,n=0:vo(k,n)
 # --- música
 put(M,I['gancho']+.5,contra(62,1.4),.8);noir(I['gancho']+1.3,vo('gancho',1)-.15,100,.9,0);tr('gancho','gancho',lambda a,z:(stinger(M,vo('gancho',1),.8),drama(vo('gancho',1),z,70,1.1)))
-tr('titulo','titulo',lambda a,z:(fiesta(a+.1,z,150,1.1)));tr('parri','suegra',cumbia,.8);tr('volcan','volcan',lambda a,z:(trem(a,a+.85,50,1),rock(a+.85,vo('volcan')-.1,170,1.3)))
-tr('quien','quien',lambda a,z:tenso(a,z,96));tr('retrato','retrato',misterio,1.2);tr('servir','servir',lambda a,z:fanf(a+.1,1));tr('mastican','mastican',lambda a,z:drone(a,vo('mastican')-.1,33,.5));tr('esconden','esconden',lambda a,z:tenso(a,z,120))
+tr('titulo','titulo',lambda a,z:(fiesta(a+.1,z,150,1.1)));tr('parri','suegro',cumbia,.8);tr('volcan','volcan',lambda a,z:(trem(a,a+.85,50,1),rock(a+.85,vo('volcan')-.1,170,1.3)))
+tr('quien','quien',lambda a,z:tenso(a,z,96));tr('retrato','retrato',misterio,1.2);tr('caso','caso',lambda a,z:(put(M,a+.05,contra(65,1.2),.9),noir(a+.4,z,96,1.1,1)));tr('evidencia','evidencia',lambda a,z:noir(a+.9,z,104,.8,0));tr('huellas','huellas',lambda a,z:(tenso(a,vo('huellas',1)-.1,96),trem(vo('huellas',1)-.05,z,62,.8)));tr('distrae','distrae',lambda a,z:(tenso(a,vo('distrae',1)-.1,120),fanf(vo('distrae',1),.9)));tr('armas','armas',lambda a,z:(tenso(a,vf('armas'),110),rock(vf('armas')+.1,z,160,1.6)));tr('servir','servir',lambda a,z:fanf(a+.1,1));tr('mastican','mastican',lambda a,z:drone(a,vo('mastican')-.1,33,.5));tr('esconden','esconden',lambda a,z:tenso(a,z,120))
 tr('platito','vacio',misterio,1.0);tr('cocina','cocina',cuna,96,1.0);tr('pantalla','pantalla',lambda a,z:(put(M,a+.1,contra(82,1),.5),fanf(a+1.5,2.2),fiesta(a+2.3,z,150,.9)));tr('helada','helada',lambda a,z:(trem(a,vo('helada')-.1,45,1.2)))
 tr('suenan','suenan',lambda a,z:(drone(a,z,38,.6)));tr('falta','falta',lambda a,z:western(a,z,96,1.4));tr('bomba','bomba',lambda a,z:tenso(a,z,150,1));tr('pizarra','pizarra',rock,136,.8);tr('gateo','gateo',lambda a,z:noir(a,z,96,1.0,1));tr('tapan','tapan',lambda a,z:(tenso(a,vo('tapan',2)-.1,140),fiesta(vo('tapan',2),z,156,1.5)))
 tr('mano','mano',lambda a,z:(tenso(a,a+3.0,118)));tr('voz','voz',lambda a,z:trem(a,vo('voz')-.1,60,.9));tr('comio','comio',lambda a,z:(put(M,a,contra(70,.6),.7),put(M,a+.35,contra(75,.6),.7),put(M,a+.7,contra(82,.6),.8),drama(vo('comio')-.1,z,84,1.5)))
@@ -30,7 +30,7 @@ normaliza()
 # --- ambiente
 for k in('parri','suegra','quien','platito','falta','voz','duelo','canta','abrazo','salio','mia_'):amb('pajaros',I[k],E[k],.10)
 for k in('parri','suegra','volcan','platito','vacio','falta'):amb('fuego',I[k],E[k],.22)
-amb('fuego',I['noche'],E['noche'],.16);amb('grillos',I['noche'],E['noche'],.30);amb('risasgrupo',I['parri']+1.3,E['suegra'],.10)
+amb('fuego',I['noche'],E['noche'],.16);amb('grillos',I['noche'],E['noche'],.30);amb('risasgrupo',I['parri']+1.3,E['suegro'],.10)
 ding=lambda t,g=.5:(put(S,t,din(1318,.35),g),put(S,t+.09,din(1760,.5),g))
 mast=lambda t,g=1:(put(S,t,mord(),.8*g),put(S,t+.05,crunch(),.7*g))
 # --- efectos
@@ -64,7 +64,7 @@ a=I['comio'];[tac(a+x,1.6) for x in(0,.35,.7)];put(S,vo('comio')-.05,boing(300,.
 rl('sorbo',vf('adentro')+.1,.8,0,.9)
 a=I['gigante'];[(tac(a+.1+i*.63,1.5),rl('trueno',a+.1+i*.63,.22,0,.5,.7)) for i in range(4)];rl('gallo2',a+.7,.9,0,None,.6);put(S,vo('gigante')-.2,wh(.3),1);put(S,vo('gigante')-.05,din(1200,.8),.4)
 rl('viento',vo('gigante2'),1.2,0,1.3)
-a=I['relato'];corre_(a+1.0,a+2.3,.07,1);rl('comida',a+1.0,.7,0,1.3,1.3);put(S,vo('relato',1)-.1,wh(.3),.8);tac(vo('relato',1)+.2,1.6);amb('risasgrupo',vo('relato',2),E['relato'],.35)
+a=I['relato'];corre_(a+1.0,vo('relato',1)-.1,.06,1);rl('comida',a+1.0,.7,0,1.3,1.3);put(S,vo('relato',1)-.5,wh(.3),1.1);put(S,vo('relato',1)-.12,boing(200,.4),.4);amb('risasgrupo',vo('relato',2),E['relato'],.35)
 a=I['perra'];corre_(a,a+.45,.07,1);put(S,a+.47,din(988,.3),.7);put(S,a+.45,raya(.25),.7);rl('jadeo',a+.8,.6,0,2);rl('cacareo',vf('perra')+.45,.0);rl('gallo3',vf('perra')+.45,.7,0,1.1,1.2)
 a=I['duelo'];put(S,a,sl(300,900,.3),.2);tac(a+.35,1.8);rl('vidrio',a+.36,.7);rl('viento',a+1.6,.6,0,2.3)
 a=I['canta'];put(S,a+.1,fil(R.normal(size=int(.7*sr)),[800,4000],'band')*np.linspace(0,1,int(.7*sr))**2,.4);v=vf('canta')+.5;put(S,v,din(1900,.7),.8);put(S,v+.18,din(2300,.5),.4);put(S,v+.3,din(1900,.4),.25)
@@ -78,4 +78,9 @@ v=vf('entonces')+.25;[tac(v+.2+i*.12,.7) for i in range(3)];rl('viento',v+1.0,.7
 a=I['copa'];tac(a+.05,1);rl('aplauso',a+.4,.5,0,1.6);put(S,vf('copa')+.35,raya(.3),.8);put(S,vf('copa')+.9,sl(400,150,.9),.3)
 a=I['chat'];[ding(a+x,.6) for x in(.9,2.3)];[(put(S,a+x,sl(700,300,.2),.3),put(S,a+x,pop1(300),.6)) for x in(3.6,4.4,5.0)];put(S,a+6.2,pop1(200),.9);rl('gallo1',a+6.5,.7,0,1.4,1.15)
 a=I['noche'];[put(S,a+2.9+x,caja(y,1.4),.4) for x,y in((0,880),(.12,1244))];put(S,vo('noche')-.6,temblor(300,1.6),.15);mast(vf('noche')+.1,.8);mast(vf('noche')+.35,.6);tac(vf('noche')+.55,.4);rl('portazo',vf('noche')+1.75,1.0,0,.6);put(S,vf('noche')+1.7,raya(.2),.8)
+a=I['caso'];[put(S,a+x,golpe(),.6) for x in(.05,.25)];put(S,a+1.0,wh(.2),.5)
+a=I['evidencia'];[tac(a+.05+i*.285,.8) for i in range(4)];put(S,vo('evidencia',1)+.4,din(700,.3),.3);put(S,vo('evidencia',1)+1.0,raya(.35),.5)
+a=I['huellas'];[put(S,a+i*.4,escob(.2),.4) for i in range(4)];put(S,vo('huellas',1)-.1,sl(300,1100,.4),.25)
+a=I['distrae'];put(S,vo('distrae',1)-.05,cris(),.4);[put(S,a+i*.35,escob(.14),.25) for i in range(9)]
+v=vf('armas')+.1;[(tac(v+i*.5+.02,1.3),put(S,v+i*.5+.24,din([420,520,640][i],.9),.7)) for i in range(3)];tac(v+1.5,1.8);rl('fuego',v+1.5,1.2,0,1.4)
 cierra(TELE=('voz','gigante2','canta','sigue'),ECO=('retrato','noche','adentro'))
