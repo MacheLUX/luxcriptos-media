@@ -102,6 +102,21 @@ Duración 30 a 60 s. Modelo a seguir: `estudio/002/` ("El gallo no me devuelve l
 - Publicar uno puntual: `bash altolio/subir.sh ARCHIVO.mp4 "mensaje"`.
 - **Ya hechos:** L02 "El cruce", L03 "Abandonaron la partida", L04 "Solo chicas" (publicados el 30/12). L05 "El viaje soñado" (Cataratas) y L06 "Nochebuena" (cascote Cacho, "¡Mía!" en el vóley), también del 30/12. El próximo largo es **L07**. Pendiente: adelantos verticales de L05 y L06 (`corto.py`) para el 5 y 6 de enero. Adelantos 006, 007 y 008 programados para el 1, 2 y 3 de enero; la reposera (004), para el 4. Los cortos nuevos se numeran desde 009.
 
+## DIRECCIÓN AUDIOVISUAL (30/12/2026, pedido por el dueño: OBLIGATORIO desde L07 y desde el próximo corto)
+Referencia: L06 "Nochebuena". El estilo, los personajes y los escenarios están bien y NO se tocan. Lo que hay que mejorar es escenas, animación, cámara y ritmo. "No quiero una sucesión de dibujos hablando. Quiero que los personajes vivan aventuras."
+1. **Acción.** Nadie quieto mientras habla. Caminar, agacharse, esconderse, espiar detrás de algo, entrar y salir de cuadro, agarrar y pasarse objetos, tocarse. Los que no hablan también hacen algo, y cada uno reacciona distinto.
+2. **Cámara.** Nunca fija durante una conversación entera. Alternar primer plano, medio y general, desde arriba, desde abajo, seguimiento, zoom rápido para el chiste, corte a la reacción de otro, primera y tercera persona.
+3. **Tomas.** No resolver con tres o cuatro imágenes repetidas. Cada situación, en varias tomas cortas, y cada toma suma algo nuevo a la historia. Modelo: Joel escucha algo / se acerca / Mía lo mira desde la puerta / él esconde algo / aparece Alicia / sale corriendo / Mía lo sigue / el abuelo sale a investigar.
+4. **Grupos.** Prohibido poner a todos en fila mirando al frente. Grupos chicos que se alternan. Con toda la familia, cada uno con su acción, y no hablan todos a la vez.
+5. **Humor visual.** Malentendidos, disimular, objetos que aparecen, complicación que crece, silencio incómodo, miradas, remate inesperado. No depender de carteles ni de diálogos.
+6. **Animación.** Brazos, manos, cabeza, ojos, cejas, boca, desplazamiento, reacción física. Sin ciclos repetidos ni figuras pegadas sobre un fondo: anticipación antes del movimiento, rebote al frenar, peso, sombra que acompaña, objetos por delante y por detrás.
+7. **Sonido.** Cada acción importante tiene su efecto. Alternar música, silencio, efectos y diálogo; cambiar de música dentro del capítulo; dejar pausas cómicas.
+8. **Estructura.** Gancho, situación clara, problema, complicación, giro y remate gracioso. Cortar la escena cuando ya cumplió.
+9. **No cambiar** diseños, rostros, ropa, colores, proporciones, escenarios ni identidad.
+10. **Exportar** a 30 FPS: largos 1920x1080, cortos 1080x1920.
+
+**Control antes de publicar** (si algo falla, se arregla y no sale): recorrer el video entero, no solo dos cuadros por toma; buscar escenas repetidas, saltos o movimientos rotos, errores de continuidad, diálogos cortados y personajes deformados.
+
 # RUMBO (pedido por el dueño el 30/12/2026): comedia familiar para todo público
 El modelo de tono es el final de "El gallo no me devuelve la pelota": Claudio cree que la pelota es su huevo. Vale desde el 005 y manda sobre lo de más arriba que diga "para chicos".
 - **El mundo visto por los nenes.** Entienden al pie de la letra lo que dicen los grandes, sacan una conclusión disparatada y actúan con total seriedad. Lo cotidiano se vuelve una aventura enorme: una siesta es una bestia, una bolsa de bolsas es una selva.
