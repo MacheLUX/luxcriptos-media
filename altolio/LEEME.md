@@ -107,6 +107,9 @@ El modelo de tono es el final de "El gallo no me devuelve la pelota": Claudio cr
 
 ## CLAUDIO, EL VILLANO, Y LAISA, SU KRIPTONITA (pedido por el dueño)
 - **Claudio es siempre el villano.** Se cree el emperador del patio y para él los nenes son invasores. Arma planes grandiosos por motivos ridículos (recuperar la reposera, quedarse con el control remoto).
+- **Tiene dos caras (es así de verdad, contado por el dueño).** Con los grandes es un amor: los sigue a todos lados, se deja mimar y les hace el bailecito del alita, bajando un ala para el costado. Apenas el grande se da vuelta, mira a los nenes con cara de villano y los corre. A los grandes también los pica, pero cuando se descuidan o de noche.
+- **Nadie les cree a los nenes.** "¿Claudio? ¡Pero si es un santo!". El cambio de cara es instantáneo, en la misma toma, con cambio de música y de luz. Es el gag fijo de la serie. El bailecito se muestra siempre inocente, como un baile ridículo.
+- **Las dos casas de los abuelos:** la de la abuela, el patio en el medio y otra casa atrás. Cruzar el patio es territorio de Claudio: mira de lejos, se acerca despacio y, cuando los nenes salen, los corre hasta la otra puerta.
 - Entradas de villano: sombra enorme en la pared, contraluz, música grave, silencio… y resulta ser un gallo chiquito. Mirada de costado, monólogo cortito, risa que termina en cacareo.
 - **Claudio le tiene pánico a Laisa.** Apenas la ve o la escucha se congela, se le caen las plumas, se hace la estatua o sale corriendo. No lo admite: "No le tengo miedo. Le tengo… respeto".
 - **Laisa es re bobona** y no se entera de nada: cree que Claudio es su mejor amigo y que las corridas son un juego. Le arruina los planes sin querer, para un mimo o un lengüetazo. Se distrae con cualquier cosa, festeja cosas que no entiende y tarda en caer. Es dulce, nunca mala, y no lo muerde ni lo ataca.
