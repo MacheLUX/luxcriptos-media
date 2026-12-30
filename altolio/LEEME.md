@@ -76,7 +76,7 @@ Duración 30 a 60 s. Modelo a seguir: `estudio/002/` ("El gallo no me devuelve l
 
 # PLAN DE CRECIMIENTO (30/12/2026, el dueño quiere monetizar y le encarga a Claude ser el community manager)
 - Meta: 1.000 suscriptores y 8.000 horas públicas en 12 meses (requisito para canales nuevos desde el 1/2/2027), o 20 millones de vistas de Shorts en 90 días.
-- Un corto por día, cerca de las 18:00, y un capítulo largo horizontal de 4 a 5 minutos por semana, los domingos. El primero es `estudio/L01/guion.md`: espera aprobación.
+- Un corto por día, cerca de las 18:00, y un capítulo largo horizontal de 4 a 5 minutos cada 3 días (pedido por el dueño). El día del largo, el corto es un adelanto de ese capítulo. Si un largo no está bien, se atrasa: no se publica relleno ni historias repetidas. El primero es `estudio/L01/guion.md`: espera aprobación.
 - La mejor escena del largo sale antes como corto y deja con ganas de ver el resto.
 - Cada lunes, en el resumen: suscriptores, vistas por video, qué rindió más y qué se cambia. Nunca comprar vistas o suscriptores, hacer sub por sub ni comentar en cuentas ajenas en forma automática.
 
