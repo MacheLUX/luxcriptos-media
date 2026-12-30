@@ -14,10 +14,12 @@ def rl(n,t,g=1,a=0,d=None,rate=1,b=None,fin=.08):   # sonido real: desde a segun
 def amb(n,a,z,g=.2,rate=1):   # ambiente en loop entre dos momentos
     x=real(n);L=len(x)/sr/rate;t=a
     while t<z-.2:rl(n,t,g,0,min(L,z-t),rate,fin=.35);t+=max(.5,L-.35)
-O=J['ORD'];I={k:T0[i] for i,k in enumerate(O)};E={k:T0[i+1] for i,k in enumerate(O)}
+class _F(dict):   # tomas que no están en este corte: caen fuera del audio
+    def __missing__(s,k):return 1e7
+O=J['ORD'];I=_F({k:T0[i] for i,k in enumerate(O)});E=_F({k:T0[i+1] for i,k in enumerate(O)})
 def vo(k,n=0):
     v=[o for o in VO if O[o[4]]==k];return v[min(n,len(v)-1)][0] if v else I[k]
-def vf(k,n=-1):return [o for o in VO if O[o[4]]==k][n][1]
+def vf(k,n=-1):v=[o for o in VO if O[o[4]]==k];return v[n][1] if v else 1e7
 def baile_(a,z,g=1):   # el bailecito: "co-co-co" del gallo cuando llama a comer + ala que raspa el piso
     t=a
     while t<z-.4:rl('comida',t,.62*g,0,min(3.5,z-t));t+=3.7
@@ -52,3 +54,7 @@ def chip(a,z,bpm=150,g=1,triste=0):   # música de jueguito, propia
         k+=1
 def bip(f1,f2,d=.12):t=tm(d);f=f1+(f2-f1)*t/d;return np.sign(np.sin(2*np.pi*np.cumsum(f)/sr))*np.exp(-t*10)*.4
 def robo(a,z,bpm=112,g=1):funk(a,z,bpm,g)
+_cierra=cierra
+def cierra(TELE=(),ECO=()):   # la tarjeta final de los adelantos lleva fanfarria y canto de gallo
+    if 'tarjeta' in I:fanf(I['tarjeta']+.03,9);rl('gallo1',I['tarjeta']+.75,.8)
+    _cierra(TELE,ECO)

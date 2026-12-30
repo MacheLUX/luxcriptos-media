@@ -19,7 +19,7 @@ P={
 'loro':('Loro que habla, voz chillona, nasal, rasposa y muy aguda, repite gritando como un loro de dibujos animados. Español.','¡Hola, hola! ¡Rrrr! ¡La papa, la papa! ¡Lorito quiere la papa!'),
 }
 if __name__=='__main__':
-    m=Qwen3TTSModel.from_pretrained('/home/claude/qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign',device_map='cpu',dtype=torch.bfloat16)
+    m=Qwen3TTSModel.from_pretrained('Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign',device_map='cpu',dtype=torch.bfloat16)
     for q in (sys.argv[1:] or P):
         for s in range(1):
             if os.path.exists(f'ref/{q}_{s}.wav') and not sys.argv[1:]:continue

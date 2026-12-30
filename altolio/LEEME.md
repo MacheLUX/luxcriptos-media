@@ -89,6 +89,17 @@ Duración 30 a 60 s. Modelo a seguir: `estudio/002/` ("El gallo no me devuelve l
 - Cola: `LNN-nombre.mp4`, `.json` y `.jpg` (miniatura 1280x720), con `"desde": "AAAA-MM-DD"`. El adelanto es un corto común con `"con": "LNN-nombre.mp4"` y `{LARGO}` en la descripción donde va el link. El workflow sube los dos juntos el mismo día.
 - Universo: Claudio tiene un trono atrás del sillón y es fanático de la novela "Corazón de Corral" (Rosaura y su huevito). Terminó quedándose con el cargador de Abiel.
 
+## NUEVO ESTÁNDAR (30/12/2026, pedido por el dueño: vale para cortos y largos, manda sobre lo anterior)
+- **Voces naturales, nunca robóticas.** `pip install --break-system-packages qwen-tts` y, desde `estudio/`, `python3 voces/clona.py LNN [tomas]`: lee `guion.py`, graba en `voz/`, elige la toma que mejor se entiende y actualiza `v.json`. Baja solo el modelo de Hugging Face (Apache 2.0). Tarda unos 15 s por frase con 2 CPU: correrlo con `setsid nohup`. Cada personaje tiene su voz fija en `voces/ref/` (son inventadas, no copian a nadie). Para un personaje nuevo: describirlo en `voces/disena.py`. Si no se puede bajar el modelo, recién ahí usar `elenco.py`. No estirar frases: "Laaa saaal" suena mal; escribir "¡La sal!".
+- **Sonidos reales** de dominio público en `largo/real/` (créditos ahí). **Claudio es un GALLO, no una gallina**: canta (`gallo1`..`gallo4`) y hace `comida`, el "co-co-co" con que un gallo llama a los pollitos; va siempre con el bailecito. No usarle `gallina1/2`, `cacareo` ni `charla`.
+- **El bailecito del ala**: `bailecito(t,cx,cy,rx,k,dibujoDelMedio)`: camina de costado en círculo alrededor de alguien y arrastra un ala por el piso (`drag:1` en `claudio`). Con los grandes, tierno; a los chicos, mirada mala y picotazo.
+- **Alternar siempre primera y tercera persona.** Hacer varias tomas "lo que ve Joel / Claudio / Uma" (manos adelante, `picoPOV`, `pestan`, la caja de regalo).
+- **Luz y sombra**: el patio (`mundo`) ya tiene sol con rayos, sombras largas, nubes que pasan y pasto que se mueve; `solFrente` y `solVentana` para los rayos. Ir sumando de a poco.
+- **Uma y Abiel son rubios** de ojos celestes.
+- **Piezas comunes** en `largo/`: `base.js` (reemplaza copiar L01: patio con las dos casas, cocina, casa de Belén, fiesta, objetos, `linea(toma,q)` para cortar el plano cuando arranca cada frase), `gui.py`, `render.py`, `musini.py` (música y efectos; `rl('sonido',t,volumen)`), `mezcla.py`, `control.py VIDEO` (lo escucha y mide), `hacer.sh`. Modelos para copiar: `L02`, `L03` (juego de cubos `mundoJ`, `hero`, `mons`), `L04`.
+- Publicar uno puntual: `bash altolio/subir.sh ARCHIVO.mp4 "mensaje"`.
+- **Ya hechos:** L02 "El cruce", L03 "Abandonaron la partida", L04 "Solo chicas" (publicados el 30/12). El próximo largo es **L05**. Adelantos 006, 007 y 008 programados para el 1, 2 y 3 de enero; la reposera (004), para el 4. Los cortos nuevos se numeran desde 009.
+
 # RUMBO (pedido por el dueño el 30/12/2026): comedia familiar para todo público
 El modelo de tono es el final de "El gallo no me devuelve la pelota": Claudio cree que la pelota es su huevo. Vale desde el 005 y manda sobre lo de más arriba que diga "para chicos".
 - **El mundo visto por los nenes.** Entienden al pie de la letra lo que dicen los grandes, sacan una conclusión disparatada y actúan con total seriedad. Lo cotidiano se vuelve una aventura enorme: una siesta es una bestia, una bolsa de bolsas es una selva.

@@ -69,7 +69,7 @@ function subt(t){const v=VO.find(v=>t>=v[0]&&t<v[1]+.12);if(!v||!v[2].length)ret
 
 function cuadro(t){boca.n=0;const m=ENV[Math.min(ENV.length-1,Math.round(t*FPS))];
  if(typeof VERT=='undefined')return `<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">${escena(t,m)}${subt(t)}</svg>`;
- const e=escena(t,m),i=Math.min(T0.filter(x=>t>=x).length-1,ORD.length-1),q=t-T0[i],c=CXV[ORD[i]],x=typeof c=='function'?c(q,T0[i+1]-T0[i]):(c||960);
+ const i=Math.min(T0.filter(x=>t>=x).length-1,ORD.length-1),q=t-T0[i],c=CXV[ORD[i]],x=typeof c=='function'?c(q,T0[i+1]-T0[i]):(c||960);CTR=cl(x,303.75,1616);const e=escena(t,m);
  return `<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920"><svg width="1080" height="1920" viewBox="${cl(x-303.75,0,1312.5)} 0 607.5 1080">${e}</svg>${subt(t)}</svg>`;}
 // ===== EL BAILECITO DE CLAUDIO: camina de costado, en círculo alrededor de alguien, arrastrando el ala hasta el piso =====
 // bailecito(t,cx,cy,rx,k,dibujoDelMedio): da vueltas; pasa por atrás y por adelante de quien está en el medio.
@@ -80,7 +80,9 @@ function bailecito(t,cx,cy,rx,k,medio='',o={}){const a=(o.a0||0)+t*(o.w||1.7),x=
 const casa2=(o={})=>R(2990,300,1300,640,0,'#7fb4d6')+[...Array(10)].map((_,y)=>LN(`M2990,${360+y*60} H4290`,4,'#6a9fc2')).join('')+P('M2900,320 L3640,40 L4380,320Z','#3f5a8a')+R(3230,540,210,400,8,'#e8a84c',9)+R(3256,570,158,150,6,'#f6c874',6)+EL(3410,760,13,13,'#fff')+R(3560,520,330,240,8,'#fff',10)+R(3584,544,282,192,4,o.luz?'#ffe9a8':'#9be0ff',6)+LN('M3725,544 V736 M3584,640 H3866',9)+R(2990,322,1300,46,0,'rgba(20,10,60,.32)',0)+R(2990,300,1300,640,0,'url(#lzP)',0)+P('M2900,320 L3640,40 L4380,320Z','url(#lzP)',0)+P('M3600,730 L3690,548 H3780 L3690,730Z','rgba(255,255,255,.4)',0);
 const NOCHE=(a=.55)=>FULL(`rgba(16,14,64,${a})`);
 // caja de texto de película
-const plac=(s,q,x=960,y=930,z=86,c='#fff',ex='')=>q<0?'':`<g opacity="${cl(q/.35)}">`+T(s,x,y,z,c,18,ex)+`</g>`;
+// en vertical, los carteles se centran en el recorte (CTR) y se achican para entrar
+let CTR=960;
+const plac=(s,q,x=960,y=930,z=86,c='#fff',ex='')=>{if(q<0)return'';if(typeof VERT!='undefined'){x=CTR;z=Math.min(z,1180/s.length)}return `<g opacity="${cl(q/.35)}">`+T(s,x,y,z,c,18,ex)+`</g>`};
 // ===== INTERIORES Y OBJETOS COMUNES =====
 const cocinaH=(t,o={})=>{let s=FULL('#ffe3a8')+[...Array(22)].map((_,i)=>[...Array(7)].map((_,j)=>R(-1100+i*190,-260+j*150,178,138,8,(i*3+j*5)%7==0?'#8fd0b8':'#fff4d6',0)).join('')).join('')+R(-1200,790,5000,1400,0,'#c98d5a',0)+LN('M-1200,790 H3800',9);
  s+=R(1180,120,420,360,10,'#fff',10)+R(1206,146,368,308,4,o.noche?'#1d2450':'#9be0ff',6)+LN('M1390,146 V454 M1206,300 H1574',10)+P('M1150,96 H1330 Q1310,360 1160,500Z M1630,96 H1450 Q1470,360 1620,500Z','#ff8a7a',9);
@@ -125,14 +127,16 @@ const mesaT=(x,y,w=900)=>R(x-w/2,y,w,40,10,'#fff',9)+P(`M${x-w/2+10},${y+36} H${
 const tortaG=(x,y,k,t,pr=1,r=0,nv=5)=>G(R(-190,-130,380,130,26,'#fff3dc',10)+P('M-190,-92 q24,44 48,0 t48,0 t48,0 t48,0 t48,0 t48,0 t48,0 t44,0 V-124 Q190,-140 170,-140 H-170 Q-190,-140 -190,-124Z','#ff6fae',9)+R(-130,-240,260,104,22,'#ffd3e8',10)+P('M-130,-206 q16,34 32,0 t32,0 t32,0 t32,0 t32,0 t32,0 t32,0 t36,0 V-230 Q130,-246 112,-246 H-112 Q-130,-246 -130,-230Z','#fff',8)+[...Array(nv)].map((_,i)=>{const X=-88+i*176/(nv-1);return R(X-8,-304,16,62,4,GCOL[i%6],6)+(pr>0?P(`M${X},${-350-8*Math.sin(t*14+i)} q18,26 0,42 q-18,-16 0,-42Z`,'#ffb01f',6):'')}).join('')+[-150,-90,-30,30,90,150].map((X,i)=>EL(X,-34,14,14,['#e23b43','#5ac8ff'][i%2],5)).join('')+EL(0,4,230,22,'#fff',9),x,y,k,r);
 // lentes negros de patovica y peluca de "Sergia"
 const lentes=(x,y,k,r=0)=>G(P('M-128,-44 H-12 Q-8,34 -66,38 Q-124,34 -128,-44Z M12,-44 H128 Q124,34 66,38 Q8,34 12,-44Z','#17111f',9)+LN('M-20,-36 H20 M-128,-36 L-168,-46 M128,-36 L168,-46',12)+P('M-104,-32 L-66,-32 L-92,14Z M36,-32 L74,-32 L48,14Z','rgba(255,255,255,.35)',0),x,y,k,r);
-const patova=(o,x,y,k,f=1)=>pj('uma',{bI:[-90,-30],bD:[90,-30],...o},x,y,k,0,f)+lentes(x+(o.tx||0),y-622*k*.78-(o.ly2||0)+8*k,k*.80,o.tilt||0);
+const patova=(o,x,y,k,f=1)=>pj('uma',{bI:[-90,-30],bD:[90,-30],...o},x,y,k,0,f)+lentes(x+(o.tx||0),y-622*k*.78-(o.ly2||0)+16*k,k*.88,o.tilt||0);
 const listaP=(x,y,k,r=0,s='')=>G(R(-120,-160,240,320,12,'#8a5a2b',10)+R(-98,-128,196,270,4,'#fff',6)+R(-44,-182,88,44,10,'#aebccb',8)+T('LISTA',0,-76,54,'#e0263f')+[0,1,2,3].map(i=>LN(`M-70,${-34+i*44} h${110+(i%2)*26}`,9,'#9fb4d8')).join('')+s,x,y,k,r);
 const peluca=(x,y,k,r=0)=>G(P('M-210,150 C-260,-60 -210,-260 0,-270 C210,-260 260,-60 210,150 C190,190 150,180 146,120 C150,20 140,-60 110,-90 C40,-60 -60,-60 -112,-96 C-140,-50 -150,20 -146,120 C-150,180 -190,190 -210,150Z','#ff7ab8',11)+LN('M-180,60 C-190,-60 -140,-190 -20,-226 M180,60 C190,-60 140,-190 30,-226',8,'#ffb0d6')+monoLulu(120,-216,.7),x,y,k,r);
 const vincha=(x,y,k,r=0)=>G(LN('M-86,-30 C-70,-110 70,-110 86,-30',30)+LN('M-86,-30 C-70,-110 70,-110 86,-30',16,'#b58cff')+monoLulu(0,-104,.62)+[-50,0,46].map((q,i)=>G(P('M0,-26 L6,-6 26,0 6,6 0,26 -6,6 -26,0 -6,-6Z','#ffe98a',0),q,-70-(i==1?12:0),.6)).join(''),x,y,k,r);
 const claudia=(o,x,y,k,f=1,r=0)=>cl2(o,x,y,k,f,r)+vincha(x+168*k*f,y-552*k,k*.98,(o.tilt||0)*f+r);
 // invitadas inventadas (no son nadie real)
-const inv1=(o,x,y,k)=>pj('uma',o,x,y,k).replaceAll('#6b4730','#c9562a').replaceAll('#9a6d4c','#e88a55').replaceAll('#d9c4ee','#9be8c0').replaceAll('#efe3fa','#c9f5dd').replaceAll('#7f8fc4','#ffd23f');
-const inv2=(o,x,y,k)=>pj('uma',o,x,y,k).replaceAll('#6b4730','#241a2a').replaceAll('#9a6d4c','#4a3a55').replaceAll('#d9c4ee','#ffd98a').replaceAll('#efe3fa','#fff0c4').replaceAll('#f3c4a2','#a86f4a').replaceAll('#d4966c','#8a5636').replaceAll('#7f8fc4','#ff6fae').replaceAll('#4fb3e8','#6b3f1d');
+const inv1=(o,x,y,k)=>pj('uma',o,x,y,k).replaceAll('#e2b556','#c9562a').replaceAll('#f7de95','#e88a55').replaceAll('#d9c4ee','#9be8c0').replaceAll('#efe3fa','#c9f5dd').replaceAll('#7f8fc4','#ffd23f');
+const inv2=(o,x,y,k)=>pj('uma',o,x,y,k).replaceAll('#e2b556','#241a2a').replaceAll('#f7de95','#4a3a55').replaceAll('#d9c4ee','#ffd98a').replaceAll('#efe3fa','#fff0c4').replaceAll('#f3c4a2','#a86f4a').replaceAll('#d4966c','#8a5636').replaceAll('#7f8fc4','#ff6fae').replaceAll('#4fb3e8','#6b3f1d');
 // línea(toma,q): qué frase de la toma va sonando (la última que arrancó, con .12 s de anticipo); -1 antes de la primera
 const linea=(k,q)=>{const i=ORD.indexOf(k);let n=-1;VO.filter(v=>v[4]==i).forEach((v,j)=>{if(q>v[0]-T0[i]-.12)n=j});return n};
 const picoPOV=(b=0,m=0)=>P(`M700,1140 Q760,${930+b} 960,${900+b} Q1160,${930+b} 1220,1140Z`,'#f7a823',13)+LN(`M770,1100 Q960,${1020+b+30*m} 1150,1100`,10,'#b86f10')+EL(905,985+b,12,8,K,0)+EL(1015,985+b,12,8,K,0); // primera persona de Claudio
+// cierre de los adelantos verticales (centro x=960)
+TOMAS.tarjeta=(q,L,t)=>rayos(t*.5,'#ffb01f','#ffc94d',960,560)+cMalo({t,br:-26,m:.3+.3*Math.sin(t*9)},930,690,.72)+G(T('EL CAPÍTULO',0,0,92,'#fff',18)+T('ENTERO ESTÁ',0,100,92,'#fff',18)+T('EN EL CANAL',0,205,104,'#ff3b57',20),960,250,pop(cl(q/.3)),-3);

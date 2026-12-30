@@ -1,19 +1,19 @@
 # Graba un episodio con las voces diseñadas: python3 clona.py L02 [tomas]   (corre desde altolio/estudio)
 import sys,os,json,time,torch,numpy as np,soundfile as sf,librosa,difflib
-sys.path.insert(0,'/home/claude/vq');E=os.path.abspath(sys.argv[1]);os.chdir(E);sys.path.insert(0,E);sel=sys.argv[2:]
+V=os.path.dirname(os.path.abspath(__file__));sys.path.insert(0,V);E=os.path.abspath(sys.argv[1]);os.chdir(E);sys.path.insert(0,E);sel=sys.argv[2:]
 import guion;from gui import lim
 from disena import P
 from qwen_tts import Qwen3TTSModel
 from faster_whisper import WhisperModel
 torch.set_num_threads(2)
-CFG=json.load(open('/home/claude/vq/elegidas.json'))
-m=Qwen3TTSModel.from_pretrained('/home/claude/qwen/Qwen3-TTS-12Hz-0.6B-Base',device_map='cpu',dtype=torch.bfloat16)
+CFG=json.load(open(V+'/elegidas.json'))
+m=Qwen3TTSModel.from_pretrained(os.environ.get('QWEN','Qwen/Qwen3-TTS-12Hz-0.6B-Base'),device_map='cpu',dtype=torch.bfloat16)
 W=WhisperModel('small',device='cpu',compute_type='int8')
 FAC={'joel':1.07,'mia':1.16,'uma':1.2,'alicia':.96,'mache':.9,'belen':.96}  # tamaño de voz: cambia tono y timbre juntos, sin vocoder
 AL={'pepe':'loro','lulu':'loro','morita':'loro'};PR={}
 def prompt(q):
     k=AL.get(q,q)
-    if k not in PR:PR[k]=m.create_voice_clone_prompt(ref_audio=f'/home/claude/vq/ref/{k}_{CFG.get(k,0)}.wav',ref_text=P[k][1])
+    if k not in PR:PR[k]=m.create_voice_clone_prompt(ref_audio=f'{V}/ref/{k}_{CFG.get(k,0)}.wav',ref_text=P[k][1])
     return PR[k]
 def recorta(x,r):
     a=np.abs(x);e=np.convolve(a,np.ones(int(.02*r))/int(.02*r),'same');k=np.where(e>.025*e.max())[0];x=x[max(0,k[0]-int(.03*r)):k[-1]+int(.09*r)];n=int(.012*r);x[:n]*=np.linspace(0,1,n);x[-n*3:]*=np.linspace(1,0,n*3);return x/np.sqrt(np.mean(x[np.abs(x)>.02*np.abs(x).max()]**2))*.14
