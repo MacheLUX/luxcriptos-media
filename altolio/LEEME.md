@@ -76,9 +76,18 @@ Duración 30 a 60 s. Modelo a seguir: `estudio/002/` ("El gallo no me devuelve l
 
 # PLAN DE CRECIMIENTO (30/12/2026, el dueño quiere monetizar y le encarga a Claude ser el community manager)
 - Meta: 1.000 suscriptores y 8.000 horas públicas en 12 meses (requisito para canales nuevos desde el 1/2/2027), o 20 millones de vistas de Shorts en 90 días.
-- Un corto por día, cerca de las 18:00, y un capítulo largo horizontal de 4 a 5 minutos cada 3 días (pedido por el dueño). El día del largo, el corto es un adelanto de ese capítulo. Si un largo no está bien, se atrasa: no se publica relleno ni historias repetidas. El primero es `estudio/L01/guion.md`: espera aprobación.
+- Un corto por día, cerca de las 18:00, y un capítulo largo horizontal de 4 a 5 minutos cada 3 días (pedido por el dueño). El día del largo, el corto es un adelanto de ese capítulo. Si un largo no está bien, se atrasa: no se publica relleno ni historias repetidas. El primero, `estudio/L01/`, gustó como guion y salió el 30/12/2026.
 - La mejor escena del largo sale antes como corto y deja con ganas de ver el resto.
 - Cada lunes, en el resumen: suscriptores, vistas por video, qué rindió más y qué se cambia. Nunca comprar vistas o suscriptores, hacer sub por sub ni comentar en cuentas ajenas en forma automática.
+
+# CAPÍTULOS LARGOS (LNN) · cómo se hacen
+- Horizontal 1920x1080, 3 a 5 minutos, 50 a 70 tomas. Modelo: `estudio/L01/` ("Se perdió el control remoto"). Tiene que tener varias vueltas, historias que se cruzan, un momento tierno y un remate. Nada estirado.
+- Trabajar en `estudio/LNN/` copiando la estructura de L01: `guion.py` (tomas, varios que hablan por toma), `esc.js` (tomas en `TOMAS`), `render.py`, `mus.py`, `corto.py` (adelanto vertical), `mini.py` (miniatura). Orden: `guion.py`; `render.py still toma1,toma2` y mirar `h.jpg`; `render.py full k 3` en paralelo; `mus.py`; ffmpeg. El corto: lo mismo con `VERT=1` adelante (usa `fr_v`, `t_v.json` y `a_v.wav`).
+- Piezas de L01 para reusar (el living es siempre igual): `living()`, `sillonB/F`, `tele(…, novela())`, `lampara`, `control`, `interro` (interrogatorio), `marco` (recuerdo), `bn` + `lluvia` (blanco y negro), `cueva` y `linterna` (atrás del sillón), `trono`, `cw()` (cámara), `cara2` (primer plano), `fachada`.
+- Música de L01: `noir`, `drone`, `trem` (suspenso), `villano`, `drama` (telenovela), `rock`, `funk`, `carrera`, `cuna`, `alegre`, `tenso`, `fanf`, `stinger`. Tensión donde hace falta y silencio antes del chiste: el dueño lo pidió expresamente.
+- Los subtítulos no tapan bocas: la cara va arriba de y=900 en horizontal.
+- Cola: `LNN-nombre.mp4`, `.json` y `.jpg` (miniatura 1280x720), con `"desde": "AAAA-MM-DD"`. El adelanto es un corto común con `"con": "LNN-nombre.mp4"` y `{LARGO}` en la descripción donde va el link. El workflow sube los dos juntos el mismo día.
+- Universo: Claudio tiene un trono atrás del sillón y es fanático de la novela "Corazón de Corral" (Rosaura y su huevito). Terminó quedándose con el cargador de Abiel.
 
 # RUMBO (pedido por el dueño el 30/12/2026): comedia familiar para todo público
 El modelo de tono es el final de "El gallo no me devuelve la pelota": Claudio cree que la pelota es su huevo. Vale desde el 005 y manda sobre lo de más arriba que diga "para chicos".
@@ -115,7 +124,7 @@ Ante la duda, `ninos: true`. Los capítulos 000, 002, 003 y 004 se hicieron como
 Etiquetas sugeridas para público general: humor argentino, comedia familiar, animación, familia argentina, alto lio.
 
 ## Próximas historias (usar una por día, tachar la hecha y sumar otra original)
-0. **HACER PRIMERO: La taza** (Joel, Alicia, Mache, Zapi, Laisa; basada en algo que le pasó a la familia): Joel le cuenta a la abuela que el tío encontró un escorpión. Cada vez que lo cuenta es más grande: como un perro, como un auto, como un edificio, y lo vemos así, estilo película de monstruos, con Mache de héroe exagerado. La realidad: Mache gritando arriba de una silla y un bichito que lo tapa con una taza, de lejos y con una escoba larga. Alicia, tranquila, toma un té. Joel: "¿Y sabés en qué taza lo puso?". Silencio. Alicia mira su taza. Remate: adentro no hay nada… y Zapi pasa caminando por atrás con sus zapatillas. Nadie lo toca nunca ni lo toma; lo maneja un adulto. En la descripción: «Los escorpiones de verdad no se tocan: ¡avisale a un grande!». No usar el audio real ni repetir el video viejo del canal.
+0. **HACER PRIMERO (corto): La taza** (Joel, Alicia, Mache, Zapi, Laisa; basada en algo que le pasó a la familia): Joel le cuenta a la abuela que el tío encontró un escorpión. Cada vez que lo cuenta es más grande: como un perro, como un auto, como un edificio, y lo vemos así, estilo película de monstruos, con Mache de héroe exagerado. La realidad: Mache gritando arriba de una silla y un bichito que lo tapa con una taza, de lejos y con una escoba larga. Alicia, tranquila, toma un té. Joel: "¿Y sabés en qué taza lo puso?". Silencio. Alicia mira su taza. Remate: adentro no hay nada… y Zapi pasa caminando por atrás con sus zapatillas. Nadie lo toca nunca ni lo toma; lo maneja un adulto. En la descripción: «Los escorpiones de verdad no se tocan: ¡avisale a un grande!». No usar el audio real ni repetir el video viejo del canal.
 1. **La bolsa de bolsas** (Joel, Mía, Alicia, Oscar): Alicia pide "una bolsita". Joel y Mía se meten a buscarla en la bolsa llena de bolsas como exploradores, cada vez más adentro. Encuentran a Oscar, que entró a buscar una hace tres días, y al fondo el trono secreto de Claudio. (Imaginación evidente: nadie se pone una bolsa en la cabeza.)
 2. **En cinco minutos nos vamos** (Joel, Mía, Mache, Alicia, Belén): los grandes se despiden en la puerta. A los nenes les crece la barba esperando. Cuando por fin arrancan: "¡Ay, me olvidé de contarte!".
 3. **La bestia de la siesta** (Joel, Mía, Camilo, Oscar): un rugido sale del cuarto y van con ollas de casco a salvar al abuelo. La que ronca es Alicia, y Oscar pide que lo rescaten.
@@ -128,6 +137,13 @@ Etiquetas sugeridas para público general: humor argentino, comedia familiar, an
 10. **El baile perfecto** (Brisa, Claudio): graba veinte veces y Claudio le arruina todas para echarla del patio, hasta que aparece Laisa a bailar y él huye en pleno plano.
 
 11. **El plan maestro** (Claudio, Laisa, Joel, Mía): Claudio presenta su plan perfecto para conquistar el patio, con maqueta y todo. Contempla cada detalle menos uno: Laisa se durmió arriba de la maqueta.
+
+## Ideas para capítulos largos (tachar la hecha y sumar otra)
+1. **En cinco minutos nos vamos**: la despedida eterna contada como película de náufragos; los nenes sobreviven en el auto mientras los grandes siguen en la puerta y Claudio aprovecha para tomar la casa.
+2. **Se cortó la luz**: los grandes sin wifi como en una película apocalíptica; los nenes fundan una civilización con almohadones; alguien apaga la luz a propósito.
+3. **La bolsa de bolsas**: expedición a la selva; aparece Oscar, que entró hace tres días, y al fondo un reino.
+4. **El plan maestro**: el villano intenta conquistar el patio en un día; cada plan se lo arruina Laisa sin darse cuenta.
+5. **La última empanada**: robo de guante blanco; los tres vigilan la heladera toda la noche.
 
 ## Objetos fijos
 - **La reposera** (`repF()` plegada de frente, `rep()` en 3/4 y sus formas `CF`, en `004/esc.js`): tela a rayas naranja y crema, madera, y dos tornillos que son los ojos (`ex`: bored, angry, happy, wide, mira). No habla: hace ¡CLAC!. Los chicos nunca la abren ni la pliegan con las manos.
