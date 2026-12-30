@@ -72,6 +72,9 @@ function pj(q,o0,x,y,k,r=0,f=1){const kk=k*ESC[q],o=vida(q,o0,x);if(!o)return'';
   s=tio({t,cara:o.cara||'feliz',hx:(o.hx||0),hy:-262+(o.hy||0),hr:o.tilt||0,c:{lx:o.lx||0,ly:o.ly||0,m:o.m||0,br:o.br||0,ba:o.ba||0,bl:o.bl||0,e:o.e||1,gx:o.gx||0,gy:o.gy||0},lL:`M-65,150 Q${-80+a*.4},240 ${-70+a},${340-Math.max(0,a)*.5}`,fL:[-70+a,345-Math.max(0,a)*.5],lR:`M65,150 Q${80+b*.4},240 ${70+b},${340-Math.max(0,b)*.5}`,fR:[70+b,345-Math.max(0,b)*.5],
    ...(up?{aL:`M-120,-90 Q-270,-110 -240,${-260+o.bI[1]+160}`,hL:[-240,-275+o.bI[1]+160],aR:`M120,-90 Q270,-110 240,${-260+(o.bD||o.bI)[1]+160}`,hR:[240,-275+(o.bD||o.bI)[1]+160]}:{...br(o.bI,-1),...br(o.bD,1)}),...(o.x||{})})}
  else s=FN[q](o);
+ { // objetos en la mano: o.enI / o.enD se dibujan con el centro en la mano y la siguen
+  const h=(b,g)=>{const z=b||[g*142,84];return q!='mache'?z:o0.bI&&o.bI[1]<-100?[g*240,-275+z[1]+160]:[z[0]*1.06,z[1]-54]};
+  for(const [e,b,g] of[[o.enI,o.bI,-1],[o.enD,o.bD,1]])if(e){const z=h(b,g);s+=G(e,z[0],z[1])}}
  LID=0;VISO=null;if(o.sobre)s+=`<g transform="translate(${o.hx||0} ${-cab+(o.hy||0)}) rotate(${o.tilt||0})">${o.sobre}</g>`;
  return `<g transform="translate(${x} ${y-Y*kk}) rotate(${r}) scale(${kk*f} ${kk})"><g transform="translate(0 ${Y+V.dy}) rotate(${V.rot}) scale(${1-(V.sy-1)*.5} ${V.sy}) translate(0 ${-Y})">${s}</g></g>`;}
 // pasa un dibujo hecho en coordenadas de la pantalla a la cabeza de un personaje (para usar en o.sobre)
