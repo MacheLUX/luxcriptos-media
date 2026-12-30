@@ -135,3 +135,4 @@ const inv1=(o,x,y,k)=>pj('uma',o,x,y,k).replaceAll('#6b4730','#c9562a').replaceA
 const inv2=(o,x,y,k)=>pj('uma',o,x,y,k).replaceAll('#6b4730','#241a2a').replaceAll('#9a6d4c','#4a3a55').replaceAll('#d9c4ee','#ffd98a').replaceAll('#efe3fa','#fff0c4').replaceAll('#f3c4a2','#a86f4a').replaceAll('#d4966c','#8a5636').replaceAll('#7f8fc4','#ff6fae').replaceAll('#4fb3e8','#6b3f1d');
 // línea(toma,q): qué frase de la toma va sonando (la última que arrancó, con .12 s de anticipo); -1 antes de la primera
 const linea=(k,q)=>{const i=ORD.indexOf(k);let n=-1;VO.filter(v=>v[4]==i).forEach((v,j)=>{if(q>v[0]-T0[i]-.12)n=j});return n};
+const picoPOV=(b=0,m=0)=>P(`M700,1140 Q760,${930+b} 960,${900+b} Q1160,${930+b} 1220,1140Z`,'#f7a823',13)+LN(`M770,1100 Q960,${1020+b+30*m} 1150,1100`,10,'#b86f10')+EL(905,985+b,12,8,K,0)+EL(1015,985+b,12,8,K,0); // primera persona de Claudio
