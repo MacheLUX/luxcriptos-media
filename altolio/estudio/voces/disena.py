@@ -19,6 +19,7 @@ P={
 'rocio':(A+'Mujer de treinta y cinco años, voz femenina dulce, suave, pausada, como una profesora de taller artesanal.','Hola, bienvenidas al taller. Hoy hacemos velas con aroma a vainilla. Despacito, con mucho amor.'),
 'theo':(A+'Nene chiquito de tres años, voz infantil muy aguda y tierna, habla mal, a punto de llorar, con puchero.','No, no, yo no quiero. ¡Mamá! El gallo me miró. ¡Es malo, mamá! ¡Upa!'),
 'abiel':(A+'Voz infantil aguda de nene chico, clara y dulce, tranquilo, inteligente, un poco sabelotodo.','¡Miren! Lo busqué en el celu y no hay ninguna duda. Esto va a salir muy mal. ¡Yo solamente aviso!'),
+'camilo':(A+'Nene de cinco años, voz infantil aguda, acelerado, cargoso, siempre a los gritos y sin aire, muy gracioso.','¡Mirá, mirá, mirá! ¡Yo primero! ¡A que no me agarrás! ¿Y ahora qué hacemos? ¡Dale, dale, vamos!'),
 'caracol':('Caracol de dibujos animados, voz masculina nasal, lentísima, amable y somnolienta, arrastra las palabras. Español argentino.','Buenas tardes. No hay ningún apuro. Yo salí de mi casa en marzo, y ya casi estoy llegando.'),
 'claudio':(A+'Villano de dibujos animados, voz masculina áspera, rasposa y chillona como un gallo malvado, susurra con maldad y se ríe entre dientes.','Je, je, je. Por fin. Nadie sospecha de mí. Todos me quieren, y esta noche, ese patio va a ser mío.'),
 'laisa':('Personaje de dibujos animados, cachorra grandota y tontita, voz femenina gangosa, dulce, bobalicona y feliz, arrastra las palabras. Español argentino.','¡Hola! ¡Hola! ¿Jugamos? ¿Eso es para mí? ¡Ay, me gusta, me gusta! ¿Qué era?'),
