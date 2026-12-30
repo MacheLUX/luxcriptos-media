@@ -8,3 +8,4 @@ m.html
 t.json
 v.json
 __pycache__/
+*.png

@@ -5,6 +5,8 @@ on:
     - cron: "23 20 * * *"
     - cron: "41 22 * * *"   # respaldo
   workflow_dispatch:
+    inputs:
+      video: { description: 'Archivo puntual de la cola (vacío: el próximo)', required: false, default: '' }
 permissions:
   contents: write
 concurrency: altolio-diario
@@ -19,6 +21,7 @@ jobs:
         with: { node-version: "22" }
       - name: Subir
         env:
+          VIDEO: ${{ inputs.video }}
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN_ALTOLIO: ${{ secrets.YT_REFRESH_TOKEN_ALTOLIO }}

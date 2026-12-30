@@ -5,8 +5,9 @@ const E = process.env, D = "altolio/cola", REG = "altolio/publicados.txt";
 const hoy = new Date(Date.now() - 3 * 3600e3).toISOString().slice(0, 10);
 const reg = fs.existsSync(REG) ? fs.readFileSync(REG, "utf8") : "";
 if (!E.YT_REFRESH_TOKEN_ALTOLIO) { console.log("::notice::Falta autorizar el canal: no se publica."); process.exit(0); }
-if (reg.split("\n").some((l) => l.startsWith(hoy + "\t"))) { console.log("Hoy ya se publicó."); process.exit(0); }
-const v = fs.readdirSync(D).filter((f) => f.endsWith(".mp4")).sort().find((f) => !reg.includes("\t" + f + "\t"));
+const pedido = (E.VIDEO || "").trim(); // subida puntual pedida por el dueño: no cuenta el límite diario
+if (!pedido && reg.split("\n").some((l) => l.startsWith(hoy + "\t"))) { console.log("Hoy ya se publicó."); process.exit(0); }
+const v = fs.readdirSync(D).filter((f) => f.endsWith(".mp4") && (!pedido || f === pedido)).sort().find((f) => !reg.includes("\t" + f + "\t"));
 if (!v) { console.log("::warning::No quedan videos en la cola de Alto Lío."); process.exit(0); }
 const j = JSON.parse(fs.readFileSync(`${D}/${v.replace(/\.mp4$/, ".json")}`, "utf8"));
 if (typeof j.ninos !== "boolean") throw new Error("Falta indicar si es contenido para niños (ninos: true/false)");

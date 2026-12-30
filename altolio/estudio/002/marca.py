@@ -18,4 +18,4 @@ open('m.html','w').write(pg)
 with sync_playwright() as p:
     b=p.chromium.launch(executable_path='/usr/bin/google-chrome',args=['--no-sandbox'])
     for f,w,h,o in(('foto',1024,1024,'Foto de perfil Alto Lio.png'),('portada',2560,1440,'Portada Alto Lio 2.png')):
-        g=b.new_page(viewport=dict(width=w,height=h));g.on('pageerror',lambda e:print('ERR',e));g.goto('file://'+os.path.abspath('m.html'));g.evaluate(f"document.getElementById('a').innerHTML={f}()");g.screenshot(path='/home/claude/zapi/'+o)
+        g=b.new_page(viewport=dict(width=w,height=h));g.on('pageerror',lambda e:print('ERR',e));g.goto('file://'+os.path.abspath('m.html'));g.evaluate(f"document.getElementById('a').innerHTML={f}()");g.screenshot(path=o)

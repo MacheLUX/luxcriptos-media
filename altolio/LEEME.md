@@ -1,4 +1,4 @@
-> **EN REDISEÑO (30/12/2026):** el dueño pidió cambiar voces y mejorar escenas. Hasta que se borre este aviso, la tarea diaria NO produce capítulos nuevos: solo informa que está en pausa.
+> **ESTILO VIGENTE (aprobado por el dueño el 30/12/2026):** el de `estudio/002/`, explicado al final en "ESTILO NUEVO". Si algo de más arriba lo contradice (voces Kokoro `ef_dora`/`em_alex`, narrador, base `000`/`001`, duración), vale lo del final. Le hizo gracia sobre todo el remate: cuidar siempre el final.
 
 # ALTO LÍO · canal de YouTube (@AltoLioOk)
 Dibujitos cortos para chicos, uno por día. Este repo es PÚBLICO: nunca subir claves, datos ni fotos de la familia.
@@ -54,8 +54,8 @@ Copiar `estudio/001/` a `estudio/NNN/`, escribir la historia en `voz.py`, dibuja
 - No copiar canales, canciones, personajes ni títulos de otros.
 
 
-# ESTILO NUEVO (30/12/2026, a la espera del visto bueno del dueño)
-Modelo a seguir: `estudio/002/` ("El gallo no me devuelve la pelota"). Reemplaza al estilo de `000`.
+# ESTILO NUEVO (30/12/2026, aprobado)
+Duración 30 a 60 s. Modelo a seguir: `estudio/002/` ("El gallo no me devuelve la pelota"). Reemplaza al estilo de `000`.
 - Regla de oro: no personajes hablando, sino viviendo situaciones graciosas. Primero la historia, después las tomas, al final animar.
 - Estructura: gancho en 2 s, problema, complicación, giro, remate. 2 a 4 personajes por corto; rotar elenco y tipo de historia (no siempre persecución).
 - Cámaras: primera persona, primer plano, plano general, desde arriba, seguimiento lateral, cámara fija para el chiste. Una toma cada 2 a 4 s.
@@ -66,7 +66,7 @@ Modelo a seguir: `estudio/002/` ("El gallo no me devuelve la pelota"). Reemplaza
 - Crédito obligatorio en la descripción si habla Alicia: "Voz de Alicia: Piper es_AR daniela, CC BY-SA 4.0 (modificada)".
 - Orden: `guion.py` (graba voces), `render.py still` (revisar tomas), `mus.py`, `render.py full k n`, unir con ffmpeg.
 
-## Próximas historias
+## Próximas historias (usar una por día, tachar la hecha y sumar otra original)
 1. La última empanada (Mache, Sergy, Oscar): los tres dicen que no la quieren y la vigilan toda la noche. Se la comió Alicia.
 2. Laisa y la visita (Laisa, Belén): cada mimo que recibe la agranda, hasta que no entra por la puerta.
 3. El loro sabe todo (Pepe, Joel, Alicia): Joel rompe un florero y Pepe ofrece callarse a cambio de galletitas.
