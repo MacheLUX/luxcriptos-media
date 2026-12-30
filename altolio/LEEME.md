@@ -1,3 +1,5 @@
+> **EN REDISEÑO (30/12/2026):** el dueño pidió cambiar voces y mejorar escenas. Hasta que se borre este aviso, la tarea diaria NO produce capítulos nuevos: solo informa que está en pausa.
+
 # ALTO LÍO · canal de YouTube (@AltoLioOk)
 Dibujitos cortos para chicos, uno por día. Este repo es PÚBLICO: nunca subir claves, datos ni fotos de la familia.
 
