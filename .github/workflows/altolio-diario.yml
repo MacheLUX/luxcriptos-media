@@ -1,0 +1,32 @@
+# ALTO LÍO: sube un video por día (cerca de las 18:00 ARG) desde altolio/cola/. Sin autorización o sin videos, no hace nada.
+name: Alto Lío diario
+on:
+  schedule:
+    - cron: "23 20 * * *"
+    - cron: "41 22 * * *"   # respaldo
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: altolio-diario
+jobs:
+  subir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - name: Subir
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN_ALTOLIO: ${{ secrets.YT_REFRESH_TOKEN_ALTOLIO }}
+        run: node altolio/publicar.mjs
+      - name: Anotar
+        if: always()
+        run: |
+          [ -f altolio/publicados.txt ] || exit 0
+          git config user.name "ALTO LIO"; git config user.email "altolio@users.noreply.github.com"
+          git add altolio/publicados.txt
+          git diff --cached --quiet || { git commit -qm "Registro Alto Lío"; git pull -q --rebase origin main; git push -q origin HEAD:main; }

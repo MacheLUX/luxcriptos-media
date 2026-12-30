@@ -1,0 +1,24 @@
+# Autoriza el canal Alto Lío desde el celular: se pega la dirección que queda después de aceptar en Google.
+name: Autorizar Alto Lío
+on:
+  workflow_dispatch:
+    inputs:
+      codigo:
+        description: "Dirección completa que quedó en el navegador"
+        required: true
+permissions:
+  contents: read
+jobs:
+  autorizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - name: Guardar la clave
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          GH_SECRETS_TOKEN: ${{ secrets.GH_SECRETS_TOKEN }}
+        run: node altolio/autorizar.mjs
