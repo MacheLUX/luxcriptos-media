@@ -1,0 +1,46 @@
+# El viaje soñado   (toma, segundos)  o  (toma, [(quién, texto, subtítulos, vel, tono)], antes, después, pausa)
+import sys,os
+sys.path.insert(0,'../largo')
+from gui import *
+def L(q,x,s=None,v=1,t=1):return (q,x,s or [x.upper().replace('...','…').rstrip('.')],v,t)
+T=[
+('gancho',[L('oscar','¿Falta mucho?'),L('brisa','Papá... caminamos cuatro metros.',['PAPÁ…','CAMINAMOS CUATRO METROS'])],1.5,1.1,.5),
+('titulo',3.8),
+('cumple',[L('mache','¡Feliz cumple, ma! ¡Abrilo!',['¡FELIZ CUMPLE, MA!','¡ABRILO!'])],1.0,.4,0),
+('sobre',[L('alicia','¿Un viaje? ¡A las Cataratas!',['¿UN VIAJE?','¡A LAS CATARATAS!'])],1.0,.7,0),
+('lloran',3.6),
+('abiel',[L('abiel','En enero hace cuarenta y tres grados.',['EN ENERO HACE','43 GRADOS'])],.7,1.0,0),
+('silencio',[L('mache','Bueno... ¿quién quiere torta?',['BUENO…','¿QUIÉN QUIERE TORTA?'])],1.9,.7,0),
+('valija',[L('oscar','¿Qué llevás ahí?'),L('alicia','Milanesas. Por las dudas.',['MILANESAS','POR LAS DUDAS'])],.5,1.0,.5),
+('avion',[L('oscar','Tranquila. Lo tengo controlado.',['TRANQUILA','LO TENGO CONTROLADO'])],1.4,1.6,0),
+('chau',[L('alicia','¡Chau, Claudio! ¡Comé!',['¡CHAU, CLAUDIO!','¡COMÉ!'])],.9,1.5,0),
+('vuelo',3.4),
+('puerta',[L('brisa','¡Llegamos! ¿Estará fresquito?',['¡LLEGAMOS!','¿ESTARÁ FRESQUITO?'])],.5,2.6,0),
+('monstruo',3.8),
+('campera',[L('brisa','Papá, ¿y la campera?',['PAPÁ…','¿Y LA CAMPERA?']),L('oscar','Por si refresca.')],1.2,1.2,.6),
+('cartel',[L('brisa','Son mil metros. No es nada.',['SON MIL METROS','NO ES NADA'])],.6,1.0,0),
+('lento',5.6),
+('permiso',[L('caracol','Permiso.'),L('oscar','Pase, pase.')],1.0,1.5,.6),
+('clac',3.0),
+('funeral',[L('oscar','Veinte veranos juntos.')],1.3,1.4,0),
+('arreglo',[L('brisa','¡Chicle!'),L('brisa','¡Gomita!'),L('brisa','¡Cinta!')],.3,1.3,1.3),
+('quema',[L('oscar','¡Ay! ¡Quema! ¡Quema!',['¡AY!','¡QUEMA! ¡QUEMA!'])],.5,2.2,0),
+('video',[L('brisa','¡Hola, gente! Acá, con mis papás, que se están derritiendo.',['¡HOLA, GENTE!','ACÁ, CON MIS PAPÁS','QUE SE ESTÁN DERRITIENDO'])],.5,.6,0),
+('derriten',[L('oscar','Alicia... te estás chorreando.',['ALICIA…','TE ESTÁS CHORREANDO']),L('alicia','Vos también, viejo.')],.9,1.6,.6),
+('empuja',[L('brisa','¡Vamos! ¡Falta poco!',['¡VAMOS!','¡FALTA POCO!'])],1.4,1.6,0),
+('espejismo',[L('alicia','Veo... una pileta.',['VEO…','UNA PILETA'])],1.0,1.5,0),
+('mozo',[L('claudio','¿Una limonada... señora?',['¿UNA LIMONADA…','SEÑORA?']),L('alicia','¡Claudio! ¡Mi amor!',['¡CLAUDIO!','¡MI AMOR!'])],1.5,.9,.4),
+('coati',[L('alicia','¿Claudio?')],1.6,1.4,0),
+('robo',[L('alicia','¡Mis milanesas!')],.9,1.2,0),
+('corrida',6.6),
+('frena',2.6),
+('cataratas',6.4),
+('mano',[L('oscar','Feliz cumple, vieja.'),L('alicia','Valió la pena, viejo.')],1.2,1.8,.9),
+('agua',4.2),
+('ojota',[L('oscar','¡Nooo! ¡Esa era la buena!',['¡NOOO!','¡ESA ERA LA BUENA!'])],1.8,1.2,0),
+('vuelta',[L('alicia','Fue el mejor viaje de mi vida.')],1.4,.6,0),
+('otro',[L('mache','¡Y para el año que viene!')],.5,2.2,0),
+('desmayo',2.8),
+('final',[L('claudio','Qué calorcito... ¿no?',['QUÉ CALORCITO…','¿NO?'])],1.6,2.8,0),
+]
+if __name__=='__main__':graba(T)

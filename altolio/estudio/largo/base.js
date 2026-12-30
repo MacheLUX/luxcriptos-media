@@ -1,5 +1,5 @@
 // PIEZAS COMUNES DE LOS CAPÍTULOS LARGOS (1920x1080). Se cargan después de lib, 000, 001 y 002, y antes de LNN/esc.js
-Object.assign(COLT,{oscar:'#cfd8ff',abiel:'#8fe3ff',joel:'#ffd83f',mia:'#ff9ad0',alicia:'#ffb3d1',mache:'#ffffff',brisa:'#ffc37a',pifi:'#ffc4ea',camilo:'#9be8ff',lulu:'#ffb0c4',morita:'#cdb4ff',pepe:'#b6ff9e',rosaura:'#ffb3a1',huevito:'#fff3b0',coro:'#ffd83f',claudio:'#ff8a6b',laisa:'#c9b6ff'});
+Object.assign(COLT,{oscar:'#cfd8ff',abiel:'#8fe3ff',joel:'#ffd83f',mia:'#ff9ad0',alicia:'#ffb3d1',mache:'#ffffff',brisa:'#ffc37a',pifi:'#ffc4ea',camilo:'#9be8ff',lulu:'#ffb0c4',morita:'#cdb4ff',pepe:'#b6ff9e',rosaura:'#ffb3a1',huevito:'#fff3b0',coro:'#ffd83f',claudio:'#ff8a6b',laisa:'#c9b6ff',diego:'#ff9a86',rocio:'#e0c4ff',theo:'#ffef7a',caracol:'#cfe8a0'});
 const cw=(cx,cy,z,s,r=0)=>`<g transform="translate(960 540) rotate(${r}) scale(${z}) translate(${-cx} ${-cy})">${s}</g>`;
 function rayos(t,c1,c2,cx=540,cy=850){let s=R(-1200,-1200,5000,4000,0,c1,0);for(let i=0;i<18;i++){const a=i*20/57.3+t*.5,b=a+10/57.3;s+=P(`M${cx},${cy} L${cx+2600*Math.cos(a)},${cy+2600*Math.sin(a)} L${cx+2600*Math.cos(b)},${cy+2600*Math.sin(b)}Z`,c2,0);}return s;}
 const FULL=(c,x='')=>R(-1200,-1200,5000,4000,0,c,0,x);

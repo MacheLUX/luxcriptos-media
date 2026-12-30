@@ -25,8 +25,8 @@ function patio(t,o={}){const h=o.h||900;let s=`<defs><linearGradient id="cp" x1=
  return s;}
 const sus=(t,i=0)=>({e:1.25+.05*Math.sin(t*20+i),br:26,m:.7+.25*Math.sin(t*22+i*2),r:.5});
 const QUIEN=['joel','mia','camilo','uma','abiel','ale','pifi','brisa','belen','sergy','alicia','oscar','mache'];
-const FN={joel,mia,camilo,uma,abiel,ale,pifi,brisa,belen,sergy,alicia,oscar};
-const ESC={joel:.74,mia:.74,camilo:.7,uma:.78,abiel:.76,ale:1,pifi:.9,brisa:.94,belen:.95,sergy:1.02,alicia:.95,oscar:1,mache:1};
+const FN={joel,mia,camilo,uma,abiel,ale,pifi,brisa,belen,sergy,alicia,oscar,diego,rocio,theo};
+const ESC={joel:.74,mia:.74,camilo:.7,uma:.78,abiel:.76,ale:1,pifi:.9,brisa:.94,belen:.95,sergy:1.02,alicia:.95,oscar:1,mache:1,diego:1.03,rocio:.94,theo:.62};
 // apoya los pies en y; k = tamaño general
 function pj(q,o,x,y,k,r=0,f=1){const kk=k*ESC[q];if(q=='mache'){const t=o.t||0,v=o.v||0,a=v?Math.sin(t*v)*60:0,b=v?-a:0,up=o.bI&&o.bI[1]<-100;
   return `<g transform="translate(${x} ${y-380*kk}) rotate(${r}) scale(${kk*f} ${kk})">`+tio({t,cara:o.cara||'feliz',c:{lx:o.lx||0},lL:`M-65,150 Q${-80+a*.4},240 ${-70+a},${340-Math.max(0,a)*.5}`,fL:[-70+a,345-Math.max(0,a)*.5],lR:`M65,150 Q${80+b*.4},240 ${70+b},${340-Math.max(0,b)*.5}`,fR:[70+b,345-Math.max(0,b)*.5],...(up?{aL:'M-120,-90 Q-270,-110 -240,-260',hL:[-240,-275],aR:'M120,-90 Q270,-110 240,-260',hR:[240,-275]}:{}),...(o.x||{})})+`</g>`;}
