@@ -1,0 +1,14 @@
+fr/
+fr_v/
+st/
+voz/
+*.wav
+p*.html
+m.html
+h.jpg
+r0
+r1
+log_voz
+t*.json
+v2.json
+__pycache__/

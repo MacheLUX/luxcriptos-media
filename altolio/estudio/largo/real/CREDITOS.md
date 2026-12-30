@@ -1,0 +1,41 @@
+# Sonidos reales usados en Alto Lío
+
+Todos son de dominio público (CC0) y salen de freesound.org, a través de la colección ESC-50. No piden atribución; se listan igual, por prolijidad.
+
+- gallo1: "Rooster - Crow 2 - 96kHz.wav", de JarredGibb, http://www.freesound.org/people/JarredGibb/sounds/233160/
+- gallo2: "brahma-rooster.wav", de signorvaso, http://www.freesound.org/people/signorvaso/sounds/154957/
+- gallo3: "rooster.wav", de bob58, http://www.freesound.org/people/bob58/sounds/164859/
+- gallo4: "rooster_crows_outside.aif", de jsbarrett, http://www.freesound.org/people/jsbarrett/sounds/200339/
+- gallina1: "Chickens in the hen house, in a farm in the south of Patagonia", de felix.blume, http://www.freesound.org/people/felix.blume/sounds/187549/
+- gallina2: "Chickens in the hen house, in a farm in the south of Patagonia", de felix.blume, http://www.freesound.org/people/felix.blume/sounds/187549/
+- cacareo: "Polish hen cackling.wav", de eksaa, http://www.freesound.org/people/eksaa/sounds/232495/
+- charla: "chicken_chatter.aif", de jsbarrett, http://www.freesound.org/people/jsbarrett/sounds/200330/
+- perro: "Dog Bark 4.wav", de esperri, http://www.freesound.org/people/esperri/sounds/118964/
+- perro2: "MABEL 1.aif", de Bobby Beck, http://www.freesound.org/people/Bobby%20Beck/sounds/32318/
+- ronca1: "Snoring", de Erik Pritzens, http://www.freesound.org/people/Erik%20Pritzens/sounds/151557/
+- ronca2: "snore.wav", de sirplus, http://www.freesound.org/people/sirplus/sounds/20545/
+- puerta1: "CrDr_007.wav", de tec studios, http://www.freesound.org/people/tec%20studios/sounds/107122/
+- puerta2: "creaking door.wav", de Bratok999, http://www.freesound.org/people/Bratok999/sounds/173568/
+- puerta3: "door hinge squeak creak o,c.aiff", de kyles, http://www.freesound.org/people/kyles/sounds/51805/
+- portazo: "Door Open and Close - Close Mic.wav", de E-Audio, http://www.freesound.org/people/E-Audio/sounds/118624/
+- risamala: "evil-laugh.wav", de dlovere, http://www.freesound.org/people/dlovere/sounds/167571/
+- risanena: "Young girl laughing uncontrollably.mp3", de caculo, http://www.freesound.org/people/caculo/sounds/164243/
+- risa: "Laugh.wav", de JulieBaka, http://www.freesound.org/people/JulieBaka/sounds/181599/
+- bebe1: "01 baby crying hard and long.wav", de PickleJones, http://www.freesound.org/people/PickleJones/sounds/151080/
+- bebe2: "babys crying.mp3", de winsx87, http://www.freesound.org/people/winsx87/sounds/152007/
+- grillos: "Crickets calling at night, UK", de icuttv, http://www.freesound.org/people/icuttv/sounds/181362/
+- pajaros: "bird chirps.wav", de keweldog, http://www.freesound.org/people/keweldog/sounds/181132/
+- pajaros2: "general birdsong.wav", de keweldog, http://www.freesound.org/people/keweldog/sounds/223127/
+- viento: "wind3.wav", de eliasheuninck, http://www.freesound.org/people/eliasheuninck/sounds/29532/
+- trueno: "Lightening.wav", de chrscrwfrd18, http://www.freesound.org/people/chrscrwfrd18/sounds/156999/
+- trueno2: "Thunder.wav", de chrscrwfrd18, http://www.freesound.org/people/chrscrwfrd18/sounds/156993/
+- fuego: "Fire Crackling 01.wav", de kingsrow, http://www.freesound.org/people/kingsrow/sounds/181563/
+- vidrio: "Glass Break", de avrahamy, http://www.freesound.org/people/avrahamy/sounds/141563/
+- aplauso: "Clapping, Medium Audience, slow to fast.wav", de issalcake, http://www.freesound.org/people/issalcake/sounds/115920/
+- sorbo: "gulps.wav", de SGAK, http://www.freesound.org/people/SGAK/sounds/87565/
+- teclas: "Keyboard Typing.wav", de jpkweli, http://www.freesound.org/people/jpkweli/sounds/154781/
+- paso: "wooden panel footstep 3", de Yoyodaman234, http://www.freesound.org/people/Yoyodaman234/sounds/223162/
+- golpes: "Knock on door.mp3", de payattention, http://www.freesound.org/people/payattention/sounds/81001/
+- jadeo: "female deep breathing.aif", de Walter_Odington, http://www.freesound.org/people/Walter_Odington/sounds/18631/
+- risasgrupo: "laughs2.wav", de sagetyrtle, http://www.freesound.org/people/sagetyrtle/sounds/36164/
+- comida: armado con pulsos sueltos de "cacareo" y "gallina2", bajados de tono (llamado del gallo a los pollitos)
