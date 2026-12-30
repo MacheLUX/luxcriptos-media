@@ -17,9 +17,9 @@ Copiar `estudio/001/` a `estudio/NNN/`, escribir la historia en `voz.py`, dibuja
 - `ninos: true` en todos los dibujitos.
 
 ## Elenco (ver `estudio/elenco.png`)
-- **Joel**, `joel(o)`: el nene, protagonista. Exagera todo y tiene ideas locas. Voz `ef_dora`, +4 tonos, velocidad 1.0.
-- **Alicia**, `alicia(o)`: la abuela. Dulce, pero la descubre siempre. Voz `ef_dora`, -2,5 tonos, velocidad 0.9.
-- **Mache**, `mache(o)`: el que se la da de valiente y se asusta primero. Voz `em_alex`, sin cambio de tono.
+- **Joel**, `joel(o)`: el nene, protagonista. Todo un personaje y re inocente: se cree cualquier cosa y la cuenta exagerada, con total sinceridad. El humor sale de su lógica, nunca de burlarse de él. Voz `ef_dora`, +4 tonos, velocidad 1.0.
+- **Alicia**, `alicia(o)`: la abuela. Re servicial y exagerada con los nietos: ofrece comida para veinte, abriga en pleno verano, corre a ayudar aunque nadie la llame. Voz `ef_dora`, -2,5 tonos, velocidad 0.9.
+- **Mache**, `mache(o)`: jodón, le encanta jugar con los nenes y hacerles bromas buenas; casi siempre la broma le termina saliendo al revés. Voz `em_alex`, sin cambio de tono.
 - **Zapi**, `esc(o)`, y **Caracol**, `cara0(o)` (están en `estudio/001/esc.js`).
 - **Laisa**, `laisa(o)`: la perra dóberman de la familia. Grandota, mimosa y buenaza. No habla: ladra y hace caras. Nunca muerde ni da miedo. Tamaño al lado de Mache: escala .8.
 - **Claudio**, `claudio(o)`: el gallo blanco. Se cree el jefe del patio y canta a cualquier hora. Puede hablar (voz `em_alex`, +2 tonos, velocidad 1.05) o solo cacarear. Escala .5. Siempre suelto en el patio, sin cadenas ni jaulas, y nada de peleas de gallos.
