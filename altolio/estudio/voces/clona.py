@@ -9,7 +9,7 @@ torch.set_num_threads(2)
 CFG=json.load(open(V+'/elegidas.json'))
 m=Qwen3TTSModel.from_pretrained(os.environ.get('QWEN','Qwen/Qwen3-TTS-12Hz-0.6B-Base'),device_map='cpu',dtype=torch.bfloat16)
 W=WhisperModel('small',device='cpu',compute_type='int8')
-FAC={'joel':1.07,'mia':1.16,'uma':1.2,'alicia':.96,'mache':.9,'belen':.96}  # tamaño de voz: cambia tono y timbre juntos, sin vocoder
+FAC={'joel':1.07,'mia':1.16,'uma':1.2,'alicia':.96,'mache':.9,'belen':.96,'brisa':.87,'pifi':.86,'abiel':1.14,'ale':.93,'rocio':.98,'theo':1.03}  # tamaño de voz: cambia tono y timbre juntos, sin vocoder
 AL={'pepe':'loro','lulu':'loro','morita':'loro'};PR={}
 def prompt(q):
     k=AL.get(q,q)
