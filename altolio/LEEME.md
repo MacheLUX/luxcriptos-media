@@ -1,5 +1,7 @@
 > **ESTILO VIGENTE (aprobado por el dueño el 30/12/2026):** el de `estudio/002/`, explicado al final en "ESTILO NUEVO". Si algo de más arriba lo contradice (voces Kokoro `ef_dora`/`em_alex`, narrador, base `000`/`001`, duración), vale lo del final. Le hizo gracia sobre todo el remate: cuidar siempre el final.
 
+> **Número 003 reservado (30/12/2026):** el dueño pidió un capítulo de Navidad y se está haciendo aparte (`cola/003-*`, `estudio/003/`). La tarea diaria usa 004 en adelante y no hace nada de Navidad, pileta ni dolor de panza.
+
 # ALTO LÍO · canal de YouTube (@AltoLioOk)
 Dibujitos cortos para chicos, uno por día. Este repo es PÚBLICO: nunca subir claves, datos ni fotos de la familia.
 
@@ -76,4 +78,4 @@ Duración 30 a 60 s. Modelo a seguir: `estudio/002/` ("El gallo no me devuelve l
 7. Oscar contra la reposera (Oscar, Mache): nadie logra abrirla; Joel la abre con un dedo.
 8. Uñas frescas (Pifi, Laisa): no puede tocar nada por un minuto y justo la perra quiere mimos.
 9. Un tiro más (Ale, los loros): la pelota cae en todos lados menos en el aro, hasta que emboca Morita durmiendo.
-10. La pileta está "tibia" (Sergy, Belén, Mía): todos fingen que no está helada.
+10. (esperar unas semanas: el 003 ya usa la pileta) La pileta está "tibia" (Sergy, Belén, Mía): todos fingen que no está helada.
