@@ -1,0 +1,20 @@
+# Prueba Instagram @luxcriptos sin publicar y guarda la clave que no vence. Usar después de pegar un IG_TOKEN nuevo.
+name: Instagram clave
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  clave:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          GH_SECRETS_TOKEN: ${{ secrets.GH_SECRETS_TOKEN }}
+          IMAGEN: https://cdn.jsdelivr.net/gh/${{ github.repository }}@${{ github.sha }}/docentes/img/p0.jpg
+        run: node studio/ig_clave.mjs
