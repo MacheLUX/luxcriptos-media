@@ -71,3 +71,4 @@ extras	binance	video	Estas operaciones no las abrí yo 👀	videos/extras/bot-lu
 2026-12-30	tiktok	borrador	Las etapas de una operación 🎢	videos/2026-12-30/2026-12-30-etapas-de-una-operacion.mp4	v_inbox_file~v2.7725259185541482497
 2026-12-30	binance	video	Las etapas de una operación 🎢	videos/2026-12-30/2026-12-30-etapas-de-una-operacion.mp4	404627285234409
 2026-12-31	binance	texto	$ETH: así terminó el desafío del 29/12 👀	binance/2026-12-31/serie.txt	404664629687351
+2026-12-31	binance	texto	$TAO sube 3,2% en 24 horas 👀	binance/2026-12-31/tendencia.txt	404935734685239
