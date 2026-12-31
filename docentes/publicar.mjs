@@ -19,6 +19,7 @@ else {
   console.log("Cuentas de Instagram que alcanza el permiso: " + (l.map((x) => "@" + x.username).join(", ") || "ninguna por página"));
   id = l.find((x) => x.username === CUENTA)?.id;
 }
+if (!id && E.AUTO) { console.log("::warning::Falta conectar @" + CUENTA + ": hoy no se publica."); process.exit(0); }
 if (!id) fin("El permiso actual no llega a @" + CUENTA + ". Hay que pasarla a profesional, vincularla a una página de Facebook y dar el permiso.");
 console.log("✓ Conectado a @" + CUENTA);
 if (prueba) process.exit(0);
