@@ -1,0 +1,88 @@
+{
+ "id": "14-frases-del-aula",
+ "cat": "comunidad",
+ "tema": "papel",
+ "placas": [
+  {
+   "t": "lista",
+   "et": "Completá la colección",
+   "h": "Frases que *escuchaste mil veces*",
+   "items": [
+    {
+     "e": "🖍️",
+     "x": "«¿Alguien tiene un fibrón que ande?»"
+    },
+    {
+     "e": "✏️",
+     "x": "«Profe, ¿con lápiz o lapicera?»"
+    },
+    {
+     "e": "📓",
+     "x": "«¿Hay que copiar esto?»"
+    },
+    {
+     "e": "🌙",
+     "x": "«Corrijo el finde, seguro»"
+    }
+   ]
+  }
+ ],
+ "historia": {
+  "t": "texto",
+  "et": "Te leemos",
+  "h": "¿Cuál es la frase que *más repetís* en el aula?",
+  "p": "Contala en la última publicación 👆"
+ },
+ "texto": "Bingo del aula 🎯 Si escuchaste las cuatro, ganaste (un café frío).\n\n¿Qué frase falta? Dejala en los comentarios 👇\n\nwww.luxdocentes.com\n\n#docentes #docentesargentinos #maestras #profesores #docentescaba #humordocente",
+ "texto_tiktok": "Bingo del aula 🎯 ¿Qué frase falta? 👇\n\n#docentes #docentesargentinos #maestras #profesores #docentescaba",
+ "video": {
+  "voz": "profe",
+  "escenas": [
+   {
+    "t": "gancho",
+    "tema": "rojo",
+    "h": "*Bingo* del aula",
+    "voz": "Jugamos al bingo del aula."
+   },
+   {
+    "t": "texto",
+    "tema": "violeta",
+    "h": "«¿Alguien tiene un *fibrón* que ande?»",
+    "voz": "Uno: ¿alguien tiene un fibrón que ande?"
+   },
+   {
+    "t": "texto",
+    "tema": "azul",
+    "h": "«Profe, ¿con *lápiz* o lapicera?»",
+    "voz": "Dos: profe, ¿con lápiz o con lapicera?"
+   },
+   {
+    "t": "texto",
+    "tema": "verde",
+    "h": "«¿Hay que *copiar* esto?»",
+    "voz": "Tres: ¿hay que copiar esto?"
+   },
+   {
+    "t": "texto",
+    "tema": "violeta",
+    "h": "«Corrijo *el finde*, seguro»",
+    "voz": "Cuatro, y es tuya: corrijo el fin de semana, seguro.",
+    "sub": "Cuatro, y es tuya: corrijo el finde, seguro."
+   },
+   {
+    "t": "texto",
+    "tema": "rojo",
+    "h": "¿Qué frase *falta*?",
+    "voz": "¿Qué frase falta? Escribila en los comentarios."
+   },
+   {
+    "t": "cierre",
+    "tema": "azul",
+    "h": "Más tiempo *para vos*",
+    "p": "Conocé LUX Docentes",
+    "voz": "Conocé Lux Docentes. Entrá a lux docentes punto com.",
+    "sub": "Conocé Lux Docentes. Entrá a luxdocentes.com."
+   }
+  ]
+ }
+}

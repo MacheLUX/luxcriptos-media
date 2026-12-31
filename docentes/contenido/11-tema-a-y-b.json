@@ -1,0 +1,127 @@
+{
+ "id": "11-tema-a-y-b",
+ "sale": "2027-01-03",
+ "cat": "lux",
+ "tema": "violeta",
+ "placas": [
+  {
+   "t": "portada",
+   "et": "Herramienta",
+   "h": "¿Dos temas para *que no se copien*?",
+   "p": "Pedilos con tus palabras."
+  },
+  {
+   "t": "texto",
+   "et": "Vos pedís",
+   "h": "«Evaluación de fracciones para 5.º, *tema A y tema B*»",
+   "p": "Así, como se lo dirías a un colega."
+  },
+  {
+   "t": "lista",
+   "h": "Ojo antes de *imprimir*",
+   "items": [
+    {
+     "e": "🔎",
+     "x": "Leé las dos consignas enteras"
+    },
+    {
+     "e": "⚖️",
+     "x": "Fijate que tengan la misma dificultad"
+    },
+    {
+     "e": "🧩",
+     "x": "Adaptalas a tu grupo"
+    },
+    {
+     "e": "✏️",
+     "x": "Resolvelas vos una vez"
+    }
+   ]
+  },
+  {
+   "t": "cierre",
+   "h": "Probalo con *tu próximo tema*",
+   "p": "El Asistente IA de LUX Docentes arma el borrador y vos revisás."
+  }
+ ],
+ "historia": {
+  "t": "texto",
+  "et": "Para profes",
+  "h": "Tema A y tema B, *pidiéndolo con tus palabras*",
+  "p": "Mirá la última publicación 👆"
+ },
+ "texto": "Tema A y tema B sin escribir todo dos veces 📝\n\nEn el Asistente IA de LUX Docentes lo pedís con tus palabras y te arma el borrador de la evaluación.\n\nAntes de imprimir:\n🔎 Leé las dos versiones enteras\n⚖️ Fijate que tengan la misma dificultad\n🧩 Adaptalas a tu grupo\n\nConocelo gratis en www.luxdocentes.com\n\n¿De qué materia la pedirías primero? 👇\n\n#docentes #docentesargentinos #maestras #profesores #docentescaba",
+ "texto_tiktok": "¿Tema A y tema B? Pedilos con tus palabras 📝 ¿De qué materia? 👇\n\n#docentes #docentesargentinos #maestras #profesores #docentescaba",
+ "video": {
+  "voz": "profe",
+  "escenas": [
+   {
+    "t": "gancho",
+    "tema": "rojo",
+    "h": "¿Tema A y *tema B*?",
+    "voz": "¿Tenés que armar tema a y tema be?",
+    "sub": "¿Tenés que armar tema A y tema B?"
+   },
+   {
+    "t": "texto",
+    "tema": "violeta",
+    "h": "Escribir todo *dos veces* cansa",
+    "voz": "Escribir la misma evaluación dos veces cansa un montón."
+   },
+   {
+    "t": "pantalla",
+    "tema": "verde",
+    "h": "Abrís el *asistente*",
+    "pantalla": "ia-inicio",
+    "foco": [
+     50,
+     30
+    ],
+    "zoom": 1.1,
+    "voz": "Abrís el asistente de Lux Docentes."
+   },
+   {
+    "t": "pantalla",
+    "tema": "verde",
+    "h": "Evaluación en *tema A y B*",
+    "pantalla": "ia-inicio",
+    "foco": [
+     72,
+     40
+    ],
+    "zoom": 1.45,
+    "voz": "Y le pedís una evaluación en tema a y be.",
+    "toque": 1,
+    "sub": "Y le pedís una evaluación en tema A y B."
+   },
+   {
+    "t": "lista",
+    "tema": "azul",
+    "h": "Vos *revisás*",
+    "items": [
+     {
+      "e": "🔎",
+      "x": "Las consignas"
+     },
+     {
+      "e": "⚖️",
+      "x": "La dificultad"
+     },
+     {
+      "e": "🧩",
+      "x": "Tu grupo"
+     }
+    ],
+    "voz": "Después revisás las consignas, la dificultad y la adaptás a tu grupo."
+   },
+   {
+    "t": "cierre",
+    "tema": "azul",
+    "h": "Probalo *gratis*",
+    "p": "Seguinos para más",
+    "voz": "Conocé Lux Docentes. Entrá a lux docentes punto com.",
+    "sub": "Conocé Lux Docentes. Entrá a luxdocentes.com."
+   }
+  ]
+ }
+}

@@ -1,0 +1,83 @@
+{
+ "id": "13-mis-licencias",
+ "cat": "lux",
+ "reel": true,
+ "tema": "rojo",
+ "historia": {
+  "t": "texto",
+  "et": "Herramienta",
+  "h": "¿Sabés cuántos días de licencia *usaste este año*?",
+  "p": "Anotalos en Mis licencias, en LUX Docentes."
+ },
+ "texto": "¿Cuántos días de licencia usaste este año? 🤔\n\nEn «Mis licencias» de LUX Docentes llevás tu propio registro:\n\n🗓️ Desde y hasta\n🔢 Cuántos días\n📄 Lo bajás en PDF o Excel\n\nEs un registro personal: no reemplaza ningún trámite oficial.\n\nConocelo gratis en www.luxdocentes.com\n\n¿Vos dónde lo anotás? 👇\n\n#docentes #docentesargentinos #maestras #profesores #docentescaba",
+ "texto_tiktok": "¿Cuántos días de licencia usaste? Llevá tu propio registro 🗓️\n\n#docentes #docentesargentinos #maestras #profesores #docentescaba",
+ "video": {
+  "voz": "profe",
+  "escenas": [
+   {
+    "t": "gancho",
+    "tema": "rojo",
+    "h": "¿Cuántos días de licencia *usaste*?",
+    "voz": "¿Sabés cuántos días de licencia usaste este año?"
+   },
+   {
+    "t": "texto",
+    "tema": "violeta",
+    "h": "Y empezás a *buscar papeles*",
+    "voz": "Y ahí empezás a buscar papeles, fotos y mensajes."
+   },
+   {
+    "t": "pantalla",
+    "tema": "verde",
+    "h": "*Mis licencias*",
+    "pantalla": "licencias",
+    "foco": [
+     35,
+     15
+    ],
+    "zoom": 1.15,
+    "voz": "En Lux Docentes tenés un lugar para anotarlas."
+   },
+   {
+    "t": "pantalla",
+    "tema": "verde",
+    "h": "Cargás cada *licencia*",
+    "pantalla": "licencias",
+    "foco": [
+     75,
+     29
+    ],
+    "zoom": 1.45,
+    "voz": "Cargás cada licencia con sus fechas.",
+    "toque": 1
+   },
+   {
+    "t": "pantalla",
+    "tema": "verde",
+    "h": "Todo *en una tabla*",
+    "pantalla": "licencias",
+    "foco": [
+     35,
+     42
+    ],
+    "zoom": 1.3,
+    "voz": "Y ves desde cuándo, hasta cuándo y cuántos días."
+   },
+   {
+    "t": "texto",
+    "tema": "azul",
+    "h": "Es *tu registro*",
+    "voz": "Ojo, es tu registro personal. No reemplaza el trámite oficial.",
+    "et": "Ojo"
+   },
+   {
+    "t": "cierre",
+    "tema": "azul",
+    "h": "Anotalas *desde hoy*",
+    "p": "Gratis para docentes",
+    "voz": "Probalo gratis en lux docentes punto com.",
+    "sub": "Probalo gratis en luxdocentes.com."
+   }
+  ]
+ }
+}

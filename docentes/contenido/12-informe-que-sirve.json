@@ -1,0 +1,155 @@
+{
+ "id": "12-informe-que-sirve",
+ "cat": "consejo",
+ "tema": "azul",
+ "placas": [
+  {
+   "t": "portada",
+   "et": "Consejo entre colegas",
+   "h": "Un informe que *sí dice algo*",
+   "p": "Cuatro partes para que no quede en «le cuesta»."
+  },
+  {
+   "t": "lista",
+   "h": "Las *cuatro partes*",
+   "items": [
+    {
+     "e": "1️⃣",
+     "x": "Qué observaste",
+     "s": "Un hecho concreto, sin etiquetas"
+    },
+    {
+     "e": "2️⃣",
+     "x": "En qué situación",
+     "s": "En grupo, solo, al leer, al exponer"
+    },
+    {
+     "e": "3️⃣",
+     "x": "Qué probaste",
+     "s": "La ayuda que le diste"
+    },
+    {
+     "e": "4️⃣",
+     "x": "Cómo sigue",
+     "s": "El próximo paso"
+    }
+   ]
+  },
+  {
+   "t": "compara",
+   "h": "Mismo alumno, *otro informe*",
+   "a": {
+    "h": "Flojo",
+    "items": [
+     "«Le cuesta concentrarse»"
+    ]
+   },
+   "b": {
+    "h": "Mejor",
+    "items": [
+     "«En trabajos individuales largos deja la consigna por la mitad. Con pasos cortos, la termina.»"
+    ]
+   }
+  },
+  {
+   "t": "cierre",
+   "h": "Guardalo para el *cierre*",
+   "p": "Y mandáselo a quien escribe informes a último momento."
+  }
+ ],
+ "historia": {
+  "t": "lista",
+  "et": "Informes",
+  "h": "Que no quede en *«le cuesta»*",
+  "items": [
+   {
+    "e": "1️⃣",
+    "x": "Qué observaste"
+   },
+   {
+    "e": "2️⃣",
+    "x": "En qué situación"
+   },
+   {
+    "e": "3️⃣",
+    "x": "Qué probaste"
+   },
+   {
+    "e": "4️⃣",
+    "x": "Cómo sigue"
+   }
+  ]
+ },
+ "texto": "Para que un informe no quede en «le cuesta» ✍️\n\n1️⃣ Qué observaste: un hecho concreto\n2️⃣ En qué situación pasa\n3️⃣ Qué probaste\n4️⃣ Cómo sigue\n\nEl Asistente IA de LUX Docentes te ayuda a armar el borrador con los datos que cargaste, y vos lo revisás. Conocelo en www.luxdocentes.com\n\n¿Qué frase de informe ya no querés leer más? 👇\n\n#docentes #docentesargentinos #maestras #profesores #docentescaba",
+ "texto_tiktok": "Informes que no queden en «le cuesta» ✍️ ¿Qué frase ya no querés leer más? 👇\n\n#docentes #docentesargentinos #maestras #profesores #docentescaba",
+ "video": {
+  "voz": "profesor",
+  "escenas": [
+   {
+    "t": "gancho",
+    "tema": "violeta",
+    "h": "Basta de *«le cuesta»*",
+    "voz": "Basta de escribir solamente: le cuesta."
+   },
+   {
+    "t": "texto",
+    "tema": "azul",
+    "h": "Un buen informe tiene *cuatro partes*",
+    "voz": "Un informe que sirve tiene cuatro partes."
+   },
+   {
+    "t": "lista",
+    "tema": "verde",
+    "h": "Primero",
+    "items": [
+     {
+      "e": "1️⃣",
+      "x": "Qué observaste"
+     },
+     {
+      "e": "2️⃣",
+      "x": "En qué situación"
+     }
+    ],
+    "voz": "Primero, qué observaste y en qué situación pasó."
+   },
+   {
+    "t": "lista",
+    "tema": "azul",
+    "h": "Después",
+    "items": [
+     {
+      "e": "3️⃣",
+      "x": "Qué probaste"
+     },
+     {
+      "e": "4️⃣",
+      "x": "Cómo sigue"
+     }
+    ],
+    "voz": "Después, qué ayuda probaste y cómo va a seguir."
+   },
+   {
+    "t": "texto",
+    "tema": "violeta",
+    "h": "«Con *pasos cortos*, termina la consigna»",
+    "voz": "Por ejemplo: con pasos cortos, termina la consigna.",
+    "et": "Ejemplo"
+   },
+   {
+    "t": "texto",
+    "tema": "rojo",
+    "h": "Guardalo para *el cierre*",
+    "voz": "Guardá este video para cuando te toque el cierre."
+   },
+   {
+    "t": "cierre",
+    "tema": "azul",
+    "h": "Menos vueltas, *mejores informes*",
+    "p": "Conocé LUX Docentes",
+    "voz": "Conocé Lux Docentes. Entrá a lux docentes punto com.",
+    "sub": "Conocé Lux Docentes. Entrá a luxdocentes.com."
+   }
+  ]
+ }
+}
