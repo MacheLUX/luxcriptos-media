@@ -1,0 +1,35 @@
+# LUX DOCENTES · Instagram @lux.docentes: una publicación y una historia por día (docentes/cola.json).
+name: LUX Docentes Instagram
+on:
+  schedule:
+    - cron: "10 21 * * *"  # 18:10 ARG (GitHub puede atrasarse)
+  workflow_dispatch:
+    inputs:
+      modo: { description: "probar o publicar", default: "probar", type: choice, options: [probar, publicar] }
+      cantidad: { description: "Cuántas publicar (1 a 3)", default: "1" }
+permissions:
+  contents: write
+concurrency: docentes-instagram
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - name: Publicar
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          DOCENTES_IG_TOKEN: ${{ secrets.DOCENTES_IG_TOKEN }}
+          MODO: ${{ github.event_name == 'schedule' && 'publicar' || inputs.modo }}
+          AUTO: ${{ github.event_name == 'schedule' && '1' || '' }}
+          CANTIDAD: ${{ inputs.cantidad }}
+        run: node docentes/publicar.mjs
+      - name: Anotar
+        if: always()
+        run: |
+          [ -f docentes/publicados.txt ] || exit 0
+          git config user.name "LUX DOCENTES"; git config user.email "lux-docentes@users.noreply.github.com"
+          git add docentes/publicados.txt; git commit -qm "Registro LUX Docentes" || exit 0
+          git pull -q --rebase && git push -q

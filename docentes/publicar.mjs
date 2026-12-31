@@ -1,0 +1,43 @@
+// LUX DOCENTES · Publica en Instagram @lux.docentes lo que está en docentes/cola.json (una publicación y su historia por día).
+// Usa DOCENTES_IG_TOKEN y, si no está, IG_TOKEN (el mismo permiso de LUX). Busca la cuenta por NOMBRE: si no la encuentra, no publica nada en ningún lado.
+import fs from "node:fs";
+import { execSync } from "node:child_process";
+const E = process.env, CUENTA = "lux.docentes", REG = "docentes/publicados.txt";
+const TK = (E.DOCENTES_IG_TOKEN || E.IG_TOKEN || "").trim(), prueba = E.MODO !== "publicar";
+const fin = (m) => { console.log("::error::" + m); process.exit(1); };
+if (!TK) fin("Falta la clave");
+const IG = TK.startsWith("IG"), G = (IG ? "https://graph.instagram.com" : "https://graph.facebook.com") + "/v21.0/";
+const get = async (p, q = {}) => (await fetch(G + p + "?" + new URLSearchParams({ ...q, access_token: TK }))).json();
+const post = async (p, b) => (await fetch(G + p, { method: "POST", body: new URLSearchParams({ ...b, access_token: TK }) })).json();
+const err = (r) => (r.error?.message || JSON.stringify(r)).slice(0, 200);
+let id = null;
+if (IG) { const r = await get("me", { fields: "user_id,username" }); if (r.username === CUENTA) id = r.user_id; else if (r.error) fin(err(r)); }
+else {
+  const r = await get("me/accounts", { fields: "instagram_business_account{id,username}", limit: "100" });
+  if (r.error) console.log("Páginas: " + err(r));
+  const l = (r.data || []).map((p) => p.instagram_business_account).filter(Boolean);
+  console.log("Cuentas de Instagram que alcanza el permiso: " + (l.map((x) => "@" + x.username).join(", ") || "ninguna por página"));
+  id = l.find((x) => x.username === CUENTA)?.id;
+}
+if (!id) fin("El permiso actual no llega a @" + CUENTA + ". Hay que pasarla a profesional, vincularla a una página de Facebook y dar el permiso.");
+console.log("✓ Conectado a @" + CUENTA);
+if (prueba) process.exit(0);
+const hoy = new Date(Date.now() - 3 * 3600e3).toISOString().slice(0, 10), reg = fs.existsSync(REG) ? fs.readFileSync(REG, "utf8") : "";
+const Q = JSON.parse(fs.readFileSync("docentes/cola.json", "utf8")), n = Math.max(1, Math.min(3, +(E.CANTIDAD || 1)));
+if (E.AUTO && reg.includes(hoy + "\tpublicacion\t")) { console.log("Hoy ya se publicó"); process.exit(0); }
+const sha = execSync("git rev-parse HEAD").toString().trim(), url = (f) => `https://cdn.jsdelivr.net/gh/${E.GITHUB_REPOSITORY}@${sha}/docentes/img/${f}`;
+const crear = async (b) => { const c = await post(id + "/media", b); if (!c.id) throw new Error(err(c));
+  for (let i = 0; i < 30; i++) { const s = await get(c.id, { fields: "status_code" }); if (s.status_code === "FINISHED") return c.id; if (s.status_code === "ERROR") throw new Error("imagen rechazada"); await new Promise((r) => setTimeout(r, 3000)); } throw new Error("demoró demasiado"); };
+const sale = async (c) => { const p = await post(id + "/media_publish", { creation_id: c }); if (!p.id) throw new Error(err(p)); return p.id; };
+const anota = (t, q, x) => { fs.appendFileSync(REG, [hoy, t, q, x].join("\t") + "\n"); console.log("✓ " + t + " " + q); };
+let mal = 0;
+for (const q of Q.filter((q) => !reg.includes("\tpublicacion\t" + q.id + "\t")).slice(0, n)) {
+  try {
+    let c;
+    if (q.img.length > 1) { const h = []; for (const f of q.img) h.push(await crear({ image_url: url(f), is_carousel_item: "true" })); c = await crear({ media_type: "CAROUSEL", children: h.join(","), caption: q.texto }); }
+    else c = await crear({ image_url: url(q.img[0]), caption: q.texto });
+    anota("publicacion", q.id, await sale(c));
+    if (q.historia) anota("historia", q.id, await sale(await crear({ media_type: "STORIES", image_url: url(q.historia) })));
+  } catch (e) { mal = 1; console.log("::error::" + q.id + ": " + e.message); }
+}
+process.exit(mal);
