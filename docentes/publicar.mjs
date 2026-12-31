@@ -13,16 +13,27 @@ const err = (r) => (r.error?.message || JSON.stringify(r)).slice(0, 200);
 let id = null;
 if (IG) { const r = await get("me", { fields: "user_id,username" }); if (r.username === CUENTA) id = r.user_id; else if (r.error) fin(err(r)); }
 else {
-  const r = await get("me/accounts", { fields: "instagram_business_account{id,username}", limit: "100" });
-  if (r.error) console.log("Páginas: " + err(r));
-  const l = (r.data || []).map((p) => p.instagram_business_account).filter(Boolean);
+  const r = await get("me/accounts", { fields: "access_token,instagram_business_account{id,username}", limit: "100" });
+  // La clave puede ser de la página (no vence) o de la persona (60 días).
+  const yo = r.data ? null : await get("me", { fields: "instagram_business_account{id,username}" });
+  if (yo?.error) console.log("Permiso: " + err(yo));
+  const pag = r.data || (yo?.instagram_business_account ? [yo] : []);
+  const l = pag.map((p) => p.instagram_business_account).filter(Boolean);
   console.log("Cuentas de Instagram que alcanza el permiso: " + (l.map((x) => "@" + x.username).join(", ") || "ninguna por página"));
   id = l.find((x) => x.username === CUENTA)?.id;
+  const vence = async (t) => { const d = (await get("debug_token", { input_token: t })).data || {}; const f = (n) => n === 0 ? "no vence" : n ? new Date(n * 1000).toISOString().slice(0, 10) : "?"; return { cero: d.expires_at === 0, txt: `${f(d.expires_at)} (datos: ${f(d.data_access_expires_at)})` }; };
+  console.log("Vencimiento de la clave: " + (await vence(TK)).txt);
+  // Se guarda la clave de la página, que no vence a los 60 días.
+  const pt = r.data?.find((p) => p.instagram_business_account?.username === CUENTA)?.access_token;
+  if (pt && E.DOCENTES_IG_TOKEN && E.GH_SECRETS_TOKEN) {
+    console.log("::add-mask::" + pt);
+    const v = await vence(pt); console.log("Clave de la página: " + v.txt);
+    if (v.cero) try { execSync(`gh secret set DOCENTES_IG_TOKEN --repo ${E.GITHUB_REPOSITORY}`, { input: pt, env: { ...E, GH_TOKEN: E.GH_SECRETS_TOKEN.trim() }, stdio: ["pipe", "ignore", "ignore"] }); console.log("✓ Guardada la clave que no vence"); } catch { console.log("::warning::No se pudo guardar la clave de la página"); }
+  }
 }
 if (!id && E.AUTO) { console.log("::warning::Falta conectar @" + CUENTA + ": hoy no se publica."); process.exit(0); }
 if (!id) fin("El permiso actual no llega a @" + CUENTA + ". Hay que pasarla a profesional, vincularla a una página de Facebook y dar el permiso.");
 console.log("✓ Conectado a @" + CUENTA);
-if (prueba) process.exit(0);
 const hoy = new Date(Date.now() - 3 * 3600e3).toISOString().slice(0, 10), reg = fs.existsSync(REG) ? fs.readFileSync(REG, "utf8") : "";
 const Q = JSON.parse(fs.readFileSync("docentes/cola.json", "utf8")), n = Math.max(1, Math.min(3, +(E.CANTIDAD || 1)));
 if (E.AUTO && reg.includes(hoy + "\tpublicacion\t")) { console.log("Hoy ya se publicó"); process.exit(0); }
@@ -31,6 +42,13 @@ const crear = async (b) => { const c = await post(id + "/media", b); if (!c.id) 
   for (let i = 0; i < 30; i++) { const s = await get(c.id, { fields: "status_code" }); if (s.status_code === "FINISHED") return c.id; if (s.status_code === "ERROR") throw new Error("imagen rechazada"); await new Promise((r) => setTimeout(r, 3000)); } throw new Error("demoró demasiado"); };
 const sale = async (c) => { const p = await post(id + "/media_publish", { creation_id: c }); if (!p.id) throw new Error(err(p)); return p.id; };
 const anota = (t, q, x) => { fs.appendFileSync(REG, [hoy, t, q, x].join("\t") + "\n"); console.log("✓ " + t + " " + q); };
+const falta = Q.filter((q) => !reg.includes("\tpublicacion\t" + q.id + "\t"));
+if (falta.length < 3) console.log("::warning::Quedan " + falta.length + " publicaciones preparadas");
+if (prueba) { // carga una imagen de cada tipo y NO la publica (Instagram la descarta sola)
+  const q = falta[0] || Q[0];
+  try { await crear({ image_url: url(q.img[0]), caption: q.texto }); console.log("✓ Publicación aceptada (sin publicar): " + q.id); await crear({ media_type: "STORIES", image_url: url(q.historia) }); console.log("✓ Historia aceptada (sin publicar)"); process.exit(0); }
+  catch (e) { fin("Prueba: " + e.message); }
+}
 let mal = 0;
 for (const q of Q.filter((q) => !reg.includes("\tpublicacion\t" + q.id + "\t")).slice(0, n)) {
   try {

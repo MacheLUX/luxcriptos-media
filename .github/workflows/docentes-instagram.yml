@@ -22,6 +22,7 @@ jobs:
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           DOCENTES_IG_TOKEN: ${{ secrets.DOCENTES_IG_TOKEN }}
+          GH_SECRETS_TOKEN: ${{ secrets.GH_SECRETS_TOKEN }}
           MODO: ${{ github.event_name == 'schedule' && 'publicar' || inputs.modo }}
           AUTO: ${{ github.event_name == 'schedule' && '1' || '' }}
           CANTIDAD: ${{ inputs.cantidad }}
