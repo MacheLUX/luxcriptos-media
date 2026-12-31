@@ -1,7 +1,7 @@
 {
-  "generado": "2026-12-31T05:26:29.552Z",
+  "generado": "2026-12-31T09:54:50.925Z",
   "youtube": {
-    "permisos": "https://www.googleapis.com/auth/yt-analytics.readonly https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/youtube.force-ssl",
+    "permisos": "https://www.googleapis.com/auth/youtube.force-ssl https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/yt-analytics.readonly",
     "canal": {
       "id": "UCs5WMDLY5hV6UOlGSQ1KpPw",
       "nombre": "luxcriptos",
@@ -14,7 +14,7 @@
         "id": "CfQvBMWFwzM",
         "titulo": "Las etapas de una operación 🎢 #Shorts",
         "fecha": "2026-12-31",
-        "vistas": 204,
+        "vistas": 303,
         "likes": 2,
         "comentarios": 0
       },
@@ -394,7 +394,223 @@
       }
     ]
   },
-  "instagram": null,
+  "instagram": {
+    "perfil": {
+      "id": "17841447516271020",
+      "followers_count": 13779,
+      "follows_count": 499,
+      "media_count": 36,
+      "username": "luxcriptos"
+    },
+    "ultimos": [
+      {
+        "id": "18113663326958666",
+        "tipo": "REELS",
+        "fecha": "2026-12-31",
+        "texto": "Las etapas de una operación 🎢",
+        "likes": 3,
+        "comentarios": 0,
+        "link": "https://www.instagram.com/reel/Dhl8UHTO6B_/",
+        "insights": {
+          "reach": 268,
+          "views": 376,
+          "saved": 0,
+          "shares": 0,
+          "total_interactions": 3,
+          "ig_reels_avg_watch_time": 8175
+        }
+      },
+      {
+        "id": "17912748645603396",
+        "tipo": "REELS",
+        "fecha": "2026-12-30",
+        "texto": "Yo hablando con mi plan de trading 💬",
+        "likes": 1,
+        "comentarios": 0,
+        "link": "https://www.instagram.com/reel/DhjY3ymgBdu/",
+        "insights": {
+          "reach": 129,
+          "views": 193,
+          "saved": 0,
+          "shares": 0,
+          "total_interactions": 1,
+          "ig_reels_avg_watch_time": 7205
+        }
+      },
+      {
+        "id": "18031864301937692",
+        "tipo": "REELS",
+        "fecha": "2026-12-29",
+        "texto": "Estas operaciones no las abrí yo 👀",
+        "likes": 0,
+        "comentarios": 0,
+        "link": "https://www.instagram.com/reel/Dhi2UsdMsxT/",
+        "insights": {
+          "reach": 19,
+          "views": 32,
+          "saved": 0,
+          "shares": 0,
+          "total_interactions": 0,
+          "ig_reels_avg_watch_time": 6266
+        }
+      },
+      {
+        "id": "17988597737900584",
+        "tipo": "REELS",
+        "fecha": "2026-12-28",
+        "texto": "¿Querés hacer trading pero no sabés dónde entrar? 📈",
+        "likes": 0,
+        "comentarios": 0,
+        "link": "https://www.instagram.com/reel/Dhe462RTkFQ/",
+        "insights": {
+          "reach": 35,
+          "views": 44,
+          "saved": 0,
+          "shares": 0,
+          "total_interactions": 0,
+          "ig_reels_avg_watch_time": 2495
+        }
+      },
+      {
+        "id": "18103958528555676",
+        "tipo": "REELS",
+        "fecha": "2026-12-28",
+        "texto": "¿Estás aprendiendo análisis técnico? 📈",
+        "likes": 2,
+        "comentarios": 0,
+        "link": "https://www.instagram.com/reel/DheRIRGvocu/",
+        "insights": {
+          "reach": 36,
+          "views": 56,
+          "saved": 0,
+          "shares": 0,
+          "total_interactions": 2,
+          "ig_reels_avg_watch_time": 4245
+        }
+      },
+      {
+        "id": "18056058560829209",
+        "tipo": "REELS",
+        "fecha": "2026-12-26",
+        "texto": "Tendencia en 30 segundos 📈",
+        "likes": 1,
+        "comentarios": 0,
+        "link": "https://www.instagram.com/reel/DhZypNUJojr/",
+        "insights": {
+          "reach": 118,
+          "views": 139,
+          "saved": 1,
+          "shares": 1,
+          "total_interactions": 3,
+          "ig_reels_avg_watch_time": 3254
+        }
+      },
+      {
+        "id": "18095065016704672",
+        "tipo": "REELS",
+        "fecha": "2026-12-26",
+        "texto": "¿Cansado de mirar gráficos todo el día? 👀",
+        "likes": 0,
+        "comentarios": 0,
+        "link": "https://www.instagram.com/reel/DhZn6J0TN4X/",
+        "insights": {
+          "reach": 46,
+          "views": 58,
+          "saved": 1,
+          "shares": 0,
+          "total_interactions": 1,
+          "ig_reels_avg_watch_time": 3757
+        }
+      },
+      {
+        "id": "18362053867175791",
+        "tipo": "REELS",
+        "fecha": "2026-12-25",
+        "texto": "Cada vela cuenta una pelea entre compradores y vendedores. 🕯️",
+        "likes": 0,
+        "comentarios": 0,
+        "link": "https://www.instagram.com/reel/DhXQqU5ucKT/",
+        "insights": {
+          "reach": 79,
+          "views": 109,
+          "saved": 1,
+          "shares": 0,
+          "total_interactions": 1,
+          "ig_reels_avg_watch_time": 8367
+        }
+      },
+      {
+        "id": "18081906446783636",
+        "tipo": "REELS",
+        "fecha": "2026-12-24",
+        "texto": "¿Caíste en la trampa? 👀",
+        "likes": 3,
+        "comentarios": 1,
+        "link": "https://www.instagram.com/reel/DhWJfDHhkM3/",
+        "insights": {
+          "ig_reels_avg_watch_time": 5381,
+          "reach": 136,
+          "views": 162,
+          "saved": 0,
+          "shares": 0
+        }
+      },
+      {
+        "id": "17970069327213377",
+        "tipo": "REELS",
+        "fecha": "2026-12-24",
+        "texto": "Tu gráfico en el celular, sin distracciones. 📱",
+        "likes": 0,
+        "comentarios": 0,
+        "link": "https://www.instagram.com/reel/DhUqAMOTKZt/",
+        "insights": {
+          "ig_reels_avg_watch_time": 3462,
+          "reach": 51,
+          "views": 66,
+          "saved": 0,
+          "shares": 0
+        }
+      },
+      {
+        "id": "17907809871369295",
+        "tipo": "REELS",
+        "fecha": "2026-12-23",
+        "texto": "¿Por qué el mismo gráfico parece subir y bajar a la vez? Por la tempor",
+        "likes": 0,
+        "comentarios": 0,
+        "link": "https://www.instagram.com/reel/DhSD4kXyxsW/",
+        "insights": {
+          "ig_reels_avg_watch_time": 6177,
+          "reach": 38,
+          "views": 50,
+          "saved": 0,
+          "shares": 0
+        }
+      },
+      {
+        "id": "18447600193181544",
+        "tipo": "REELS",
+        "fecha": "2026-12-22",
+        "texto": "El error #1 del que empieza: entrar sin stop loss. 🛑",
+        "likes": 0,
+        "comentarios": 0,
+        "link": "https://www.instagram.com/reel/DhQg0hMhcEA/",
+        "insights": {
+          "ig_reels_avg_watch_time": 3783,
+          "reach": 30,
+          "views": 36,
+          "saved": 0,
+          "shares": 0
+        }
+      }
+    ],
+    "leeComentarios": 1,
+    "perfil28dias": {
+      "website_clicks": 1,
+      "profile_views": 25,
+      "reach": 886
+    }
+  },
   "tiktok": {
     "permisos": "user.info.basic,user.info.profile,user.info.stats,video.list,video.upload",
     "perfil": {
@@ -406,128 +622,126 @@
     },
     "ultimos": [
       {
+        "share_count": 0,
         "title": "Las etapas de una operación 🎢 De «esta es la buena» a «no opero nunca más» en unas pocas velas. El recorrido es el precio real de Bitcoin del 27 de noviembre. ¿En qué etapa estás hoy? #trading #trader #bitcoin #humortrader #psicotrading Contenido educativo. No es asesoramiento financiero.  ",
-        "view_count": 73,
+        "view_count": 102,
         "comment_count": 0,
         "create_time": 1798678107,
         "id": "7725263016534576385",
         "like_count": 2,
-        "share_count": 0,
         "fecha": "2026-12-31"
       },
       {
-        "like_count": 5,
-        "share_count": 0,
-        "title": "Yo hablando con mi plan de trading 💬 El stop no se toca. Bueno, un poquito. Bueno, ahora soy inversor a largo plazo. ¿A qué amigo le pasa esto? #trading #trader #humortrader #bitcoin #stoploss Ejemplo con precios ficticios. Contenido educativo. No es asesoramiento financiero.",
-        "view_count": 94,
         "comment_count": 0,
         "create_time": 1798594499,
         "id": "7724904486300323073",
+        "like_count": 5,
+        "share_count": 0,
+        "title": "Yo hablando con mi plan de trading 💬 El stop no se toca. Bueno, un poquito. Bueno, ahora soy inversor a largo plazo. ¿A qué amigo le pasa esto? #trading #trader #humortrader #bitcoin #stoploss Ejemplo con precios ficticios. Contenido educativo. No es asesoramiento financiero.",
+        "view_count": 95,
         "fecha": "2026-12-30"
       },
       {
-        "view_count": 80,
         "comment_count": 0,
         "create_time": 1798584609,
         "id": "7724862003952618758",
         "like_count": 3,
         "share_count": 0,
         "title": "Estas operaciones no las abrí yo 👀 Las abrió el bot de LUX, solo, en una cuenta demo. Cada una aparece en el gráfico con su entrada, su stop y su objetivo. Y sí, también pierde: por eso el stop va primero. ¿Tú lo dejarías operar solo? Te leo 👇 #trading #aprendetrading #bitcoin #oro #gestionderiesgo Contenido educativo. Cuenta demo. No es asesoramiento financiero. Operar tiene riesgo. Voz generada con IA.",
+        "view_count": 80,
         "fecha": "2026-12-29"
       },
       {
-        "like_count": 4,
-        "share_count": 3,
-        "title": "¿Querés hacer trading pero no sabés dónde entrar? 📈 Un indicador que te marca en el gráfico la entrada, el stop loss y el take profit. Así sabés cuánto arriesgás antes de entrar. ¿Vos qué operás: oro, Nasdaq, dólar/yen o Bitcoin? Comentá LUX RADAR 👇 #trading #aprendetrading #bitcoin #oro #gestionderiesgo Contenido educativo. Ejemplos elegidos y simulación con precios históricos: no garantiza resultados futuros. No es asesoramiento financiero. Operar tiene riesgo.",
         "view_count": 78,
         "comment_count": 0,
         "create_time": 1798440694,
         "id": "7724243692709514548",
+        "like_count": 4,
+        "share_count": 3,
+        "title": "¿Querés hacer trading pero no sabés dónde entrar? 📈 Un indicador que te marca en el gráfico la entrada, el stop loss y el take profit. Así sabés cuánto arriesgás antes de entrar. ¿Vos qué operás: oro, Nasdaq, dólar/yen o Bitcoin? Comentá LUX RADAR 👇 #trading #aprendetrading #bitcoin #oro #gestionderiesgo Contenido educativo. Ejemplos elegidos y simulación con precios históricos: no garantiza resultados futuros. No es asesoramiento financiero. Operar tiene riesgo.",
         "fecha": "2026-12-28"
       },
       {
+        "share_count": 0,
+        "title": "¿Estás aprendiendo análisis técnico? 📈 Guardate este video: tendencia, techos, diagonales, indicadores y order blocks, todo en el mismo gráfico. Y no, no es TradingView 👀 Es LUX Criptos, nuestra plataforma. ¿Qué querés que analice en el próximo video? 👇 #analisistecnico #trading #aprendertrading #oro #orderblocks Contenido educativo. No es asesoramiento financiero.",
+        "view_count": 75,
         "comment_count": 0,
         "create_time": 1798419698,
         "id": "7724153524329663796",
         "like_count": 0,
-        "share_count": 0,
-        "title": "¿Estás aprendiendo análisis técnico? 📈 Guardate este video: tendencia, techos, diagonales, indicadores y order blocks, todo en el mismo gráfico. Y no, no es TradingView 👀 Es LUX Criptos, nuestra plataforma. ¿Qué querés que analice en el próximo video? 👇 #analisistecnico #trading #aprendertrading #oro #orderblocks Contenido educativo. No es asesoramiento financiero.",
-        "view_count": 75,
         "fecha": "2026-12-28"
       },
       {
+        "share_count": 0,
+        "title": "¿Cansado de mirar gráficos todo el día? 👀 Creamos un bot que opera solo: abre la posición con el stop y el objetivo ya definidos. Y sí, también pierde: ningún sistema acierta siempre. Por eso el stop va primero. ¿Lo dejarías operar solo? Comenta SÍ o NO 👇 #trading #botdetrading #tradingautomatico #bitcoin #analisistecnico  Contenido educativo con gráfico y operaciones simuladas. No es asesoramiento financiero. Operar conlleva riesgo  ",
+        "view_count": 176,
         "comment_count": 0,
         "create_time": 1798263855,
         "id": "7723484254977396020",
         "like_count": 3,
-        "share_count": 0,
-        "title": "¿Cansado de mirar gráficos todo el día? 👀 Creamos un bot que opera solo: abre la posición con el stop y el objetivo ya definidos. Y sí, también pierde: ningún sistema acierta siempre. Por eso el stop va primero. ¿Lo dejarías operar solo? Comenta SÍ o NO 👇 #trading #botdetrading #tradingautomatico #bitcoin #analisistecnico  Contenido educativo con gráfico y operaciones simuladas. No es asesoramiento financiero. Operar conlleva riesgo  ",
-        "view_count": 176,
         "fecha": "2026-12-26"
       },
       {
-        "share_count": 0,
         "title": "Cada vela cuenta una pelea entre compradores y vendedores. 🕯️ Cuerpo = apertura → cierre. Mechas = hasta dónde llegó el precio y fue rechazado. Serie «Trading en 30 segundos». #velasjaponesas #trading #aprendetrading #analisistecnico #educacionfinanciera   Contenido educativo con gráfico simulado. No es asesoramiento financiero.  ",
         "view_count": 33,
         "comment_count": 0,
         "create_time": 1798207642,
         "id": "7723242722273955078",
         "like_count": 1,
+        "share_count": 0,
         "fecha": "2026-12-25"
       },
       {
-        "comment_count": 0,
-        "create_time": 1798147803,
-        "id": "7722985671979273524",
         "like_count": 8,
         "share_count": 1,
         "title": "¿Caíste en la trampa? 👀 Que el precio pase la resistencia no alcanza: mirá dónde CIERRA la vela. Comentá SÍ o NO 👇 Practicá gratis en luxcriptos.com #trading #aprendetrading #analisistecnico #velasjaponesas #criptomonedas Contenido educativo con gráfico simulado. No es asesoramiento financiero.",
         "view_count": 172,
+        "comment_count": 0,
+        "create_time": 1798147803,
+        "id": "7722985671979273524",
         "fecha": "2026-12-24"
       },
       {
-        "id": "7722761873002695988",
-        "like_count": 2,
-        "share_count": 0,
         "title": "¿Abriste un gráfico y no entendiste nada? 📊 LUX IA lo analiza con vos: tendencia, estructura, soportes, resistencias y posibles escenarios. Y te dibuja los niveles en el gráfico ✍️ La decisión siempre es tuya 🧠 👉 luxcriptos.com ¿Qué es lo que más te cuesta leer en un gráfico? Te leo 👇 Contenido educativo. No es asesoramiento financiero. #trading #criptomonedas #bitcoin #analisistecnico #inteligenciaartificial ",
         "view_count": 85,
         "comment_count": 0,
         "create_time": 1798095635,
+        "id": "7722761873002695988",
+        "like_count": 2,
+        "share_count": 0,
         "fecha": "2026-12-24"
       },
       {
-        "create_time": 1798054749,
         "id": "7722585702910659841",
         "like_count": 4,
         "share_count": 0,
         "title": "¿Por qué el mismo gráfico parece subir y bajar a la vez? Por la temporalidad. ⏱️ 1D = tendencia grande · 4H = la semana · 15M = el día. Tip: dirección en la mayor, entrada en la menor. Serie «Trading en 30 segundos» #2. #trading #aprendetrading #temporalidades #analisistecnico     Contenido educativo. No es asesoramiento financiero. ",
         "view_count": 144,
         "comment_count": 0,
+        "create_time": 1798054749,
         "fecha": "2026-12-23"
       },
       {
+        "comment_count": 0,
+        "create_time": 1797959470,
+        "id": "7722177022516120833",
         "like_count": 0,
         "share_count": 0,
         "title": "El error #1 del que empieza: entrar sin stop loss. 🛑 El stop loss es tu límite: lo definís ANTES de entrar y sabés exactamente cuánto arriesgás. Serie «Trading en 30 segundos» #1 · Seguinos para la parte 2. #trading #aprendetrading #stoploss       Contenido educativo. No es asesoramiento financiero.  ",
         "view_count": 100,
-        "comment_count": 0,
-        "create_time": 1797959470,
-        "id": "7722177022516120833",
         "fecha": "2026-12-22"
       },
       {
-        "view_count": 99,
-        "comment_count": 0,
-        "create_time": 1797894795,
         "id": "7721899153961307393",
         "like_count": 2,
         "share_count": 0,
         "title": "¿Qué información podemos obtener al analizar un gráfico de Bitcoin con inteligencia artificial? 📊 Hoy ponemos a prueba una herramienta de análisis técnico y vemos cómo interpreta tendencias, soportes y resistencias. 🤖 #Bitcoin #Trading #AnalisisTecnico #InteligenciaArtificial #Criptomonedas",
+        "view_count": 99,
+        "comment_count": 0,
+        "create_time": 1797894795,
         "fecha": "2026-12-21"
       }
     ]
   },
-  "errores": [
-    "instagram: {\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"code\":190,\"type\":\"OAuthE"
-  ]
+  "errores": []
 }
