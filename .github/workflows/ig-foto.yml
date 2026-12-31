@@ -1,0 +1,29 @@
+# Publica a mano una imagen de la carpeta posts/ (y su historia) en Instagram @luxcriptos.
+name: Instagram foto
+on:
+  workflow_dispatch:
+    inputs:
+      foto: { description: "Ruta, por ejemplo posts/2026-12-31/feliz-2027.jpg", required: true }
+permissions:
+  contents: write
+concurrency: ig-foto
+jobs:
+  foto:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - name: Publicar
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          FOTO: ${{ inputs.foto }}
+        run: node studio/ig_foto.mjs
+      - name: Anotar
+        if: always()
+        run: |
+          git config user.name "LUX STUDIO"; git config user.email "lux-studio@users.noreply.github.com"
+          git add publicados.txt
+          git diff --cached --quiet || { git commit -m "Registro de Instagram"; git pull --rebase origin main; git push origin HEAD:main; }
