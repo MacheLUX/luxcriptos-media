@@ -33,15 +33,10 @@ No decir qué empresa o modelo de IA hay detrás.
 - `video.escenas`: gancho, texto, dato, lista, fechas, chat, pantalla, cierre; `voz` es lo que se dice, `sub` lo que se lee si difiere (números). `texto_tiktok` corto.
 - Escena `pantalla`: `pantalla` = archivo de `estudio/pantallas/` sin .jpg, `foco` [x%, y%], `zoom`, `toque`: 1 marca el toque.
 
-```
-node docentes/estudio/placas.mjs docentes/contenido/ID.json        # placas; después MIRARLAS
-node docentes/estudio/video.mjs docentes/contenido/ID.json hoja    # hoja de cuadros sin voz; MIRARLA
-python3 docentes/estudio/voz.py docentes/contenido/ID.json         # voz y tiempos (Qwen3-TTS, Apache 2.0)
-node docentes/estudio/video.mjs docentes/contenido/ID.json         # video final
-node docentes/agregar.mjs ID --fecha AAAA-MM-DD --vence AAAA-MM-DD [--reel]
-node docentes/reglas.mjs                                           # tiene que decir «Todo en regla»
-```
-En Linux hace falta: ffmpeg, fonts-noto-color-emoji, Chrome (o `npx playwright install chromium`).
+Además: `sale` (fecha desde la que puede salir), `vence`, y `reel`: true si en Instagram va el video en lugar de las placas.
+
+Al subir el .json a main, el workflow «LUX Docentes armar» hace placas, voz y video, y los pone en las colas (tarda de 10 a 30 minutos). Después hay que traer los cambios y MIRAR `img/ID-*.jpg` y `revisar/ID.jpg` (cuadros del video). Si algo está mal, corregir el .json y volver a subirlo: se rehace solo mientras no haya salido.
+Para revisar antes de subir: `node docentes/estudio/placas.mjs docentes/contenido/ID.json` y `node docentes/estudio/video.mjs docentes/contenido/ID.json hoja` (necesitan Chrome y ffmpeg). `node docentes/reglas.mjs` revisa las colas.
 
 ## Estilo
 Hablar como un colega: voseo, frases cortas, cero tono institucional. Gancho en los primeros 2 segundos. Videos de 20 a 45 s, texto grande, ritmo. Variar gancho, estructura, colores y formato: no repetir dos días seguidos el mismo tipo. Las siglas y números se escriben en `voz` como se dicen. Se puede hacer un video a medida con otro HTML si queda mejor, pero siempre legible, con subtítulos y el cierre con la web.

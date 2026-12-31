@@ -1,5 +1,7 @@
 {
  "id": "08-puntaje",
+ "sale": "2026-12-31",
+ "vence": "2027-04-30",
  "cat": "info",
  "verificado": "2026-12-31",
  "fuentes": [

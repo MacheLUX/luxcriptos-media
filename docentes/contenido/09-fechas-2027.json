@@ -1,5 +1,7 @@
 {
  "id": "09-fechas-2027",
+ "sale": "2027-01-01",
+ "vence": "2027-02-28",
  "cat": "info",
  "verificado": "2026-12-31",
  "fuentes": [

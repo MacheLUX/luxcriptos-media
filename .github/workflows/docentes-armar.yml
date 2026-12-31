@@ -1,0 +1,36 @@
+# LUX DOCENTES · Arma placas, voz y video de docentes/contenido/ y los deja en las colas.
+name: LUX Docentes armar
+on:
+  push:
+    branches: [main]
+    paths: ["docentes/contenido/**"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: docentes-armar
+jobs:
+  armar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - uses: actions/cache@v4
+        with: { path: "~/.cache/huggingface", key: docentes-voces-1 }
+      - name: Instalar
+        run: |
+          (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-color-emoji sox libsndfile1 >/dev/null) &
+          (pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu && pip install -q qwen-tts faster-whisper soundfile librosa) & wait
+          python -c "import qwen_tts, faster_whisper, librosa; print('voces listas')"
+      - name: Armar
+        run: node docentes/armar.mjs
+      - name: Guardar
+        if: always()
+        run: |
+          git config user.name "LUX DOCENTES"; git config user.email "lux-docentes@users.noreply.github.com"
+          for d in img video revisar estudio/ref cola.json tiktok.json armado.json; do [ -e docentes/$d ] && git add docentes/$d; done
+          git commit -qm "LUX Docentes: piezas armadas" || exit 0
+          git pull -q --rebase && git push -q
