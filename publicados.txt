@@ -69,3 +69,4 @@ extras	binance	video	Estas operaciones no las abrí yo 👀	videos/extras/bot-lu
 2026-12-30	instagram	reel	Las etapas de una operación 🎢	videos/2026-12-30/2026-12-30-etapas-de-una-operacion.mp4	18113663326958666
 2026-12-30	instagram	historia	Las etapas de una operación 🎢	videos/2026-12-30/2026-12-30-etapas-de-una-operacion.mp4	18245480995317495
 2026-12-30	tiktok	borrador	Las etapas de una operación 🎢	videos/2026-12-30/2026-12-30-etapas-de-una-operacion.mp4	v_inbox_file~v2.7725259185541482497
+2026-12-30	binance	video	Las etapas de una operación 🎢	videos/2026-12-30/2026-12-30-etapas-de-una-operacion.mp4	404627285234409
