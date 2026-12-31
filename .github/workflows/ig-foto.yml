@@ -6,7 +6,7 @@ on:
       foto: { description: "Ruta, por ejemplo posts/2026-12-31/feliz-2027.jpg", required: true }
 permissions:
   contents: write
-concurrency: ig-foto
+concurrency: binance-feed   # misma fila que Binance: los dos anotan en publicados.txt
 jobs:
   foto:
     runs-on: ubuntu-latest

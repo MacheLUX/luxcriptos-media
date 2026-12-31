@@ -73,3 +73,5 @@ extras	binance	video	Estas operaciones no las abrí yo 👀	videos/extras/bot-lu
 2026-12-31	binance	texto	$ETH: así terminó el desafío del 29/12 👀	binance/2026-12-31/serie.txt	404664629687351
 2026-12-31	binance	texto	$TAO sube 3,2% en 24 horas 👀	binance/2026-12-31/tendencia.txt	404935734685239
 binance	binance	texto	Cierra la vela de 2026. Abre la de 2027 🎆	binance/2026-12-31-feliz-2027.txt	404955936803370
+2026-12-31	instagram	foto	Cierra la vela de 2026. Abre la de 2027 🎆	posts/2026-12-31/feliz-2027.jpg	DhoVrkojR3p
+2026-12-31	instagram	historia	Cierra la vela de 2026. Abre la de 2027 🎆	posts/2026-12-31/feliz-2027-historia.jpg	4064594109653656861
