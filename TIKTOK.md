@@ -38,8 +38,6 @@ Es una cuenta demo. Y sí, el bot también pierde: ningún sistema acierta siemp
 
 ¿Lo dejarías operar solo? Comenta SÍ o NO 👇
 
-👉 Conócelo en luxcriptos.com
-
 #trading #botdetrading #metatrader5 #oro #bitcoin #gestionderiesgo
 
 Contenido educativo. Operaciones en cuenta demo: los resultados pasados no garantizan resultados futuros. No es asesoramiento financiero. Operar tiene riesgo. Voz generada con IA.
