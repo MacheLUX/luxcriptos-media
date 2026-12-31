@@ -95,6 +95,12 @@
     "sub": "Y le pedís una evaluación en tema A y B."
    },
    {
+    "t": "texto",
+    "tema": "violeta",
+    "h": "Como se lo pedirías *a un colega*",
+    "voz": "Se lo pedís como a un colega: con el tema, el grado y lo que querés evaluar."
+   },
+   {
     "t": "lista",
     "tema": "azul",
     "h": "Vos *revisás*",
