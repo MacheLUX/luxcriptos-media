@@ -35,6 +35,7 @@ else {
 if (!id && E.AUTO) { console.log("::warning::Falta conectar @" + CUENTA + ": hoy no se publica."); process.exit(0); }
 if (!id) fin("El permiso actual no llega a @" + CUENTA + ". Hay que pasarla a profesional, vincularla a una página de Facebook y dar el permiso.");
 console.log("✓ Conectado a @" + CUENTA);
+if (prueba && !IG) { const a = await get("app", { fields: "name" }); console.log("App de Meta: " + (a.name || err(a))); }
 const hoy = new Date(Date.now() - 3 * 3600e3).toISOString().slice(0, 10), reg = fs.existsSync(REG) ? fs.readFileSync(REG, "utf8") : "";
 const Q = JSON.parse(fs.readFileSync("docentes/cola.json", "utf8")), n = Math.max(1, Math.min(3, +(E.CANTIDAD || 1)));
 if (E.AUTO && reg.includes(hoy + "\tpublicacion\t")) { console.log("Hoy ya se publicó"); process.exit(0); }
