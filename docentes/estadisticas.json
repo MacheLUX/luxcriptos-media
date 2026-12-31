@@ -1,46 +1,53 @@
 {
  "dia": "2026-12-31",
- "seguidores": 0,
+ "seguidores": 2,
  "publicaciones": [
   {
    "dia": "2026-12-31",
-   "tipo": "CAROUSEL_ALBUM",
+   "tipo": "IMAGE",
    "me_gusta": 0,
+   "comentarios": 0,
+   "texto": "Llegó tu boletín 2026 📋🎉\n\nPaciencia: 10. Mates fríos: sobr"
+  },
+  {
+   "dia": "2026-12-31",
+   "tipo": "CAROUSEL_ALBUM",
+   "me_gusta": 1,
    "comentarios": 0,
    "texto": "Tu puntaje docente cambia en 2027 📌 (CABA)\n\nCon la nueva re"
   },
   {
    "dia": "2026-12-31",
    "tipo": "IMAGE",
-   "me_gusta": 0,
+   "me_gusta": 1,
    "comentarios": 0,
    "texto": "👋 ¡Hola, colegas! Soy docente como ustedes y quiero compart"
   },
   {
    "dia": "2026-12-31",
    "tipo": "IMAGE",
-   "me_gusta": 0,
+   "me_gusta": 1,
    "comentarios": 0,
    "texto": "✨ “Armame una evaluación de Lengua para 4° grado con cinco c"
   },
   {
    "dia": "2026-12-31",
    "tipo": "IMAGE",
-   "me_gusta": 0,
+   "me_gusta": 1,
    "comentarios": 0,
    "texto": "📋 ¿Cuántas planillas tenés dando vueltas?\n\nEn LUX DOCENTES "
   },
   {
    "dia": "2026-12-31",
    "tipo": "IMAGE",
-   "me_gusta": 0,
+   "me_gusta": 1,
    "comentarios": 0,
    "texto": "💬 Nadie entiende a un docente como otro docente.\n\nEn LUX DO"
   },
   {
    "dia": "2026-12-31",
    "tipo": "IMAGE",
-   "me_gusta": 0,
+   "me_gusta": 1,
    "comentarios": 0,
    "texto": "🎬 ¿Un acto, una muestra o un trabajo con los chicos?\n\nEn LU"
   }
