@@ -1,0 +1,78 @@
+{
+ "id": "10-pasar-lista",
+ "cat": "lux",
+ "tema": "verde",
+ "texto": "¿Seguís pasando lista en papel y después sumando a mano? 😮‍💨\n\nEn LUX Docentes tocás el nombre y listo:\n\n✅ Presente, ausente, tarde o justificado, desde el celu\n📊 Los porcentajes se calculan solos\n📄 La planilla del mes se baja en PDF o Excel\n\nConocela gratis en www.luxdocentes.com\n\n¿Vos cómo la llevás: cuaderno, Excel o memoria? 👇\n\n#docentes #docentesargentinos #maestras #profesores #docentescaba",
+ "texto_tiktok": "¿Todavía sumás la asistencia a mano? 😮‍💨 Gratis en www.luxdocentes.com #docentes #docentesargentinos #maestras #profesores #docentescaba",
+ "video": {
+  "voz": "profe",
+  "escenas": [
+   {
+    "t": "gancho",
+    "tema": "rojo",
+    "h": "¿Todavía *sumás* la asistencia *a mano*?",
+    "voz": "¿Todavía sumás la asistencia a mano?"
+   },
+   {
+    "t": "texto",
+    "tema": "violeta",
+    "h": "Cuaderno. Planilla. *Calculadora.*",
+    "p": "Todos los meses, lo mismo",
+    "voz": "Cuaderno, planilla, calculadora. Y todos los meses lo mismo."
+   },
+   {
+    "t": "pantalla",
+    "tema": "verde",
+    "h": "Entrás al *curso*",
+    "pantalla": "lista",
+    "foco": [
+     10,
+     38
+    ],
+    "zoom": 1.15,
+    "voz": "Mirá esto: entrás a pasar lista y elegís el curso."
+   },
+   {
+    "t": "pantalla",
+    "tema": "verde",
+    "h": "Tocás *el nombre*",
+    "pantalla": "lista",
+    "foco": [
+     25,
+     88
+    ],
+    "zoom": 1.4,
+    "toque": 1,
+    "voz": "Tocás el nombre y cambia: presente, ausente, tarde o justificado."
+   },
+   {
+    "t": "lista",
+    "tema": "azul",
+    "h": "Y *se hace solo*",
+    "items": [
+     {
+      "e": "📊",
+      "x": "Porcentajes"
+     },
+     {
+      "e": "⚠️",
+      "x": "Alumnos en riesgo"
+     },
+     {
+      "e": "📄",
+      "x": "Planilla en PDF"
+     }
+    ],
+    "voz": "Los porcentajes, los alumnos en riesgo y la planilla del mes salen solos."
+   },
+   {
+    "t": "cierre",
+    "tema": "azul",
+    "h": "Probala *gratis*",
+    "p": "Seguinos para más",
+    "voz": "Probala gratis en lux docentes punto com.",
+    "sub": "Probala gratis en luxdocentes.com."
+   }
+  ]
+ }
+}

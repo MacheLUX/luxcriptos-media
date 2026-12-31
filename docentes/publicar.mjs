@@ -2,6 +2,7 @@
 // Usa DOCENTES_IG_TOKEN y, si no está, IG_TOKEN (el mismo permiso de LUX). Busca la cuenta por NOMBRE: si no la encuentra, no publica nada en ningún lado.
 import fs from "node:fs";
 import { execSync } from "node:child_process";
+import { turno } from "./reglas.mjs";
 const E = process.env, CUENTA = "lux.docentes", REG = "docentes/publicados.txt";
 const TK = (E.DOCENTES_IG_TOKEN || E.IG_TOKEN || "").trim(), prueba = E.MODO !== "publicar";
 const fin = (m) => { console.log("::error::" + m); process.exit(1); };
@@ -37,26 +38,31 @@ console.log("✓ Conectado a @" + CUENTA);
 const hoy = new Date(Date.now() - 3 * 3600e3).toISOString().slice(0, 10), reg = fs.existsSync(REG) ? fs.readFileSync(REG, "utf8") : "";
 const Q = JSON.parse(fs.readFileSync("docentes/cola.json", "utf8")), n = Math.max(1, Math.min(3, +(E.CANTIDAD || 1)));
 if (E.AUTO && reg.includes(hoy + "\tpublicacion\t")) { console.log("Hoy ya se publicó"); process.exit(0); }
-const sha = execSync("git rev-parse HEAD").toString().trim(), url = (f) => `https://cdn.jsdelivr.net/gh/${E.GITHUB_REPOSITORY}@${sha}/docentes/img/${f}`;
+const sha = execSync("git rev-parse HEAD").toString().trim(), url = (f) => `https://cdn.jsdelivr.net/gh/${E.GITHUB_REPOSITORY}@${sha}/docentes/${f}`, IMG = (f) => url("img/" + f);
 const crear = async (b) => { const c = await post(id + "/media", b); if (!c.id) throw new Error(err(c));
-  for (let i = 0; i < 30; i++) { const s = await get(c.id, { fields: "status_code" }); if (s.status_code === "FINISHED") return c.id; if (s.status_code === "ERROR") throw new Error("imagen rechazada"); await new Promise((r) => setTimeout(r, 3000)); } throw new Error("demoró demasiado"); };
+  for (let i = 0; i < (b.video_url ? 120 : 30); i++) { const s = await get(c.id, { fields: "status_code" }); if (s.status_code === "FINISHED") return c.id; if (s.status_code === "ERROR") throw new Error("archivo rechazado"); await new Promise((r) => setTimeout(r, 3000)); } throw new Error("demoró demasiado"); };
 const sale = async (c) => { const p = await post(id + "/media_publish", { creation_id: c }); if (!p.id) throw new Error(err(p)); return p.id; };
 const anota = (t, q, x) => { fs.appendFileSync(REG, [hoy, t, q, x].join("\t") + "\n"); console.log("✓ " + t + " " + q); };
-const falta = Q.filter((q) => !reg.includes("\tpublicacion\t" + q.id + "\t"));
+const falta = turno(Q, reg, "publicacion");
+const pieza = (q) => q.video ? { media_type: "REELS", video_url: url("video/" + q.video), caption: q.texto, share_to_feed: "true" } : { image_url: IMG(q.img[0]), caption: q.texto };
 if (falta.length < 3) console.log("::warning::Quedan " + falta.length + " publicaciones preparadas");
 if (prueba) { // carga una imagen de cada tipo y NO la publica (Instagram la descarta sola)
   const q = falta[0] || Q[0];
-  try { await crear({ image_url: url(q.img[0]), caption: q.texto }); console.log("✓ Publicación aceptada (sin publicar): " + q.id); await crear({ media_type: "STORIES", image_url: url(q.historia) }); console.log("✓ Historia aceptada (sin publicar)"); process.exit(0); }
+  try { await crear(pieza(q)); console.log("✓ Publicación aceptada (sin publicar): " + q.id); if (q.historia) await crear({ media_type: "STORIES", image_url: IMG(q.historia) }); console.log("✓ Historia aceptada (sin publicar)"); process.exit(0); }
   catch (e) { fin("Prueba: " + e.message); }
 }
 let mal = 0;
-for (const q of Q.filter((q) => !reg.includes("\tpublicacion\t" + q.id + "\t")).slice(0, n)) {
+for (const q of falta.slice(0, n)) {
   try {
     let c;
-    if (q.img.length > 1) { const h = []; for (const f of q.img) h.push(await crear({ image_url: url(f), is_carousel_item: "true" })); c = await crear({ media_type: "CAROUSEL", children: h.join(","), caption: q.texto }); }
-    else c = await crear({ image_url: url(q.img[0]), caption: q.texto });
+    if (!q.video && q.img.length > 1) { const h = []; for (const f of q.img) h.push(await crear({ image_url: IMG(f), is_carousel_item: "true" })); c = await crear({ media_type: "CAROUSEL", children: h.join(","), caption: q.texto }); }
+    else c = await crear(pieza(q));
     anota("publicacion", q.id, await sale(c));
-    if (q.historia) anota("historia", q.id, await sale(await crear({ media_type: "STORIES", image_url: url(q.historia) })));
+    if (q.historia) anota("historia", q.id, await sale(await crear({ media_type: "STORIES", image_url: IMG(q.historia) })));
   } catch (e) { mal = 1; console.log("::error::" + q.id + ": " + e.message); }
 }
+try { // números de la cuenta (sin comentarios ni nombres de nadie), para saber qué funciona
+  const y = await get(id, { fields: "followers_count,media_count" }), m = await get(id + "/media", { fields: "id,media_type,timestamp,like_count,comments_count,caption", limit: "40" });
+  if (m.data) fs.writeFileSync("docentes/estadisticas.json", JSON.stringify({ dia: hoy, seguidores: y.followers_count, publicaciones: m.data.map((x) => ({ dia: x.timestamp.slice(0, 10), tipo: x.media_type, me_gusta: x.like_count, comentarios: x.comments_count, texto: (x.caption || "").slice(0, 60) })) }, null, 1) + "\n"), console.log("✓ Números guardados · seguidores: " + y.followers_count);
+} catch (e) { console.log("::warning::Sin números hoy: " + e.message); }
 process.exit(mal);

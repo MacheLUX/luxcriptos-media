@@ -1,0 +1,8 @@
+@font-face{font-family:Lux;font-weight:900;src:url(fuentes/LuxBlack.ttf)}@font-face{font-family:Lux;font-weight:700;src:url(fuentes/LuxBold.ttf)}@font-face{font-family:Lux;font-weight:500;src:url(fuentes/LuxSemi.ttf)}
+*{box-sizing:border-box;margin:0}body{overflow:hidden;font-family:Lux,"Noto Color Emoji","Segoe UI Emoji",sans-serif;font-weight:500;color:var(--t);position:relative;background:var(--f)}
+.azul{--f:radial-gradient(900px 800px at 15% 0,#2456c4,transparent 70%),linear-gradient(170deg,#0c2360,#040a22);--t:#fff;--s:#d5e0ff;--a:#ffcb57;--c:#ffffff17;--b:#ffffff33;--x:#0b1a44}
+.verde{--f:radial-gradient(900px 800px at 90% 10%,#0f9c86,transparent 70%),linear-gradient(165deg,#07474a,#021a1c);--t:#fff;--s:#d2f3ec;--a:#ffd76b;--c:#ffffff17;--b:#ffffff33;--x:#04302f}
+.violeta{--f:radial-gradient(900px 800px at 85% 5%,#8b4be0,transparent 70%),linear-gradient(165deg,#33186f,#110728);--t:#fff;--s:#e8dcff;--a:#ffcb57;--c:#ffffff18;--b:#ffffff33;--x:#231050}
+.rojo{--f:radial-gradient(900px 800px at 10% 5%,#e2503f,transparent 70%),linear-gradient(165deg,#7a1c2c,#24060e);--t:#fff;--s:#ffe2dc;--a:#ffd76b;--c:#ffffff1a;--b:#ffffff38;--x:#4a0f1a}
+.papel{--f:radial-gradient(1000px 900px at 100% 0,#ffe1a1,transparent 65%),linear-gradient(165deg,#fffaf0,#f3ead7);--t:#10204a;--s:#42507a;--a:#b8421f;--c:#ffffffe0;--b:#10204a22;--x:#fff}
+em{font-style:normal;color:var(--a)}

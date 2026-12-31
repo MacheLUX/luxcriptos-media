@@ -3,6 +3,7 @@
 // MODO: conectar (cambia el código por la clave), probar (sólo mira la conexión) o publicar.
 import fs from "node:fs";
 import { execSync } from "node:child_process";
+import { turno } from "./reglas.mjs";
 const E = process.env, REG = "docentes/publicados.txt", API = "https://open.tiktokapis.com/v2/";
 const fin = (m) => { console.log("::error::" + m); process.exit(1); };
 const tapar = (...k) => k.forEach((x) => x && console.log("::add-mask::" + x));
@@ -30,7 +31,7 @@ if (tk.refresh_token && tk.refresh_token !== E.DOCENTES_TT_REFRESH_TOKEN) { guar
 if (E.MODO !== "publicar") process.exit(0);
 const hoy = new Date(Date.now() - 3 * 3600e3).toISOString().slice(0, 10), reg = fs.existsSync(REG) ? fs.readFileSync(REG, "utf8") : "";
 if (reg.includes(hoy + "\ttiktok\t")) { console.log("Hoy ya se mandó"); process.exit(0); }
-const falta = JSON.parse(fs.readFileSync("docentes/tiktok.json", "utf8")).filter((q) => !reg.includes("\ttiktok\t" + q.id + "\t")), q = falta[0];
+const falta = turno(JSON.parse(fs.readFileSync("docentes/tiktok.json", "utf8")), reg, "tiktok"), q = falta[0];
 if (falta.length < 3) console.log("::warning::Quedan " + falta.length + " videos preparados");
 if (!q) process.exit(0);
 const b = fs.readFileSync("docentes/video/" + q.video);

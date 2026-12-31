@@ -1,0 +1,23 @@
+<!doctype html><meta charset=utf-8><link rel=stylesheet href=marca.css><style>
+body{width:1080px;height:var(--h)}#top{position:absolute;left:76px;right:76px;top:var(--arr);display:flex;align-items:center;gap:16px;font-weight:700;font-size:33px;letter-spacing:2px}#top img{height:64px}#top i{font-style:normal;color:var(--a)}#top u{margin-left:auto;text-decoration:none;font-size:28px;letter-spacing:0;color:var(--s)}
+#z{position:absolute;left:76px;right:76px;top:calc(var(--arr) + 105px);bottom:calc(var(--ab) + 85px);display:flex;flex-direction:column;justify-content:center;gap:calc(34px*var(--k))}
+.et{align-self:flex-start;background:var(--a);color:var(--x);font-weight:700;font-size:30px;padding:12px 28px;border-radius:99px}
+h1{font-weight:900;font-size:calc(98px*var(--k));line-height:1.08;letter-spacing:-2px;text-wrap:balance}.p h1{font-size:calc(118px*var(--k))}
+p{font-size:calc(42px*var(--k));line-height:1.36;color:var(--s)}.it{display:grid;gap:calc(20px*var(--k))}
+.i{display:flex;align-items:center;gap:26px;background:var(--c);border:2px solid var(--b);border-radius:28px;padding:calc(26px*var(--k)) 32px;font-size:calc(40px*var(--k));line-height:1.25}.i b{font-weight:700}.i>span{font-size:1.25em;flex:none}.i small{display:block;font-size:.8em;color:var(--s);margin-top:4px}
+.i>strong{flex:none;min-width:4.7em;color:var(--a);font-weight:900;font-size:1.12em;line-height:1.05}
+.n{font-weight:900;font-size:calc(300px*var(--k));line-height:1;color:var(--a);letter-spacing:-8px}.dos{display:grid;grid-template-columns:1fr 1fr;gap:26px}.d{background:var(--c);border:2px solid var(--b);border-radius:30px;padding:34px;font-size:calc(38px*var(--k));line-height:1.35}.d h3{font-size:1.1em;font-weight:900;margin-bottom:18px}.d div{margin-top:14px}.d+.d{border:4px solid var(--a)}
+.w{align-self:flex-start;background:var(--a);color:var(--x);font-weight:900;font-size:50px;padding:24px 46px;border-radius:99px}#pie{position:absolute;left:76px;right:76px;bottom:var(--ab);display:flex;justify-content:space-between;font-size:30px;color:var(--s)}
+</style><div id=top><img src=emblem.webp><span>LU<i>X</i> DOCENTES</span><u></u></div><div id=z></div><div id=pie><span></span><span></span></div><script>
+// D={t:'portada|lista|fechas|dato|compara|texto|cierre',et,h,p,items,n,a,b,pie,tema}. En los textos, *esto* sale resaltado.
+const E=s=>String(s??'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/\*([^*]+)\*/g,'<em>$1</em>').replace(/\n/g,'<br>');
+window.pinta=async(D,hist,i,n)=>{await document.fonts.ready;const B=document.body,R=document.documentElement.style;B.className=(D.tema||'azul')+' '+(D.t=='portada'||D.t=='cierre'?'p':'');
+R.setProperty('--h',(hist?1920:1350)+'px');R.setProperty('--arr',hist?'250px':'70px');R.setProperty('--ab',hist?'330px':'70px');
+const I=(D.items||[]).map(x=>typeof x=='string'?{x}:x);
+const it=I.length?`<div class=it>${I.map((o,k)=>`<div class=i>${D.t=='fechas'?`<strong>${E(o.f)}</strong>`:`<span>${E(o.e||'✅')}</span>`}<div>${E(o.x)}${o.s?`<small>${E(o.s)}</small>`:''}</div></div>`).join('')}</div>`:'';
+const col=q=>q?`<div class=d><h3>${E(q.h)}</h3>${q.items.map(x=>`<div>${E(x)}</div>`).join('')}</div>`:'';
+z.innerHTML=(D.et?`<span class=et>${E(D.et)}</span>`:'')+(D.n?`<div class=n>${E(D.n)}</div>`:'')+(D.h?`<h1>${E(D.h)}</h1>`:'')+(D.a?`<div class=dos>${col(D.a)}${col(D.b)}</div>`:'')+it+(D.p?`<p>${E(D.p)}</p>`:'')+(D.t=='cierre'?'<span class=w>www.luxdocentes.com</span>':'');
+document.querySelector('#top u').textContent=n>1?`${i}/${n}`:'';pie.children[0].textContent=D.pie??(D.t=='cierre'?'Gratis para docentes':'www.luxdocentes.com');pie.children[1].textContent=n>1&&i<n?'Deslizá →':'';
+await Promise.all([...document.images].map(m=>m.decode().catch(()=>{})));
+let k=1.12;for(;k>.5;k-=.03){R.setProperty('--k',k);const lib=z.clientHeight,al=[...z.children].reduce((s,e)=>s+e.offsetHeight,0)+34*k*(z.children.length-1);if(al<=lib&&z.scrollWidth<=z.clientWidth+1&&[...z.querySelectorAll('*')].every(e=>e.scrollWidth<=e.clientWidth+2||getComputedStyle(e).display=='inline'))break}
+return +k.toFixed(2)}</script>

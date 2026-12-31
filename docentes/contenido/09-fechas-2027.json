@@ -1,0 +1,52 @@
+{
+ "id": "09-fechas-2027",
+ "cat": "info",
+ "verificado": "2026-12-31",
+ "fuentes": [
+  "https://buenosaires.gob.ar/educacion/agenda-educativa",
+  "https://buenosaires.gob.ar/sites/default/files/2026-12/IF-2026-55539283-GCABA-SSGDA.pdf"
+ ],
+ "tema": "papel",
+ "placas": [
+  {
+   "t": "fechas",
+   "et": "CABA · Agenda 2027",
+   "h": "Guardate *estas fechas*",
+   "items": [
+    {
+     "f": "10 feb",
+     "x": "Presentación de todo el personal"
+    },
+    {
+     "f": "17 feb",
+     "x": "Arranca el cronograma habitual de actos públicos en línea",
+     "s": "Nivel inicial y primario"
+    },
+    {
+     "f": "1 mar",
+     "x": "Inicio de clases: inicial y primaria"
+    },
+    {
+     "f": "3 mar",
+     "x": "Inicio de clases: secundaria"
+    },
+    {
+     "f": "19 al 30 jul",
+     "x": "Receso de invierno"
+    },
+    {
+     "f": "17 dic",
+     "x": "Último día de clases"
+    }
+   ]
+  }
+ ],
+ "historia": {
+  "t": "dato",
+  "et": "CABA · 2027",
+  "n": "10/2",
+  "h": "volvemos *a la escuela*",
+  "p": "Las clases arrancan el 1 de marzo en inicial y primaria, y el 3 de marzo en secundaria."
+ },
+ "texto": "Fechas 2027 para docentes de CABA 🗓️ Guardala.\n\n10 de febrero: presentación de todo el personal\n17 de febrero: arranca el cronograma habitual de actos públicos en línea en inicial y primaria\n1 de marzo: inicio de clases en inicial y primaria\n3 de marzo: inicio de clases en secundaria\n19 al 30 de julio: receso de invierno\n17 de diciembre: último día de clases\n\nSegún la Agenda Educativa 2027 del Ministerio de Educación de la Ciudad.\n\nMandásela al grupo de la escuela 👇\n\n#docentescaba #docentes #calendarioescolar #maestras #profesores"
+}

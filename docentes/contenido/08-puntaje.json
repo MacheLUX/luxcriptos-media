@@ -1,0 +1,161 @@
+{
+ "id": "08-puntaje",
+ "cat": "info",
+ "verificado": "2026-12-31",
+ "fuentes": [
+  "https://buenosaires.gob.ar/educacion/actualizacion-del-estatuto-docente-julio-2026"
+ ],
+ "tema": "rojo",
+ "placas": [
+  {
+   "t": "portada",
+   "et": "CABA · Estatuto Docente",
+   "h": "Tu puntaje *cambia* en 2027",
+   "p": "Qué rubros se van, cuáles quedan y cuál es la fecha clave."
+  },
+  {
+   "t": "compara",
+   "h": "Qué queda y *qué se va*",
+   "a": {
+    "h": "Se van",
+    "items": [
+     "❌ Antecedentes pedagógicos",
+     "❌ Otros antecedentes",
+     "❌ Bonificación por permanencia"
+    ]
+   },
+   "b": {
+    "h": "Quedan",
+    "items": [
+     "✅ Título",
+     "✅ Otros títulos",
+     "✅ Posgrados",
+     "✅ Cursos",
+     "✅ Antigüedad"
+    ]
+   }
+  },
+  {
+   "t": "dato",
+   "n": "6",
+   "h": "puntos: el *nuevo tope* de antigüedad",
+   "p": "Antes eran 9. Si ya tenías 9, pasás a 6. Si tenías menos de 6, seguís sumando hasta llegar."
+  },
+  {
+   "t": "texto",
+   "et": "Ojo con esto",
+   "h": "Ese puntaje *no se traslada*",
+   "p": "Lo acumulado en los rubros que se eliminan no pasa a ningún otro rubro."
+  },
+  {
+   "t": "dato",
+   "n": "30/4",
+   "h": "cierra la clasificación *con las reglas nuevas*",
+   "p": "El cambio impacta en los listados de la clasificación que cierra el 30 de abril de 2027."
+  },
+  {
+   "t": "cierre",
+   "h": "¿Te *sube* o te *baja*?",
+   "p": "Contanos en comentarios y mandáselo a esa colega que todavía no se enteró."
+  }
+ ],
+ "historia": {
+  "t": "compara",
+  "et": "CABA · 2027",
+  "h": "Tu puntaje docente *cambia*",
+  "a": {
+   "h": "Se van",
+   "items": [
+    "❌ Antecedentes pedagógicos",
+    "❌ Otros antecedentes",
+    "❌ Permanencia"
+   ]
+  },
+  "b": {
+   "h": "Quedan",
+   "items": [
+    "✅ Títulos",
+    "✅ Posgrados",
+    "✅ Cursos",
+    "✅ Antigüedad (tope 6)"
+   ]
+  },
+  "p": "Lo explicamos completo en la última publicación 👆"
+ },
+ "texto": "Tu puntaje docente cambia en 2027 📌 (CABA)\n\nCon la nueva reglamentación del Estatuto:\n\n❌ Salen: antecedentes pedagógicos, otros antecedentes y la bonificación por permanencia. Ese puntaje no pasa a otro rubro.\n✅ Quedan: título, otros títulos, posgrados, cursos y antigüedad.\n🔢 La antigüedad pasa a tener un tope de 6 puntos (antes, 9).\n🗓️ Impacta en los listados de la clasificación que cierra el 30/04/2027.\n\nInformación del Ministerio de Educación de la Ciudad (Decreto 256/26).\n\n¿A vos te sube o te baja? Te leemos 👇\n\n#docentescaba #docentes #estatutodocente #puntajedocente #maestras #profesores",
+ "video": {
+  "voz": "profe",
+  "escenas": [
+   {
+    "t": "gancho",
+    "et": "CABA",
+    "h": "Tu puntaje docente *cambia*",
+    "voz": "Profe, tu puntaje cambia en dos mil veintisiete.",
+    "sub": "Profe, tu puntaje cambia en 2027."
+   },
+   {
+    "t": "lista",
+    "tema": "violeta",
+    "h": "*Se van* tres rubros",
+    "items": [
+     {
+      "x": "Antecedentes pedagógicos",
+      "no": 1
+     },
+     {
+      "x": "Otros antecedentes",
+      "no": 1
+     },
+     {
+      "x": "Permanencia",
+      "no": 1
+     }
+    ],
+    "voz": "Se van tres rubros: antecedentes pedagógicos, otros antecedentes y la bonificación por permanencia."
+   },
+   {
+    "t": "texto",
+    "tema": "rojo",
+    "et": "Ojo",
+    "h": "Ese puntaje *no pasa* a otro lado",
+    "voz": "Y ojo: ese puntaje no pasa a ningún otro rubro."
+   },
+   {
+    "t": "dato",
+    "tema": "azul",
+    "n": "6",
+    "h": "tope de *antigüedad*",
+    "p": "Antes eran 9 puntos",
+    "voz": "La antigüedad ahora tiene un tope de seis puntos. Antes eran nueve.",
+    "sub": "La antigüedad ahora tiene un tope de 6 puntos. Antes eran 9."
+   },
+   {
+    "t": "lista",
+    "tema": "verde",
+    "h": "*Siguen* sumando",
+    "items": [
+     "Títulos",
+     "Posgrados",
+     "Cursos"
+    ],
+    "voz": "Siguen sumando tus títulos, los posgrados y los cursos."
+   },
+   {
+    "t": "dato",
+    "tema": "rojo",
+    "n": "30/4",
+    "h": "la fecha *clave*",
+    "voz": "¿Cuándo impacta? En la clasificación que cierra el treinta de abril.",
+    "sub": "¿Cuándo impacta? En la clasificación que cierra el 30 de abril."
+   },
+   {
+    "t": "cierre",
+    "tema": "azul",
+    "h": "¿Te sube o *te baja*?",
+    "p": "Contanos en comentarios",
+    "voz": "¿A vos te sube o te baja? Contame acá abajo, y seguinos en Lux Docentes."
+   }
+  ]
+ },
+ "texto_tiktok": "Tu puntaje docente cambia en 2027 😳 (CABA) ¿Te sube o te baja? 👇 #docentescaba #docentes #puntajedocente #maestras #profesores"
+}
