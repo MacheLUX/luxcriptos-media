@@ -20,7 +20,8 @@ for vuelta in range(4):
     torch.manual_seed(50+vuelta*13);tx=[X[i]['voz'] for i in pend];w,r=m.generate_voice_clone(text=tx,language=['Spanish']*len(tx),voice_clone_prompt=[pr]*len(tx),max_new_tokens=int(12.5*(max(map(len,tx))*.13+4)),temperature=.8);sig=[]
     for i,a in zip(pend,w):
         y=librosa.resample(np.asarray(a,dtype=float),orig_sr=r,target_sr=SR);y,_=librosa.effects.trim(y,top_db=38);seg=list(W.transcribe(librosa.resample(y,orig_sr=SR,target_sr=16000).astype('float32'),language='es',word_timestamps=True)[0]);oi=' '.join(s.text for s in seg)
-        nota=difflib.SequenceMatcher(None,lim(oi),lim(X[i]['voz'])).ratio();print(vuelta+1,i,round(len(y)/SR,2),round(nota,2),oi,flush=True)
+        nota=max(difflib.SequenceMatcher(None,lim(oi),lim(g)).ratio() for g in (X[i]['voz'],X[i].get('sub') or X[i]['voz']))   # «2027» o «dos mil veintisiete»: las dos valen
+        print(vuelta+1,i,round(len(y)/SR,2),round(nota,2),oi,flush=True)
         if best[i] is None or nota>best[i][0]:best[i]=(nota,y,[(p.word.strip(),p.start,p.end) for s in seg for p in s.words],oi)
         if best[i][0]<.9:sig.append(i)
     pend=sig
