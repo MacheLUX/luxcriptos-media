@@ -7,7 +7,7 @@ const E = process.env, REG = "docentes/publicados.txt", API = "https://open.tikt
 const fin = (m) => { console.log("::error::" + m); process.exit(1); };
 const tapar = (...k) => k.forEach((x) => x && console.log("::add-mask::" + x));
 const guardar = (v) => execSync(`gh secret set DOCENTES_TT_REFRESH_TOKEN --repo ${E.GITHUB_REPOSITORY}`, { input: v, env: { ...E, GH_TOKEN: (E.GH_SECRETS_TOKEN || "").trim() }, stdio: ["pipe", "ignore", "ignore"] });
-const clave = async (b) => { const r = await (await fetch(API + "oauth/token/", { method: "POST", body: new URLSearchParams({ client_key: E.TT_CLIENT_KEY, client_secret: E.TT_CLIENT_SECRET, ...b }) })).json(); tapar(r.access_token, r.refresh_token); return r; };
+const clave = async (b) => { const r = await (await fetch(API + "oauth/token/", { method: "POST", headers: { "Content-Type": "application/x-www-form-urlencoded" }, body: new URLSearchParams({ client_key: E.TT_CLIENT_KEY, client_secret: E.TT_CLIENT_SECRET, ...b }) })).json(); tapar(r.access_token, r.refresh_token); return r; };
 let tk;
 if (E.MODO === "conectar") {
   let c = String(JSON.parse(fs.readFileSync(E.GITHUB_EVENT_PATH, "utf8")).inputs?.codigo || "").trim(); tapar(c);
