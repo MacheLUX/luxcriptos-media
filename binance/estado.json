@@ -1,13 +1,7 @@
 {
  "serie": {
   "BTC": null,
-  "ETH": {
-   "fecha": "2026-12-29",
-   "r": false,
-   "nivel": 1522,
-   "min": 1521.8,
-   "max": 1526.4
-  }
+  "ETH": null
  },
  "tendencia": [
   {
@@ -28,5 +22,5 @@
   }
  ],
  "vuelta": 1,
- "ultimo": "BTC"
+ "ultimo": "ETH"
 }
