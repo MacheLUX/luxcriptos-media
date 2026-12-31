@@ -200,4 +200,10 @@ Etiquetas sugeridas para público general: humor argentino, comedia familiar, an
 - Priorizar humor que se entienda sin palabras: caras, caídas, el gallo.
 ## L08 El secreto de Joel
 - Hecho con frases reales de Joel (`REAL` en `guion.py`): se usan tal cual, nunca se imitan ni se vuelven a grabar. No se nombra a nadie de afuera.
-- El próximo largo es L09.
+## L09 ¡Dejame dormir! (30/12/2026, idea del dueño)
+- Uma no duerme por culpa de Joel y Mía, y Claudio se la cobra: lo había contratado ella con maíz. Hecho como el dueño lo contó: **primero una situación real, simple y suya; después exagerarla**. Las historias inventadas de cero las rechazó.
+- Retención: gancho con una pregunta abierta, algo peor cada 15 a 20 segundos y un remate que repite la primera broma ("Uma... ¿estás dormida?").
+- Piezas nuevas en `L09/esc.js`: `piezaU` (cuarto de Uma), `camas`/`acost` (acostados desde arriba), `ANTI` (antifaz), `oje` (ojeras), `autoI`/`autoE` (auto por dentro y por fuera, sin marca), `calle`, `piezaM` (pieza de madera de los abuelos), `gCanta`, `KIKI`, `cunaL`, `telP`, `guisoP`, `aula`, piyamas con `pp`/`nep`.
+- Casa de los abuelos nueva: `mundo(...,{nueva:1})` (dos pisos, arriba de madera, paredón de ladrillo, palmeras). Usarla siempre en lo nuevo.
+- En pantalla no van nombres de escuelas, barrio, distancias, horarios reales ni marcas de autos.
+- El próximo largo es L10 y el próximo corto, 011.
