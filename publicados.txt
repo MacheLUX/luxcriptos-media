@@ -79,3 +79,4 @@ binance	binance	texto	Cierra la vela de 2026. Abre la de 2027 🎆	binance/2026-
 2026-12-31	instagram	reel	Propósitos 2027 de un trader 📝	videos/2026-12-31/2026-12-31-propositos-2027.mp4	18000604421841304
 2026-12-31	instagram	historia	Propósitos 2027 de un trader 📝	videos/2026-12-31/2026-12-31-propositos-2027.mp4	17961934677338586
 2026-12-31	tiktok	borrador	Propósitos 2027 de un trader 📝	videos/2026-12-31/2026-12-31-propositos-2027.mp4	v_inbox_file~v2.7725632370656839698
+2026-12-31	binance	video	Propósitos 2027 de un trader 📝	videos/2026-12-31/2026-12-31-propositos-2027.mp4	404983938128986
