@@ -207,3 +207,7 @@ Etiquetas sugeridas para público general: humor argentino, comedia familiar, an
 - Casa de los abuelos nueva: `mundo(...,{nueva:1})` (dos pisos, arriba de madera, paredón de ladrillo, palmeras). Usarla siempre en lo nuevo.
 - En pantalla no van nombres de escuelas, barrio, distancias, horarios reales ni marcas de autos.
 - El próximo largo es L10 y el próximo corto, 011.
+## L10 Nos vemos el año que viene (31/12/2026, idea del dueño)
+- Real: fin de año repartidos en varias casas; Alicia miraba videítos, Oscar quería atención y terminó retado. Exagerado: Joel entiende que no los ve por un año entero y cree que la mesa llora por él (se reían).
+- Piezas nuevas en `L10/esc.js`: `galeria` (galería de los abuelos de noche, fija), `mantel(y,t,{dx,limpia,salta})`, `telH` (videollamada en primera persona, con Joel en el recuadro), `piezaJ`, `oficina` (Diego), `piezaA` (Abiel y Camilo), `livV` (velas de Rocío), `CONO` (gorrito), `TAPA` (manos en la cara), `celB`, `luzCel`.
+- El próximo largo es L11 y el próximo corto, 011. Pendiente: adelanto vertical de L10.

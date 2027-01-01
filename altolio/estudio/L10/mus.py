@@ -1,0 +1,53 @@
+exec(open('../largo/musini.py').read())
+def sil(t,g=1):put(S,t,sl(300,1300,.9),.16*g);put(S,t+.9,golpe(),.35*g);[put(S,t+.9+.03*i,crunch(),.16*g) for i in range(8)]   # cohete lejano
+def suspi(a,z):cuna(a,z,70,1.2)
+tr('gancho','gancho',lambda a,z:alegre(a,vf('gancho')+.1,132));tr('congela','congela',lambda a,z:(stinger(M,a+.5,1.1),drone(a+.6,z,33,.6)))
+tr('titulo','titulo',lambda a,z:fiesta(a+.3,z,150,1.1));tr('imagina','imagina',lambda a,z:drama(a,z,84,1.3))
+tr('mesa','mesa',lambda a,z:fiesta(a,z,128,.9));tr('scroll','scroll',lambda a,z:chip(a,z,140,.8));tr('sal','sal',lambda a,z:noir(a,vf('sal')+1.45,100,.8,0));tr('luces','luces',lambda a,z:funk(a,vf('luces',0)+.3,118,1.1))
+tr('sergy','sergy',lambda a,z:fiesta(a,z,140,.7));tr('diego','diego',lambda a,z:tenso(a,z,140));tr('abiel','abiel',lambda a,z:chip(a,vf('abiel')-.05,120,.7));tr('cinco','cinco',lambda a,z:(stinger(M,a+.3,1.3),trem(a+.3,z,48,1.2)))
+tr('theo','theo',lambda a,z:drama(a,z,76,.7));tr('baile','baile',lambda a,z:funk(a,a+3.5,112,1.1));tr('copion','copion',lambda a,z:villano(a,z,96,1.1))
+tr('estalla','estalla',lambda a,z:tenso(a,vo('estalla')-.1,150));tr('levanta','levanta',lambda a,z:(drone(a+.2,vo('levanta',1)-.2,31,.9),trem(a+.6,vo('levanta')-.1,40,1)));tr('reto','reto',lambda a,z:rock(a,z,150,.9))
+tr('loros','loros',lambda a,z:alegre(a,z,150));tr('risas','risas',lambda a,z:fiesta(a,z,150,.7));tr('lloran','lloran',lambda a,z:suspi(a,z));tr('espia','espia',lambda a,z:(drone(a,vo('espia'),33,.8),villano(vf('espia')+.2,z,100,1.3)))
+tr('reino','reino',lambda a,z:fanf(a+.15,1.1));tr('reino','reino',lambda a,z:funk(a+1.5,z,104,.9));tr('cara','cara',lambda a,z:suspi(a,z));tr('idea','idea',lambda a,z:noir(a,a+1.9,84,.7,0));tr('llama','llama',lambda a,z:suspi(vo('llama',1)-.1,z))
+tr('cuenta','cuenta',lambda a,z:trem(a,z,52,1.3));tr('doce','doce',lambda a,z:fiesta(a+.05,a+2.8,160,1.3));tr('doce','doce',lambda a,z:cuna(a+2.9,z,80,1.1))
+tr('puerta','puerta',lambda a,z:fanf(vo('puerta')-.45,1));tr('abrazo','abrazo',lambda a,z:alegre(a,z,126));tr('copa','copa',lambda a,z:funk(a,vo('copa')-.45,96,1.0));tr('final','final',lambda a,z:(noir(a,vo('final')-.2,80,.8,0),fiesta(vf('final')+.55,z,156,1.3)))
+normaliza()
+for k in('mesa','sal','luces','baile','levanta','risas','cara','idea','llama'):amb('grillos',I[k],E[k],.10)
+for k in('copa','final','puerta'):amb('pajaros',I[k],E[k],.13)
+for k in('mesa','luces','sergy','idea','cara'):sil(I[k]+.7,.8)
+put(S,I['congela'],bip(700,350,.18),.3);put(S,I['congela']+.45,raya(.25),.8);tac(vo('congela')-.25,1.2)
+a=I['titulo'];put(S,a+.1,wh(.4),.8);tac(a+.36,1.5);[sil(a+.6*i,.9) for i in range(3)]
+a=I['imagina'];put(S,a,sl(900,200,.6),.35);[tac(a+2.3+i*.5,.9) for i in range(4)];rl('viento',a+4.2,.7,0,2.1);put(S,a+4.3,cuerda(nt(38),1.8),.3)
+a=I['mesa'];rl('risasgrupo',a,.35,0,3.4)
+a=I['scroll'];[put(S,a+i*.45,wh(.16),.8) for i in range(2)];put(S,a+.1,mar(nt(84),.3),.4)
+a=vf('sal');put(S,a+.5,wh(.35),.9);tac(a+.97,1.4);put(S,a+1.5,boing(150,.5),.8)
+a=I['luces'];[put(S,a+.3+i*.07,din(1200+i*120,.3),.25) for i in range(8)];put(S,vf('luces')+.45,boing(110,.5),.7)
+for k in('sergy','diego','abiel'):put(S,I[k],bip(620,930,.16),.35)
+a=I['diego'];[put(S,a+.2+i*.4,escob(.14),.5) for i in range(7)];rl('teclas',a,.4,0,2)
+a=vf('abiel');put(S,a-.05,bip(500,160,.3),.5);put(S,a+.1,fil(R.normal(size=int(.5*sr)),[1200,5000],'band')*.25,.4)
+a=I['cinco'];tac(a+.02,1.8);[put(S,a+.35+i*.12,golpe(),1.0) for i in range(5)]
+a=I['theo'];rl('bebe1',a+.05,.85,0,3.6)
+a=I['baile'];baile_(a+.1,a+3.5,1.0);put(S,a+3.5,raya(.3),.9);rl('gallo3',a+3.7,.6,0,1.1)
+a=I['copion'];put(S,a+.05,wh(.4),.7);rl('comida',vf('copion')+.1,.5,0,.8)
+a=vo('estalla');tac(a-.1,2.6);rl('vidrio',a-.05,.45,0,.9);put(S,a-.1,crunch(),1.3);put(S,a-.8,wh(.5),.8)
+a=vf('estalla');put(S,a+.25,raya(.18),.5);amb('grillos',a+.35,E['estalla'],.45);tac(a+1.1,.5);put(S,a+1.15,din(2300,.5),.25)
+a=I['levanta'];put(S,vo('levanta')-.5,golpe(),1.6);rl('trueno2',vf('levanta',0)+.05,.5,0,1.5);put(S,vf('levanta')+.25,gota(300),1.0)
+a=I['reto'];[put(S,vo('reto')+i*.45,golpe(),1.0) for i in range(6)];tac(vf('reto')-.55,2.2);put(S,vf('reto')+.2,sl(900,180,.5),.5)
+a=I['loros'];[put(S,a+.05+i*.13,graz(),.45) for i in range(3)];[put(S,vf('loros')+.05+i*.15,graz(),.5) for i in range(4)]
+a=I['risas'];rl('risasgrupo',a,1.0,0,2.9);rl('risa',a+.2,.7,0,2.6);[rl('golpes',a+1.3,.5,0,.8)]
+a=I['lloran'];put(S,a,bip(620,930,.16),.3)
+a=I['espia'];put(S,a+.5,wh(.5),1.0);[put(S,a+.2+i*.1,escob(.1),.6) for i in range(4)];rl('risamala',vf('espia')+.3,1.1,0,1.9)
+a=I['reino'];put(S,a+.05,din(1568,.8),.4);rl('gallo2',a+.9,.6,0,1.2);[put(S,a+1.6+i*.3,wh(.2),.5) for i in range(8)]
+a=I['cara'];put(S,a+2.2,gota(420),.4)
+a=I['idea'];put(S,a+2.0,din(1760,.9),.6);put(S,a+2.05,din(2217,.9),.45)
+a=I['llama']
+for i in range(2):[put(S,a+.02+i+j*.06,din([880,1175][j%2],.14),.5) for j in range(9)]
+a=vf('llama');tac(a+.1,.6)
+a=vo('cuenta');d=(vf('cuenta')-a)/3;[tac(a+i*d,1.6) for i in range(3)]
+a=I['doce'];rl('risasgrupo',a+.3,.6,0,2.5);rl('aplauso',a+.2,.5,0,2.6);[(put(S,a+.05+i*.42,golpe(),.9),[put(S,a+.1+i*.42+.03*j,crunch(),.3) for j in range(9)]) for i in range(7)];sil(a+3.0,.6);sil(a+3.8,.5)
+a=I['negro'];put(S,a+2.9,din(659,1.0),1.0);put(S,a+3.25,din(523,1.0),1.0)
+a=I['puerta'];rl('puerta1',a+.1,.8,0,.9);put(S,vo('puerta')-.5,wh(.35),.8)
+a=I['abrazo'];put(S,a+.05,pal(),1.1);put(S,a+.1,boing(200,.4),.5);put(S,vf('abrazo')+.35,pop1(700),.9)
+a=I['copa'];rl('sorbo',a+.1,.5,0,.8);put(S,vo('copa')-.35,raya(.3),.9);rl('vidrio',vo('copa')+.58,1.0,0,1.2)
+a=I['final'];corre_(a+.3,vo('final'),.09,.6);rl('risanena',a+.2,.45,0,1.3);f=vf('final');rl('perro',f+.55,.7,0,.8);rl('gallo1',f+.95,.9,0,1.6);put(S,f+.6,golpe(),1.3);sil(f+1.9)
+cierra(TELE=('sergy','diego','abiel'),ECO=('reto','espia'))
