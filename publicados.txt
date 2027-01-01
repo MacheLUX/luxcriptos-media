@@ -75,3 +75,7 @@ extras	binance	video	Estas operaciones no las abrí yo 👀	videos/extras/bot-lu
 binance	binance	texto	Cierra la vela de 2026. Abre la de 2027 🎆	binance/2026-12-31-feliz-2027.txt	404955936803370
 2026-12-31	instagram	foto	Cierra la vela de 2026. Abre la de 2027 🎆	posts/2026-12-31/feliz-2027.jpg	DhoVrkojR3p
 2026-12-31	instagram	historia	Cierra la vela de 2026. Abre la de 2027 🎆	posts/2026-12-31/feliz-2027-historia.jpg	4064594109653656861
+2026-12-31	youtube	short	Propósitos 2027 de un trader 📝	videos/2026-12-31/2026-12-31-propositos-2027.mp4	HaSjT1bgaBs
+2026-12-31	instagram	reel	Propósitos 2027 de un trader 📝	videos/2026-12-31/2026-12-31-propositos-2027.mp4	18000604421841304
+2026-12-31	instagram	historia	Propósitos 2027 de un trader 📝	videos/2026-12-31/2026-12-31-propositos-2027.mp4	17961934677338586
+2026-12-31	tiktok	borrador	Propósitos 2027 de un trader 📝	videos/2026-12-31/2026-12-31-propositos-2027.mp4	v_inbox_file~v2.7725632370656839698
