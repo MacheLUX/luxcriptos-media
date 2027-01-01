@@ -1,0 +1,75 @@
+{
+ "id": "09-fechas-2027b",
+ "musica": 3,
+ "escenas": [
+  {
+   "s": 2,
+   "h": "Docentes de CABA: guarden *estas fechas*",
+   "sub": "Agenda Educativa 2027",
+   "cel": "s-rec.png",
+   "luz": [
+    "violeta",
+    "oro"
+   ]
+  },
+  {
+   "s": 5,
+   "h": "Arranca *el año*",
+   "luz": [
+    "verde",
+    "azul"
+   ],
+   "filas": [
+    [
+     "10 feb",
+     "Presentación de todo el personal"
+    ],
+    [
+     "17 feb",
+     "Cronograma habitual de actos públicos en línea",
+     "Nivel inicial y primario"
+    ],
+    [
+     "1 mar",
+     "Inicio de clases",
+     "Inicial y primaria"
+    ],
+    [
+     "3 mar",
+     "Inicio de clases",
+     "Secundaria"
+    ]
+   ]
+  },
+  {
+   "s": 4,
+   "h": "Y para *respirar*",
+   "sub": "Según el Ministerio de Educación de la Ciudad",
+   "luz": [
+    "oro",
+    "rojo"
+   ],
+   "filas": [
+    [
+     "19 al 30 jul",
+     "Receso de invierno"
+    ],
+    [
+     "17 dic",
+     "Último día de clases"
+    ]
+   ]
+  },
+  {
+   "s": 3,
+   "h": "Ponelas en tu agenda y *que te avise*",
+   "cel": "s-rec.png",
+   "lado": 1,
+   "fichas": [
+    "🔔 Tu mensaje",
+    "⏰ Tu horario",
+    "📅 Tus días"
+   ]
+  }
+ ]
+}

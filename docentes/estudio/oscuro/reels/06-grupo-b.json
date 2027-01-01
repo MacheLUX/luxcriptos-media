@@ -1,0 +1,47 @@
+{
+ "id": "06-grupo-b",
+ "musica": 3,
+ "escenas": [
+  {
+   "s": 5.5,
+   "h": "El grupo *de la escuela*",
+   "luz": [
+    "verde",
+    "violeta"
+   ],
+   "chat": [
+    [
+     "Seño Laura · 21:58",
+     "Buenas noches, ¿mañana hay clases?"
+    ],
+    [
+     "Profe Diego · 21:59",
+     "👍"
+    ],
+    [
+     "Seño Marta · 22:14",
+     "Perdón, ¿qué se decidió?"
+    ],
+    [
+     "yo",
+     "Silenciar durante 8 horas"
+    ]
+   ]
+  },
+  {
+   "s": 3.5,
+   "h": "Hay *un lugar mejor*",
+   "cel": "s-com.png",
+   "lado": 1,
+   "fichas": [
+    "💬 Salas por nivel",
+    "🔕 Entrás cuando querés",
+    "📎 Materiales"
+   ],
+   "luz": [
+    "azul",
+    "oro"
+   ]
+  }
+ ]
+}

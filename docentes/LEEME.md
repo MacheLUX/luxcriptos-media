@@ -45,6 +45,7 @@ Nada de placas básicas con listas de texto. Siempre como `16-ia-fuerte` y `17-i
 - Herramientas que los docentes buscan: IA, datos del curso, proyectos, correcciones, informes, editor de video, avisos a medida. Nada de bingos ni sopas de letras.
 - **Siempre con música y hashtags.** Instagram no deja ponerle música a un carrusel desde afuera: por eso va como reel o la historia en video (`historia` acepta un .mp4 de `video/`).
 - No prometer números que no se puedan asegurar.
+**Forma normal de hacer una pieza:** escribir `estudio/oscuro/reels/ID.json` (escenas; copiar una que ya esté), revisar con `python3 docentes/estudio/oscuro/reel.py ID hoja` (deja `estudio/tmp/ID/hoja.jpg`), generar con `python3 docentes/estudio/oscuro/reel.py ID` y sumarla a `cola.json` con `video`, `tapa` (milisegundo de la tapa), `historia` (el mismo .mp4) y 9 a 11 hashtags. No usar más las placas de `contenido/` para Instagram.
 Plantilla: `estudio/oscuro/` (`car.html?s=N` placa 1080x1350, `&h=1920` historia, `&v=1` versión animada; `car.mjs` saca las placas y `reel.mjs` los cuadros; ajustar las rutas). Música: `estudio/musica.py`.
 
 ## Estilo

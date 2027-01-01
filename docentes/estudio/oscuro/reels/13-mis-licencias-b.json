@@ -1,0 +1,38 @@
+{
+ "id": "13-mis-licencias-b",
+ "musica": 3,
+ "escenas": [
+  {
+   "s": 2.5,
+   "h": "¿Cuántos días de licencia *usaste este año*?",
+   "cel": "s-lic.png",
+   "luz": [
+    "rojo",
+    "violeta"
+   ]
+  },
+  {
+   "s": 3.5,
+   "h": "Anotalas *y listo*",
+   "sub": "Tu registro personal. No reemplaza trámites oficiales.",
+   "cel": "s-lic.png",
+   "lado": 1,
+   "fichas": [
+    "📅 Desde y hasta",
+    "🔢 Suma los días",
+    "📄 PDF y Excel"
+   ],
+   "luz": [
+    "verde",
+    "azul"
+   ]
+  },
+  {
+   "s": 3,
+   "h": "Todo en *un solo lugar*",
+   "sub": "Probala gratis. Vos revisás y decidís.",
+   "cierre": 1,
+   "cel2": "s-lic.png"
+  }
+ ]
+}

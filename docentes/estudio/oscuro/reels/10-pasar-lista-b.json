@@ -1,0 +1,53 @@
+{
+ "id": "10-pasar-lista-b",
+ "musica": 3,
+ "escenas": [
+  {
+   "s": 2.5,
+   "h": "¿Todavía sumás la asistencia *a mano*?",
+   "cel": "s-asis2.png",
+   "luz": [
+    "rojo",
+    "violeta"
+   ]
+  },
+  {
+   "s": 3.5,
+   "h": "Tocás el nombre *y listo*",
+   "cel": "s-asis2.png",
+   "lado": 1,
+   "fichas": [
+    "✅ Presente",
+    "🚫 Ausente",
+    "⏰ Tarde",
+    "📄 Justificado"
+   ],
+   "luz": [
+    "verde",
+    "azul"
+   ]
+  },
+  {
+   "s": 3,
+   "h": "La IA te dice *a quién mirar*",
+   "cel": "s-datos.png",
+   "lado": 1,
+   "fichas": [
+    "📊 Porcentajes",
+    "⚠️ En riesgo",
+    "📄 Planilla lista"
+   ],
+   "luz": [
+    "azul",
+    "violeta"
+   ]
+  },
+  {
+   "s": 3,
+   "h": "Todo en *un solo lugar*",
+   "sub": "Probala gratis. Vos revisás y decidís.",
+   "cierre": 1,
+   "cel2": "s-asis2.png"
+  }
+ ]
+}

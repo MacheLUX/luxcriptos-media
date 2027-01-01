@@ -1,0 +1,52 @@
+{
+ "id": "03-vacaciones-b",
+ "musica": 3,
+ "escenas": [
+  {
+   "s": 5,
+   "h": "Vacaciones *de un docente*",
+   "luz": [
+    "oro",
+    "azul"
+   ],
+   "filas": [
+    [
+     "Día 1",
+     "Dormir."
+    ],
+    [
+     "Día 2",
+     "Dormir otra vez."
+    ],
+    [
+     "Día 3",
+     "«¿Y si adelanto la planificación?»"
+    ],
+    [
+     "Día 4",
+     "Abrir la compu. Mirarla. Cerrarla."
+    ],
+    [
+     "Día 40",
+     "Todo junto, para ayer.",
+     "",
+     1
+    ]
+   ]
+  },
+  {
+   "s": 3.5,
+   "h": "Este año, que la haga *la IA*",
+   "hojas": [
+    "plan-1"
+   ],
+   "cel": "s-proy.png",
+   "lado": -1,
+   "pide": "armame la planificación de lengua para 4to",
+   "luz": [
+    "violeta",
+    "oro"
+   ]
+  }
+ ]
+}

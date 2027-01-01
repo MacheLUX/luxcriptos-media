@@ -1,0 +1,45 @@
+{
+ "id": "02-asistente-b",
+ "musica": 3,
+ "escenas": [
+  {
+   "s": 4.5,
+   "h": "Domingo, 23:40. *Mañana, 7:30.*",
+   "luz": [
+    "azul",
+    "violeta"
+   ],
+   "chat": [
+    [
+     "yo",
+     "necesito una actividad de lectura para 4to, es para mañana 😭"
+    ],
+    [
+     "Asistente IA",
+     "Tranqui, ya está. ¿Word o PDF?"
+    ],
+    [
+     "yo",
+     "word. te amo"
+    ],
+    [
+     "Asistente IA",
+     "Lista. ¡A dormir, seño! 😴"
+    ]
+   ]
+  },
+  {
+   "s": 3,
+   "h": "Le escribís como *a un colega*",
+   "sub": "Con errores, apurada o desde el sillón. Te entiende igual.",
+   "cel": "s-dom.png"
+  },
+  {
+   "s": 3,
+   "h": "Todo en *un solo lugar*",
+   "sub": "Probala gratis. Vos revisás y decidís.",
+   "cierre": 1,
+   "cel2": "s-dom.png"
+  }
+ ]
+}

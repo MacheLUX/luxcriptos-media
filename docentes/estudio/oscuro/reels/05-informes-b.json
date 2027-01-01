@@ -1,0 +1,49 @@
+{
+ "id": "05-informes-b",
+ "musica": 3,
+ "escenas": [
+  {
+   "s": 3,
+   "h": "Un modelo. *Todo el curso.*",
+   "hojas": [
+    "inf0-1",
+    "inf1-1",
+    "inf2-1"
+   ],
+   "pide": "completá este modelo para cada alumno",
+   "luz": [
+    "violeta",
+    "azul"
+   ]
+  },
+  {
+   "s": 4,
+   "h": "Así de *simple*",
+   "luz": [
+    "oro",
+    "verde"
+   ],
+   "filas": [
+    [
+     "1",
+     "Subís el Word o PDF de tu escuela"
+    ],
+    [
+     "2",
+     "Pedís una copia para cada alumno"
+    ],
+    [
+     "3",
+     "Revisás, corregís y firmás"
+    ]
+   ]
+  },
+  {
+   "s": 3,
+   "h": "Todo en *un solo lugar*",
+   "sub": "Probala gratis. Vos revisás y decidís.",
+   "cierre": 1,
+   "cel2": "s-proy.png"
+  }
+ ]
+}

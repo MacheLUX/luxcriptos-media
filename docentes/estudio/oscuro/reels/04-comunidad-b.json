@@ -1,0 +1,38 @@
+{
+ "id": "04-comunidad-b",
+ "musica": 3,
+ "escenas": [
+  {
+   "s": 3,
+   "h": "Tu sala de profes, *sin horario*",
+   "cel": "s-com.png",
+   "luz": [
+    "verde",
+    "violeta"
+   ]
+  },
+  {
+   "s": 3.5,
+   "h": "Alguien ya resolvió *lo que te preocupa*",
+   "cel": "s-com.png",
+   "lado": 1,
+   "fichas": [
+    "💬 Chat en vivo",
+    "👥 Salas por nivel",
+    "📍 Tu jurisdicción",
+    "📎 Materiales"
+   ],
+   "luz": [
+    "azul",
+    "oro"
+   ]
+  },
+  {
+   "s": 3,
+   "h": "Todo en *un solo lugar*",
+   "sub": "Probala gratis. Vos revisás y decidís.",
+   "cierre": 1,
+   "cel2": "s-com.png"
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "id": "11-tema-a-y-b-b",
+ "musica": 3,
+ "escenas": [
+  {
+   "s": 3,
+   "h": "Dos temas, *un solo pedido*",
+   "hojas": [
+    "exam-1",
+    "exam-2"
+   ],
+   "pide": "armame una prueba de fracciones para 5to, tema A y B",
+   "luz": [
+    "rojo",
+    "violeta"
+   ]
+  },
+  {
+   "s": 3.5,
+   "h": "Con *la clave* de corrección",
+   "sub": "Las mismas preguntas, mezcladas. Vos corregís sin marearte.",
+   "hojas": [
+    "exam-1",
+    "exam-2"
+   ],
+   "cel": "s-notas2.png",
+   "lado": 1,
+   "fichas": ["✅ La clave, lista"],
+   "luz": [
+    "oro",
+    "rojo"
+   ]
+  },
+  {
+   "s": 4,
+   "h": "Antes de *imprimir*",
+   "luz": [
+    "verde",
+    "azul"
+   ],
+   "filas": [
+    [
+     "🔎",
+     "Leé los dos temas enteros"
+    ],
+    [
+     "⚖️",
+     "Fijate que tengan la misma dificultad"
+    ],
+    [
+     "🧩",
+     "Adaptalos a tu grupo"
+    ]
+   ]
+  },
+  {
+   "s": 3,
+   "h": "Todo en *un solo lugar*",
+   "sub": "Probala gratis. Vos revisás y decidís.",
+   "cierre": 1
+  }
+ ]
+}

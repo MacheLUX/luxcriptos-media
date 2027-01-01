@@ -1,0 +1,81 @@
+{
+ "id": "12-informe-que-sirve-b",
+ "musica": 3,
+ "escenas": [
+  {
+   "s": 3,
+   "h": "Un informe que *sí dice algo*",
+   "hojas": [
+    "inf1-1"
+   ],
+   "luz": [
+    "violeta",
+    "oro"
+   ]
+  },
+  {
+   "s": 4.5,
+   "h": "Las *cuatro partes*",
+   "luz": [
+    "azul",
+    "verde"
+   ],
+   "filas": [
+    [
+     "1",
+     "Qué observaste",
+     "Un hecho concreto, sin etiquetas"
+    ],
+    [
+     "2",
+     "En qué situación",
+     "En grupo, solo, al leer, al exponer"
+    ],
+    [
+     "3",
+     "Qué probaste",
+     "La ayuda que le diste"
+    ],
+    [
+     "4",
+     "Cómo sigue",
+     "El próximo paso"
+    ]
+   ]
+  },
+  {
+   "s": 5,
+   "h": "Mismo alumno, *otro informe*",
+   "luz": [
+    "rojo",
+    "verde"
+   ],
+   "filas": [
+    [
+     "👎",
+     "«Le cuesta concentrarse»"
+    ],
+    [
+     "👍",
+     "«En trabajos largos deja la consigna por la mitad. Con pasos cortos, la termina.»",
+     "",
+     1
+    ]
+   ]
+  },
+  {
+   "s": 3,
+   "h": "La IA te arma *el borrador*",
+   "hojas": [
+    "inf0-1",
+    "inf1-1",
+    "inf2-1"
+   ],
+   "pide": "hacé los informes de todo 4to B",
+   "luz": [
+    "violeta",
+    "azul"
+   ]
+  }
+ ]
+}
