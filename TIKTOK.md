@@ -2,6 +2,19 @@
 Tocá el botón de copiar de cada cuadro y pegalo en la descripción del borrador. Arriba está siempre el más nuevo.
 
 ## LUX Criptos · @lux.criptos
+**31/12 · Propósitos 2027 de un trader 📝**
+
+```text
+Propósitos 2027 de un trader 📝
+Este año sí. O casi.
+
+¿Cuál vas a romper primero?
+
+#trading #trader #humortrader #bitcoin #añonuevo
+
+Contenido educativo. No es asesoramiento financiero.
+```
+
 **30/12 · Las etapas de una operación 🎢**
 
 ```text
@@ -26,21 +39,6 @@ El stop no se toca. Bueno, un poquito. Bueno, ahora soy inversor a largo plazo.
 #trading #trader #humortrader #bitcoin #stoploss
 
 Ejemplo con precios ficticios. Contenido educativo. No es asesoramiento financiero.
-```
-
-**extras · Estas operaciones no las abrí yo 👀**
-
-```text
-Estas operaciones no las abrí yo 👀
-Las abrió el bot de LUX Criptos, solo, en MetaTrader 5: una en Bitcoin y tres en oro. Y cada una aparece en el gráfico de LUX con su entrada, su stop y su objetivo.
-
-Es una cuenta demo. Y sí, el bot también pierde: ningún sistema acierta siempre. Por eso el stop va primero.
-
-¿Lo dejarías operar solo? Comenta SÍ o NO 👇
-
-#trading #botdetrading #metatrader5 #oro #bitcoin #gestionderiesgo
-
-Contenido educativo. Operaciones en cuenta demo: los resultados pasados no garantizan resultados futuros. No es asesoramiento financiero. Operar tiene riesgo. Voz generada con IA.
 ```
 
 ## LUX Docentes
