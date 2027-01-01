@@ -169,7 +169,7 @@ Ante la duda, `ninos: true`. Los capítulos 000, 002, 003 y 004 se hicieron como
 Etiquetas sugeridas para público general: humor argentino, comedia familiar, animación, familia argentina, alto lio.
 
 ## Próximas historias (usar una por día, tachar la hecha y sumar otra original)
-0. **HACER PRIMERO (corto): La taza** (Joel, Alicia, Mache, Zapi, Laisa; basada en algo que le pasó a la familia): Joel le cuenta a la abuela que el tío encontró un escorpión. Cada vez que lo cuenta es más grande: como un perro, como un auto, como un edificio, y lo vemos así, estilo película de monstruos, con Mache de héroe exagerado. La realidad: Mache gritando arriba de una silla y un bichito que lo tapa con una taza, de lejos y con una escoba larga. Alicia, tranquila, toma un té. Joel: "¿Y sabés en qué taza lo puso?". Silencio. Alicia mira su taza. Remate: adentro no hay nada… y Zapi pasa caminando por atrás con sus zapatillas. Nadie lo toca nunca ni lo toma; lo maneja un adulto. En la descripción: «Los escorpiones de verdad no se tocan: ¡avisale a un grande!». No usar el audio real ni repetir el video viejo del canal.
+0. ~~**La taza**~~ hecha: corto 011 (1/1/2027).
 1. **La bolsa de bolsas** (Joel, Mía, Alicia, Oscar): Alicia pide "una bolsita". Joel y Mía se meten a buscarla en la bolsa llena de bolsas como exploradores, cada vez más adentro. Encuentran a Oscar, que entró a buscar una hace tres días, y al fondo el trono secreto de Claudio. (Imaginación evidente: nadie se pone una bolsa en la cabeza.)
 2. **En cinco minutos nos vamos** (Joel, Mía, Mache, Alicia, Belén): los grandes se despiden en la puerta. A los nenes les crece la barba esperando. Cuando por fin arrancan: "¡Ay, me olvidé de contarte!".
 3. **La bestia de la siesta** (Joel, Mía, Camilo, Oscar): un rugido sale del cuarto y van con ollas de casco a salvar al abuelo. La que ronca es Alicia, y Oscar pide que lo rescaten.
@@ -182,6 +182,7 @@ Etiquetas sugeridas para público general: humor argentino, comedia familiar, an
 10. **El baile perfecto** (Brisa, Claudio): graba veinte veces y Claudio le arruina todas para echarla del patio, hasta que aparece Laisa a bailar y él huye en pleno plano.
 
 11. **El plan maestro** (Claudio, Laisa, Joel, Mía): Claudio presenta su plan perfecto para conquistar el patio, con maqueta y todo. Contempla cada detalle menos uno: Laisa se durmió arriba de la maqueta.
+12. **El turno del abuelo** (Oscar, Joel, Mía, Claudio): Oscar dice que "cierra los ojos un segundito" mirando la tele. Cada vez que alguien agarra el control, sin despertarse: "La estoy viendo". Los nenes creen que el abuelo ve con los párpados y preparan un robo de guante blanco. Cuando por fin cambian de canal, el que protesta es Claudio, que era el que la estaba viendo.
 
 ## Ideas para capítulos largos (tachar la hecha y sumar otra)
 1. **En cinco minutos nos vamos**: la despedida eterna contada como película de náufragos; los nenes sobreviven en el auto mientras los grandes siguen en la puerta y Claudio aprovecha para tomar la casa.
@@ -211,3 +212,8 @@ Etiquetas sugeridas para público general: humor argentino, comedia familiar, an
 - Real: fin de año repartidos en varias casas; Alicia miraba videítos, Oscar quería atención y terminó retado. Exagerado: Joel entiende que no los ve por un año entero y cree que la mesa llora por él (se reían).
 - Piezas nuevas en `L10/esc.js`: `galeria` (galería de los abuelos de noche, fija), `mantel(y,t,{dx,limpia,salta})`, `telH` (videollamada en primera persona, con Joel en el recuadro), `piezaJ`, `oficina` (Diego), `piezaA` (Abiel y Camilo), `livV` (velas de Rocío), `CONO` (gorrito), `TAPA` (manos en la cara), `celB`, `luzCel`.
 - El próximo largo es L11 y el próximo corto, 011. Pendiente: adelanto vertical de L10.
+## Corto 011 La taza (1/1/2027)
+- Corto vertical entero con el motor actual: `011/corto.py` usa todas las tomas y `bash hacer.sh SALIDA.mp4` hace bocas, música, cuadros y video. **Modelo para los cortos que no son adelanto.** Se ve de x=656 a x=1264: todo lo importante va centrado en 960, y nada clave entre y=865 y y=985 (subtítulos).
+- Piezas nuevas en `011/esc.js`: `tazaR` (la taza roja con lunares de Alicia), `mesaK` (mesa de la cocina), `platG`/`galM` (galletitas), `sillaM`/`respaldo`, `escoba`, `capa`, `negro` (convierte cualquier dibujo en silueta), `sombraE` (sombra de Zapi en la pared), `bichoA` (Zapi desde arriba), `zapiTe`, `cielo`/`edif` (ciudad de noche), `pega` (lleva la mano de un personaje a un punto).
+- El próximo corto es 012. No repetir por unas semanas escorpión, taza ni "cada vez más grande".
+- El crédito de Piper va solo si Alicia habla con esa voz; con las voces de `voces/graba.py` no corresponde.
