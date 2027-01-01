@@ -59,5 +59,5 @@ Mezcla semanal orientativa: 4 de información, 2 de herramientas de LUX, 1 de hu
 (Se completa con los números.)
 
 ## Temas ya usados / por hacer
-Usados: puntaje 2027, fechas 2027, pasar lista, evaluación tema A y B, informes que dicen algo, mis licencias, bingo de frases del aula.
+Usados: puntaje 2027, fechas 2027, pasar lista, evaluación tema A y B, informes que dicen algo, mis licencias, bingo de frases del aula, mi horario (1/1/2027).
 Por investigar y comprobar: feriados nacionales 2027; inscripción anual ordinaria (abril) paso a paso; qué cambia en licencias 2027; concursos en años pares e impares; ascenso: ahora hay que anotarse; 90 % de asistencia y concepto; traslados y permutas con 2 años; actos públicos en línea: cómo participar; toma de posesión de febrero por nivel; jornadas y EMI 2027; reconsideración de puntaje: plazos; salario: sólo con acta oficial.

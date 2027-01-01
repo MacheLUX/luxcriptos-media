@@ -1,0 +1,78 @@
+{
+ "id": "18-mi-horario",
+ "sale": "2027-01-04",
+ "cat": "lux",
+ "tema": "violeta",
+ "texto": "¿Tu horario está en una foto perdida en la galería? 📸\n\nEn «Mi horario» de LUX Docentes cargás tus clases y desde cada una entrás a la asistencia, las notas y las herramientas.\n\nConocelo gratis en www.luxdocentes.com\n\n¿Vos dónde lo tenés anotado? 👇\n\n#docentes #docentesargentinos #maestras #profesores #docentescaba",
+ "texto_tiktok": "¿Tu horario es una foto perdida en la galería? 📸 ¿Dónde lo tenés vos? 👇 www.luxdocentes.com\n\n#docentes #docentesargentinos #maestras #profesores #docentescaba",
+ "video": {
+  "voz": "profe",
+  "escenas": [
+   {
+    "t": "gancho",
+    "tema": "violeta",
+    "h": "¿Tu horario es una *foto perdida*?",
+    "voz": "¿Tu horario es una foto perdida en el celular?"
+   },
+   {
+    "t": "texto",
+    "tema": "rojo",
+    "h": "Dos escuelas, *mil horarios*",
+    "p": "Y vos haciendo memoria",
+    "voz": "Dos escuelas, varios cursos, y vos haciendo memoria."
+   },
+   {
+    "t": "pantalla",
+    "tema": "verde",
+    "h": "*Mi horario*",
+    "pantalla": "horario",
+    "foco": [
+     45,
+     18
+    ],
+    "zoom": 1.15,
+    "voz": "En Lux Docentes tenés tu horario de toda la semana."
+   },
+   {
+    "t": "pantalla",
+    "tema": "verde",
+    "h": "Lo de *hoy*, arriba",
+    "pantalla": "horario",
+    "foco": [
+     35,
+     40
+    ],
+    "zoom": 1.3,
+    "voz": "Arriba ves las clases de hoy, con la hora."
+   },
+   {
+    "t": "pantalla",
+    "tema": "verde",
+    "h": "Un toque y *pasás lista*",
+    "pantalla": "horario",
+    "foco": [
+     22,
+     44
+    ],
+    "zoom": 1.45,
+    "toque": 1,
+    "voz": "Desde cada clase pasás lista o cargás las notas."
+   },
+   {
+    "t": "texto",
+    "tema": "azul",
+    "h": "Lo cargás *una vez*",
+    "p": "Y lo tenés siempre a mano",
+    "voz": "Lo cargás una vez y lo tenés siempre a mano."
+   },
+   {
+    "t": "cierre",
+    "tema": "azul",
+    "h": "Armá *el tuyo*",
+    "p": "Gratis para docentes",
+    "voz": "Conocé Lux Docentes. Entrá a lux docentes punto com.",
+    "sub": "Conocé Lux Docentes. Entrá a luxdocentes.com."
+   }
+  ]
+ }
+}
