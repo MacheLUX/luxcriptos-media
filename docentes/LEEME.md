@@ -38,6 +38,15 @@ Además: `sale` (fecha desde la que puede salir), `vence`, y `reel`: true si en 
 Al subir el .json a main, el workflow «LUX Docentes armar» hace placas, voz y video, y los pone en las colas (tarda de 10 a 30 minutos). Después hay que traer los cambios y MIRAR `img/ID-*.jpg` y `revisar/ID.jpg` (cuadros del video). Si algo está mal, corregir el .json y volver a subirlo: se rehace solo mientras no haya salido.
 Para revisar antes de subir: `node docentes/estudio/placas.mjs docentes/contenido/ID.json` y `node docentes/estudio/video.mjs docentes/contenido/ID.json hoja` (necesitan Chrome y ffmpeg). `node docentes/reglas.mjs` revisa las colas.
 
+## Estilo visual obligatorio (aprobado por el dueño el 31/12/2026)
+Nada de placas básicas con listas de texto. Siempre como `16-ia-fuerte` y `17-ia-reel`:
+- Fondo casi negro (#07070d) con luces de color (violeta, azul, verde, rojo, dorado), título enorme y corto con una parte en dorado.
+- De protagonista, **lo que la plataforma hace**: celular en 3D con pantallas de LUX en modo oscuro y documentos reales flotando (informes, proyectos, evaluaciones). Siempre con alumnos inventados.
+- Herramientas que los docentes buscan: IA, datos del curso, proyectos, correcciones, informes, editor de video, avisos a medida. Nada de bingos ni sopas de letras.
+- **Siempre con música y hashtags.** Instagram no deja ponerle música a un carrusel desde afuera: por eso va como reel o la historia en video (`historia` acepta un .mp4 de `video/`).
+- No prometer números que no se puedan asegurar.
+Plantilla: `estudio/oscuro/` (`car.html?s=N` placa 1080x1350, `&h=1920` historia, `&v=1` versión animada; `car.mjs` saca las placas y `reel.mjs` los cuadros; ajustar las rutas). Música: `estudio/musica.py`.
+
 ## Estilo
 Hablar como un colega: voseo, frases cortas, cero tono institucional. Gancho en los primeros 2 segundos. Videos de 20 a 45 s, texto grande, ritmo. Variar gancho, estructura, colores y formato: no repetir dos días seguidos el mismo tipo. Las siglas y números se escriben en `voz` como se dicen. Se puede hacer un video a medida con otro HTML si queda mejor, pero siempre legible, con subtítulos y el cierre con la web.
 Mezcla semanal orientativa: 4 de información, 2 de herramientas de LUX, 1 de humor o pregunta.

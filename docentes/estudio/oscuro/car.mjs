@@ -1,0 +1,3 @@
+import {createRequire} from 'module';import {execSync} from 'child_process';
+const {chromium}=createRequire(execSync('npm root -g').toString().trim()+'/')('playwright');const b=await chromium.launch({executablePath:'/usr/bin/google-chrome',args:['--no-sandbox']});
+for(const [s,h] of [[1,1350],[2,1350],[3,1350],[4,1350],[5,1350],[6,1350],[7,1350],[8,1350],[1,1920]]){const p=await b.newPage({viewport:{width:1080,height:h}});await p.goto(`file:///tmp/f/car.html?s=${s}&h=${h}`);await p.evaluate(()=>document.fonts.ready);await p.waitForTimeout(400);await p.screenshot({path:`/tmp/f/c-${h>1500?'h':s}.jpg`,type:'jpeg',quality:94});await p.close()}await b.close()

@@ -44,12 +44,13 @@ const crear = async (b) => { const c = await post(id + "/media", b); if (!c.id) 
   for (let i = 0; i < (b.video_url ? 120 : 30); i++) { const s = await get(c.id, { fields: "status_code" }); if (s.status_code === "FINISHED") return c.id; if (s.status_code === "ERROR") throw new Error("archivo rechazado"); await new Promise((r) => setTimeout(r, 3000)); } throw new Error("demoró demasiado"); };
 const sale = async (c) => { const p = await post(id + "/media_publish", { creation_id: c }); if (!p.id) throw new Error(err(p)); return p.id; };
 const anota = (t, q, x) => { fs.appendFileSync(REG, [hoy, t, q, x].join("\t") + "\n"); console.log("✓ " + t + " " + q); };
+const historia = (q) => /\.mp4$/.test(q.historia) ? { media_type: "STORIES", video_url: url("video/" + q.historia) } : { media_type: "STORIES", image_url: IMG(q.historia) }; // con .mp4 sale con música
 const falta = turno(Q, reg, "publicacion");
-const pieza = (q) => q.video ? { media_type: "REELS", video_url: url("video/" + q.video), caption: q.texto, share_to_feed: "true" } : { image_url: IMG(q.img[0]), caption: q.texto };
+const pieza = (q) => q.video ? { media_type: "REELS", video_url: url("video/" + q.video), caption: q.texto, share_to_feed: "true", ...(q.tapa ? { thumb_offset: String(q.tapa) } : {}) } : { image_url: IMG(q.img[0]), caption: q.texto };
 if (falta.length < 3) console.log("::warning::Quedan " + falta.length + " publicaciones preparadas");
 if (prueba) { // carga una imagen de cada tipo y NO la publica (Instagram la descarta sola)
   const q = falta[0] || Q[0];
-  try { await crear(pieza(q)); console.log("✓ Publicación aceptada (sin publicar): " + q.id); if (q.historia) await crear({ media_type: "STORIES", image_url: IMG(q.historia) }); console.log("✓ Historia aceptada (sin publicar)"); process.exit(0); }
+  try { await crear(pieza(q)); console.log("✓ Publicación aceptada (sin publicar): " + q.id); if (q.historia) await crear(historia(q)); console.log("✓ Historia aceptada (sin publicar)"); process.exit(0); }
   catch (e) { fin("Prueba: " + e.message); }
 }
 let mal = 0;
@@ -59,7 +60,7 @@ for (const q of falta.slice(0, n)) {
     if (!q.video && q.img.length > 1) { const h = []; for (const f of q.img) h.push(await crear({ image_url: IMG(f), is_carousel_item: "true" })); c = await crear({ media_type: "CAROUSEL", children: h.join(","), caption: q.texto }); }
     else c = await crear(pieza(q));
     anota("publicacion", q.id, await sale(c));
-    if (q.historia) anota("historia", q.id, await sale(await crear({ media_type: "STORIES", image_url: IMG(q.historia) })));
+    if (q.historia) anota("historia", q.id, await sale(await crear(historia(q))));
   } catch (e) { mal = 1; console.log("::error::" + q.id + ": " + e.message); }
 }
 try { // números de la cuenta (sin comentarios ni nombres de nadie), para saber qué funciona

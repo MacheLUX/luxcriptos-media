@@ -20,7 +20,8 @@ export function revisa(q) {
     if (C.cat === "info" && !(fuentes || []).some((f) => OFICIAL.test(f.url || f))) p.push("información sin fuente oficial en «fuentes»");
     if (C.cat === "info" && !/^\d{4}-\d\d-\d\d$/.test(C.verificado || "")) p.push("falta «verificado» con la fecha en que se comprobó");
     if (C.cat === "info" && !q.vence) p.push("la información necesita «vence»"); }
-  for (const f of [...(q.img || []), q.historia].filter(Boolean)) if (!fs.existsSync(D + "img/" + f)) p.push("falta la imagen " + f);
+  if (/\.mp4$/.test(q.historia || "") && !fs.existsSync(D + "video/" + q.historia)) p.push("falta la historia " + q.historia);
+  for (const f of [...(q.img || []), /\.mp4$/.test(q.historia || "") ? null : q.historia].filter(Boolean)) if (!fs.existsSync(D + "img/" + f)) p.push("falta la imagen " + f);
   if (q.video) { if (!fs.existsSync(D + "video/" + q.video)) p.push("falta el video " + q.video); else if (fs.statSync(D + "video/" + q.video).size > 19e6) p.push("el video pesa más de 19 MB"); }
   if (!q.video && !q.img?.length) p.push("no tiene imagen ni video"); if ((q.img || []).length > 10) p.push("más de 10 placas"); if (q.texto.length > 2200) p.push("texto muy largo"); if ((q.texto.match(/#/g) || []).length > 12) p.push("demasiadas etiquetas");
   return [...new Set(p)];
