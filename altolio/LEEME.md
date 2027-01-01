@@ -140,6 +140,19 @@ El modelo de tono es el final de "El gallo no me devuelve la pelota": Claudio cr
 - Nada de moralejas ni enseñanzas para chicos. Siempre apto para que lo vea un nene (siguen las reglas de contenido).
 - Es una serie propia: no copiar personajes, diseños, tramas ni frases de ninguna serie conocida, ni nombrarlas en títulos, descripciones o etiquetas.
 
+## RETENCIÓN PRIMERO (pedido por el dueño el 1/1/2027: las vistas son muy pocas. Manda sobre duración y ritmo de más arriba)
+Todo lo que se publica busca que la gente se quede, lo vuelva a ver y lo comparta. En cada corto:
+1. **Primer cuadro con el lío ya a la vista**: nada de entradas, fundidos ni presentación. Alguien habla o algo pasa antes de 0,1 s, y se entiende sin sonido.
+2. **Duración 25 a 45 s** (antes eran casi todos de 50 a 61). Más solo si cada toma se lo gana. Recortar las esperas antes y después de cada frase a 0,1-0,4 s; el silencio largo se reserva para UN chiste.
+3. **Una pregunta abierta en los primeros 5 s** que se contesta recién al final, y algo nuevo o más grande cada 2 a 4 s.
+4. **Sorpresa a mitad de camino** (cambio de lugar, de tono o de lo que creíamos) antes del segundo 20.
+5. **Final que engancha con el principio**: misma frase, mismo plano o misma sombra, para que se vuelva a ver. Sin tarjeta ni despedida.
+6. **Una sola idea que se cuente en una frase** y que alguien le mande a su familia ("es igual a mi abuela").
+7. **Título con curiosidad**, de hasta 60 letras, sin contar el remate y sin prometer algo que el video no muestra.
+8. **Un corto por día.** No soltar muchos juntos (el 30/12 salieron 15 videos en un día y no se puede saber cuál funcionó).
+Revisión antes de guardar: mirar el cuadro 0 solo, sin sonido. Si no da ganas de seguir, rehacer el arranque. Nada de engaños, vistas compradas ni `ninos` mal puesto para llegar a más gente.
+- Lo de arriba es criterio, no dato medido: todavía no hay números propios. Cuando los haya, corregirlo con lo que muestren.
+
 ## LA FÓRMULA (la que más le gusta al dueño)
 - **Una cosa simple de todos los días, exagerada al máximo.** Una pelota que cae en el patio termina en operativo secreto. Cuanto más chiquito el problema, más épica la reacción.
 - Pasos: 1) pasa una pavada; 2) los nenes sacan la conclusión equivocada y vemos lo que ELLOS se imaginan (cámara, luz y música de película); 3) arman un plan serio; 4) se complica; 5) vemos la realidad, chiquita y tonta; 6) un remate deja la duda de que quizás tenían algo de razón.
@@ -213,6 +226,7 @@ Etiquetas sugeridas para público general: humor argentino, comedia familiar, an
 - Piezas nuevas en `L10/esc.js`: `galeria` (galería de los abuelos de noche, fija), `mantel(y,t,{dx,limpia,salta})`, `telH` (videollamada en primera persona, con Joel en el recuadro), `piezaJ`, `oficina` (Diego), `piezaA` (Abiel y Camilo), `livV` (velas de Rocío), `CONO` (gorrito), `TAPA` (manos en la cara), `celB`, `luzCel`.
 - El próximo largo es L11 y el próximo corto, 011. Pendiente: adelanto vertical de L10.
 ## Corto 011 La taza (1/1/2027)
+- Acortado de 54 a 44 s por la regla de retención; `guion.py` sirve de modelo de ritmo.
 - Corto vertical entero con el motor actual: `011/corto.py` usa todas las tomas y `bash hacer.sh SALIDA.mp4` hace bocas, música, cuadros y video. **Modelo para los cortos que no son adelanto.** Se ve de x=656 a x=1264: todo lo importante va centrado en 960, y nada clave entre y=865 y y=985 (subtítulos).
 - Piezas nuevas en `011/esc.js`: `tazaR` (la taza roja con lunares de Alicia), `mesaK` (mesa de la cocina), `platG`/`galM` (galletitas), `sillaM`/`respaldo`, `escoba`, `capa`, `negro` (convierte cualquier dibujo en silueta), `sombraE` (sombra de Zapi en la pared), `bichoA` (Zapi desde arriba), `zapiTe`, `cielo`/`edif` (ciudad de noche), `pega` (lleva la mano de un personaje a un punto).
 - El próximo corto es 012. No repetir por unas semanas escorpión, taza ni "cada vez más grande".

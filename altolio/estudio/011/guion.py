@@ -22,22 +22,22 @@ sys.path.insert(0,'../largo')
 from gui import *
 def L(q,x,s=None,v=1,t=1):return (q,x,s or [x.upper().replace('...','…').rstrip('.')],v,t)
 T=[
-('gancho',[L('joel','¡Abuela! ¡El tío encontró un escorpión!',['¡ABUELA!','¡EL TÍO ENCONTRÓ','UN ESCORPIÓN!'])],.2,.35,0),
-('perro',[L('joel','¡Era grande como un perro!',['¡ERA GRANDE','COMO UN PERRO!'])],.25,1.5,0),
-('galletita',[L('alicia','Ajá. ¿Querés una galletita?',['AJÁ','¿QUERÉS UNA GALLETITA?'])],.7,.5,0),
-('auto',[L('joel','¡No! ¡Como un auto!',['¡NO!','¡COMO UN AUTO!'])],.15,1.5,0),
-('edificio',[L('joel','¡Como un edificio!')],.5,2.0,0),
-('heroe',[L('mache','¡Atrás, bestia!')],.9,.5,0),
-('salto',2.3),
-('valiente',[L('joel','El tío fue re valiente.',['EL TÍO FUE','RE VALIENTE'])],.5,.6,0),
-('silla',[L('mache','¡Mamá! ¡Mamá!',['¡MAMÁ!','¡MAMÁ!'])],.55,1.3,0),
-('taza',[L('joel','Y lo tapó con una taza.',['Y LO TAPÓ','CON UNA TAZA'])],.6,1.5,0),
-('mano',[L('joel','Yo le di la mano.')],.8,1.5,0),
-('pregunta',[L('joel','Abuela... ¿sabés en qué taza?',['ABUELA…','¿SABÉS EN QUÉ TAZA?'])],.7,.5,0),
-('quieta',3.4),
-('adentro',[L('alicia','Acá no hay nada.')],1.3,.7,0),
-('pasa',5.0),
-('final',[L('alicia','¡Mamá!'),L('joel','Como un edificio.')],.35,1.9,.9),
+('gancho',[L('joel','¡Abuela! ¡El tío encontró un escorpión!',['¡ABUELA!','¡EL TÍO ENCONTRÓ','UN ESCORPIÓN!'])],.04,.1,0),
+('perro',[L('joel','¡Era grande como un perro!',['¡ERA GRANDE','COMO UN PERRO!'])],.1,.85,0),
+('galletita',[L('alicia','Ajá. ¿Querés una galletita?',['AJÁ','¿QUERÉS UNA GALLETITA?'])],.3,.15,0),
+('auto',[L('joel','¡No! ¡Como un auto!',['¡NO!','¡COMO UN AUTO!'])],.05,.75,0),
+('edificio',[L('joel','¡Como un edificio!')],.35,1.15,0),
+('heroe',[L('mache','¡Atrás, bestia!')],.45,.2,0),
+('salto',1.5),
+('valiente',[L('joel','El tío fue re valiente.',['EL TÍO FUE','RE VALIENTE'])],.3,.45,0),
+('silla',[L('mache','¡Mamá! ¡Mamá!',['¡MAMÁ!','¡MAMÁ!'])],.3,1.75,0),
+('taza',[L('joel','Y lo tapó con una taza.',['Y LO TAPÓ','CON UNA TAZA'])],.45,.9,0),
+('mano',[L('joel','Yo le di la mano.')],.35,1.35,0),
+('pregunta',[L('joel','Abuela... ¿sabés en qué taza?',['ABUELA…','¿SABÉS EN QUÉ TAZA?'])],.25,.35,0),
+('quieta',3.1),
+('adentro',[L('alicia','Acá no hay nada.')],.75,.3,0),
+('pasa',4.5),
+('final',[L('alicia','¡Mamá!'),L('joel','Como un edificio.')],.3,1.3,.8),
 ]
 EN={'gancho_0':'Grandma! Uncle found a scorpion!','perro_0':'It was as big as a dog!','galletita_0':'Uh-huh. Want a cookie?','auto_0':'No! Like a car!','edificio_0':'LIKE A BUILDING!','heroe_0':'Back, beast!','valiente_0':'Uncle was SO brave.','silla_0':'MOMMY! MOMMY!','taza_0':'And he trapped it with a cup.','mano_0':'I held his hand.','pregunta_0':'Grandma... guess which cup?','adentro_0':"There's nothing in here.",'final_0':'MOMMY!','final_1':'Like a building.'}
 if __name__=='__main__':graba(T)
