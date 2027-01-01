@@ -3,6 +3,13 @@
  "seguidores": 2,
  "publicaciones": [
   {
+   "dia": "2027-01-01",
+   "tipo": "CAROUSEL_ALBUM",
+   "me_gusta": 0,
+   "comentarios": 0,
+   "texto": "¿Sabías que la IA de LUX Docentes hace todo esto? 👀 Guardá "
+  },
+  {
    "dia": "2026-12-31",
    "tipo": "IMAGE",
    "me_gusta": 0,
