@@ -1,0 +1,740 @@
+{
+  "generado": "2027-01-01T10:22:06.769Z",
+  "youtube": {
+    "permisos": "https://www.googleapis.com/auth/youtube.force-ssl https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/yt-analytics.readonly",
+    "canal": {
+      "id": "UCs5WMDLY5hV6UOlGSQ1KpPw",
+      "nombre": "luxcriptos",
+      "suscriptores": 1210,
+      "vistas": 4180495,
+      "videos": 114
+    },
+    "ultimos": [
+      {
+        "id": "HaSjT1bgaBs",
+        "titulo": "Propósitos 2027 de un trader 📝 #Shorts",
+        "fecha": "2027-01-01",
+        "vistas": 46,
+        "likes": 0,
+        "comentarios": 0
+      },
+      {
+        "id": "CfQvBMWFwzM",
+        "titulo": "Las etapas de una operación 🎢 #Shorts",
+        "fecha": "2026-12-31",
+        "vistas": 501,
+        "likes": 2,
+        "comentarios": 0
+      },
+      {
+        "id": "Cf0mGXYMEgQ",
+        "titulo": "Yo hablando con mi plan de trading 💬 #Shorts",
+        "fecha": "2026-12-30",
+        "vistas": 47,
+        "likes": 0,
+        "comentarios": 0
+      },
+      {
+        "id": "gs5E6EydoNc",
+        "titulo": "Estas operaciones no las abrí yo 👀 #Shorts",
+        "fecha": "2026-12-29",
+        "vistas": 0,
+        "likes": 0,
+        "comentarios": 0
+      },
+      {
+        "id": "39aOxEJ28as",
+        "titulo": "¿Querés hacer trading pero no sabés dónde entrar? 📈 #Shorts",
+        "fecha": "2026-12-28",
+        "vistas": 1,
+        "likes": 0,
+        "comentarios": 0
+      },
+      {
+        "id": "X6w-iI8UR5Q",
+        "titulo": "¿Estás aprendiendo análisis técnico? 📈 #Shorts",
+        "fecha": "2026-12-28",
+        "vistas": 40,
+        "likes": 0,
+        "comentarios": 0
+      },
+      {
+        "id": "C3SD9l5GIgE",
+        "titulo": "Tendencia en 30 segundos 📈 #Shorts",
+        "fecha": "2026-12-26",
+        "vistas": 81,
+        "likes": 1,
+        "comentarios": 0
+      },
+      {
+        "id": "KIWzdjCeC1I",
+        "titulo": "¿Cansado de mirar gráficos todo el día? 👀 #Shorts",
+        "fecha": "2026-12-26",
+        "vistas": 0,
+        "likes": 0,
+        "comentarios": 0
+      },
+      {
+        "id": "2lmKI0xZhWU",
+        "titulo": "Cada vela cuenta una pelea entre compradores y vendedores. 🕯️ #Shorts",
+        "fecha": "2026-12-25",
+        "vistas": 160,
+        "likes": 0,
+        "comentarios": 0
+      },
+      {
+        "id": "WFxPTOzAtp0",
+        "titulo": "¿Caíste en la trampa? 👀 #Shorts",
+        "fecha": "2026-12-24",
+        "vistas": 499,
+        "likes": 1,
+        "comentarios": 0
+      },
+      {
+        "id": "NQpQCteB6O8",
+        "titulo": "Entras a esta operación?",
+        "fecha": "2026-12-24",
+        "vistas": 234,
+        "likes": 1,
+        "comentarios": 0
+      },
+      {
+        "id": "iO3BlSmCZh4",
+        "titulo": "Tu gráfico en el celular, sin distracciones. 📱 #Shorts",
+        "fecha": "2026-12-24",
+        "vistas": 41,
+        "likes": 1,
+        "comentarios": 0
+      },
+      {
+        "id": "K2z-07QGqsA",
+        "titulo": "¿Por qué el mismo gráfico parece subir y bajar a la vez? Por la temporalidad. ⏱️ #Shorts",
+        "fecha": "2026-12-23",
+        "vistas": 58,
+        "likes": 0,
+        "comentarios": 0
+      },
+      {
+        "id": "6SOO0LWkMM0",
+        "titulo": "El error 1 del que empieza: entrar sin stop loss. 🛑 #Shorts",
+        "fecha": "2026-12-22",
+        "vistas": 27,
+        "likes": 0,
+        "comentarios": 0
+      },
+      {
+        "id": "UXgZS6zhWxs",
+        "titulo": "BITCOIN A 70 K?",
+        "fecha": "2026-12-22",
+        "vistas": 3,
+        "likes": 1,
+        "comentarios": 0
+      }
+    ],
+    "ultimos28dias": {
+      "views": 1299,
+      "estimatedMinutesWatched": 232,
+      "averageViewPercentage": 47.13,
+      "subscribersGained": 2,
+      "subscribersLost": 0,
+      "likes": 3,
+      "comments": 0,
+      "shares": 1
+    },
+    "porVideo": [
+      {
+        "video": "WFxPTOzAtp0",
+        "views": 499,
+        "averageViewDuration": 16,
+        "averageViewPercentage": 61.41,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0,
+        "subscribersGained": 1
+      },
+      {
+        "video": "NQpQCteB6O8",
+        "views": 234,
+        "averageViewDuration": 15,
+        "averageViewPercentage": 58.03,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0,
+        "subscribersGained": 0
+      },
+      {
+        "video": "2lmKI0xZhWU",
+        "views": 160,
+        "averageViewDuration": 13,
+        "averageViewPercentage": 60.03000000000001,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "subscribersGained": 0
+      },
+      {
+        "video": "C3SD9l5GIgE",
+        "views": 81,
+        "averageViewDuration": 11,
+        "averageViewPercentage": 48.99,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0,
+        "subscribersGained": 0
+      },
+      {
+        "video": "K2z-07QGqsA",
+        "views": 58,
+        "averageViewDuration": 11,
+        "averageViewPercentage": 43.52,
+        "likes": 0,
+        "comments": 0,
+        "shares": 1,
+        "subscribersGained": 0
+      },
+      {
+        "video": "Cf0mGXYMEgQ",
+        "views": 46,
+        "averageViewDuration": 10,
+        "averageViewPercentage": 67.67,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "subscribersGained": 0
+      },
+      {
+        "video": "iO3BlSmCZh4",
+        "views": 41,
+        "averageViewDuration": 14,
+        "averageViewPercentage": 57.24,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0,
+        "subscribersGained": 0
+      },
+      {
+        "video": "X6w-iI8UR5Q",
+        "views": 40,
+        "averageViewDuration": 33,
+        "averageViewPercentage": 34.64,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "subscribersGained": 0
+      },
+      {
+        "video": "6SOO0LWkMM0",
+        "views": 27,
+        "averageViewDuration": 8,
+        "averageViewPercentage": 29.43,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "subscribersGained": 0
+      },
+      {
+        "video": "mV9gi_5BrB4",
+        "views": 20,
+        "averageViewDuration": 103,
+        "averageViewPercentage": 42.33,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "subscribersGained": 0
+      },
+      {
+        "video": "_FNQE0PdH_M",
+        "views": 13,
+        "averageViewDuration": 111,
+        "averageViewPercentage": 51.800000000000004,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "subscribersGained": 0
+      },
+      {
+        "video": "W7Ix3-IBtlg",
+        "views": 11,
+        "averageViewDuration": 6,
+        "averageViewPercentage": 33.62,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "subscribersGained": 0
+      },
+      {
+        "video": "w9BanshaUMg",
+        "views": 9,
+        "averageViewDuration": 5,
+        "averageViewPercentage": 2.19,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "subscribersGained": 0
+      },
+      {
+        "video": "yzfrnGVQFJU",
+        "views": 9,
+        "averageViewDuration": 65,
+        "averageViewPercentage": 25.81,
+        "likes": -1,
+        "comments": 0,
+        "shares": 0,
+        "subscribersGained": 0
+      },
+      {
+        "video": "9c-1cTrPtDs",
+        "views": 6,
+        "averageViewDuration": 178,
+        "averageViewPercentage": 68.15,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "subscribersGained": 0
+      },
+      {
+        "video": "MwrkwczlFjg",
+        "views": 6,
+        "averageViewDuration": 43,
+        "averageViewPercentage": 23.36,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "subscribersGained": 0
+      },
+      {
+        "video": "lDeNmrwWo4Y",
+        "views": 5,
+        "averageViewDuration": 110,
+        "averageViewPercentage": 39.19,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "subscribersGained": 0
+      },
+      {
+        "video": "1VCbPF2ejQo",
+        "views": 4,
+        "averageViewDuration": 21,
+        "averageViewPercentage": 2.63,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "subscribersGained": 0
+      },
+      {
+        "video": "GV8wMV2NnEE",
+        "views": 3,
+        "averageViewDuration": 54,
+        "averageViewPercentage": 60.22,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "subscribersGained": 0
+      },
+      {
+        "video": "UXgZS6zhWxs",
+        "views": 3,
+        "averageViewDuration": 1239,
+        "averageViewPercentage": 91.94,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0,
+        "subscribersGained": 0
+      },
+      {
+        "video": "XYzgiYP83JI",
+        "views": 3,
+        "averageViewDuration": 277,
+        "averageViewPercentage": 107.02000000000001,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "subscribersGained": 0
+      },
+      {
+        "video": "eghzehQ_Hc8",
+        "views": 3,
+        "averageViewDuration": 11,
+        "averageViewPercentage": 4.43,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "subscribersGained": 0
+      },
+      {
+        "video": "lVskH-aa-xM",
+        "views": 3,
+        "averageViewDuration": 315,
+        "averageViewPercentage": 119.97,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "subscribersGained": 0
+      },
+      {
+        "video": "0VEkHv3j2YQ",
+        "views": 2,
+        "averageViewDuration": 39,
+        "averageViewPercentage": 49.88,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "subscribersGained": 0
+      },
+      {
+        "video": "Rf7NnmGHUGE",
+        "views": 2,
+        "averageViewDuration": 21,
+        "averageViewPercentage": 9.27,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "subscribersGained": 0
+      }
+    ]
+  },
+  "instagram": {
+    "perfil": {
+      "id": "17841447516271020",
+      "followers_count": 13779,
+      "follows_count": 499,
+      "media_count": 38,
+      "username": "luxcriptos"
+    },
+    "ultimos": [
+      {
+        "id": "18000604421841304",
+        "tipo": "REELS",
+        "fecha": "2027-01-01",
+        "texto": "Propósitos 2027 de un trader 📝",
+        "likes": 3,
+        "comentarios": 0,
+        "link": "https://www.instagram.com/reel/DhoiZSKv6dp/",
+        "insights": {
+          "reach": 118,
+          "views": 139,
+          "saved": 0,
+          "shares": 0,
+          "total_interactions": 3,
+          "ig_reels_avg_watch_time": 5036
+        }
+      },
+      {
+        "id": "18123213425096438",
+        "tipo": "FEED",
+        "fecha": "2026-12-31",
+        "texto": "Cierra la vela de 2026. Abre la de 2027 🎆",
+        "likes": 1,
+        "comentarios": 0,
+        "link": "https://www.instagram.com/p/DhoVrkojR3p/"
+      },
+      {
+        "id": "18113663326958666",
+        "tipo": "REELS",
+        "fecha": "2026-12-31",
+        "texto": "Las etapas de una operación 🎢",
+        "likes": 5,
+        "comentarios": 0,
+        "link": "https://www.instagram.com/reel/Dhl8UHTO6B_/",
+        "insights": {
+          "reach": 461,
+          "views": 633,
+          "saved": 1,
+          "shares": 0,
+          "total_interactions": 6,
+          "ig_reels_avg_watch_time": 8183
+        }
+      },
+      {
+        "id": "17912748645603396",
+        "tipo": "REELS",
+        "fecha": "2026-12-30",
+        "texto": "Yo hablando con mi plan de trading 💬",
+        "likes": 1,
+        "comentarios": 0,
+        "link": "https://www.instagram.com/reel/DhjY3ymgBdu/",
+        "insights": {
+          "reach": 131,
+          "views": 195,
+          "saved": 0,
+          "shares": 0,
+          "total_interactions": 1,
+          "ig_reels_avg_watch_time": 7126
+        }
+      },
+      {
+        "id": "18031864301937692",
+        "tipo": "REELS",
+        "fecha": "2026-12-29",
+        "texto": "Estas operaciones no las abrí yo 👀",
+        "likes": 0,
+        "comentarios": 0,
+        "link": "https://www.instagram.com/reel/Dhi2UsdMsxT/",
+        "insights": {
+          "reach": 19,
+          "views": 33,
+          "saved": 0,
+          "shares": 0,
+          "total_interactions": 0,
+          "ig_reels_avg_watch_time": 6044
+        }
+      },
+      {
+        "id": "17988597737900584",
+        "tipo": "REELS",
+        "fecha": "2026-12-28",
+        "texto": "¿Querés hacer trading pero no sabés dónde entrar? 📈",
+        "likes": 0,
+        "comentarios": 0,
+        "link": "https://www.instagram.com/reel/Dhe462RTkFQ/",
+        "insights": {
+          "reach": 35,
+          "views": 44,
+          "saved": 0,
+          "shares": 0,
+          "total_interactions": 0,
+          "ig_reels_avg_watch_time": 2495
+        }
+      },
+      {
+        "id": "18103958528555676",
+        "tipo": "REELS",
+        "fecha": "2026-12-28",
+        "texto": "¿Estás aprendiendo análisis técnico? 📈",
+        "likes": 2,
+        "comentarios": 0,
+        "link": "https://www.instagram.com/reel/DheRIRGvocu/",
+        "insights": {
+          "reach": 36,
+          "views": 56,
+          "saved": 0,
+          "shares": 0,
+          "total_interactions": 2,
+          "ig_reels_avg_watch_time": 4245
+        }
+      },
+      {
+        "id": "18056058560829209",
+        "tipo": "REELS",
+        "fecha": "2026-12-26",
+        "texto": "Tendencia en 30 segundos 📈",
+        "likes": 1,
+        "comentarios": 0,
+        "link": "https://www.instagram.com/reel/DhZypNUJojr/",
+        "insights": {
+          "reach": 119,
+          "views": 140,
+          "saved": 1,
+          "shares": 1,
+          "total_interactions": 3,
+          "ig_reels_avg_watch_time": 3235
+        }
+      },
+      {
+        "id": "18095065016704672",
+        "tipo": "REELS",
+        "fecha": "2026-12-26",
+        "texto": "¿Cansado de mirar gráficos todo el día? 👀",
+        "likes": 0,
+        "comentarios": 0,
+        "link": "https://www.instagram.com/reel/DhZn6J0TN4X/",
+        "insights": {
+          "reach": 46,
+          "views": 58,
+          "saved": 1,
+          "shares": 0,
+          "total_interactions": 1,
+          "ig_reels_avg_watch_time": 3757
+        }
+      },
+      {
+        "id": "18362053867175791",
+        "tipo": "REELS",
+        "fecha": "2026-12-25",
+        "texto": "Cada vela cuenta una pelea entre compradores y vendedores. 🕯️",
+        "likes": 0,
+        "comentarios": 0,
+        "link": "https://www.instagram.com/reel/DhXQqU5ucKT/",
+        "insights": {
+          "ig_reels_avg_watch_time": 8367,
+          "reach": 80,
+          "views": 109,
+          "saved": 1,
+          "shares": 0
+        }
+      },
+      {
+        "id": "18081906446783636",
+        "tipo": "REELS",
+        "fecha": "2026-12-24",
+        "texto": "¿Caíste en la trampa? 👀",
+        "likes": 3,
+        "comentarios": 1,
+        "link": "https://www.instagram.com/reel/DhWJfDHhkM3/",
+        "insights": {
+          "ig_reels_avg_watch_time": 5381,
+          "reach": 136,
+          "views": 162,
+          "saved": 0,
+          "shares": 0
+        }
+      },
+      {
+        "id": "17970069327213377",
+        "tipo": "REELS",
+        "fecha": "2026-12-24",
+        "texto": "Tu gráfico en el celular, sin distracciones. 📱",
+        "likes": 0,
+        "comentarios": 0,
+        "link": "https://www.instagram.com/reel/DhUqAMOTKZt/",
+        "insights": {
+          "ig_reels_avg_watch_time": 3415,
+          "reach": 52,
+          "views": 67,
+          "saved": 0,
+          "shares": 0
+        }
+      }
+    ],
+    "leeComentarios": 1,
+    "perfil28dias": {
+      "website_clicks": 1,
+      "profile_views": 25,
+      "reach": 1173
+    }
+  },
+  "tiktok": {
+    "permisos": "user.info.basic,user.info.profile,user.info.stats,video.list,video.upload",
+    "perfil": {
+      "display_name": "LUX CRIPTOS",
+      "follower_count": 22,
+      "following_count": 10,
+      "likes_count": 57,
+      "video_count": 16
+    },
+    "ultimos": [
+      {
+        "like_count": 14,
+        "share_count": 0,
+        "title": "Propósitos 2027 de un trader 📝 Este año sí. O casi. ¿Cuál vas a romper primero? 👇 #trading #trader #humortrader #bitcoin #añonuevo Contenido educativo. No es asesoramiento financiero.",
+        "view_count": 201,
+        "comment_count": 0,
+        "create_time": 1798769713,
+        "id": "7725656946862198017",
+        "fecha": "2027-01-01"
+      },
+      {
+        "share_count": 0,
+        "title": "Las etapas de una operación 🎢 De «esta es la buena» a «no opero nunca más» en unas pocas velas. El recorrido es el precio real de Bitcoin del 27 de noviembre. ¿En qué etapa estás hoy? #trading #trader #bitcoin #humortrader #psicotrading Contenido educativo. No es asesoramiento financiero.  ",
+        "view_count": 286,
+        "comment_count": 0,
+        "create_time": 1798678107,
+        "id": "7725263016534576385",
+        "like_count": 8,
+        "fecha": "2026-12-31"
+      },
+      {
+        "id": "7724904486300323073",
+        "like_count": 5,
+        "share_count": 0,
+        "title": "Yo hablando con mi plan de trading 💬 El stop no se toca. Bueno, un poquito. Bueno, ahora soy inversor a largo plazo. ¿A qué amigo le pasa esto? #trading #trader #humortrader #bitcoin #stoploss Ejemplo con precios ficticios. Contenido educativo. No es asesoramiento financiero.",
+        "view_count": 98,
+        "comment_count": 0,
+        "create_time": 1798594499,
+        "fecha": "2026-12-30"
+      },
+      {
+        "like_count": 3,
+        "share_count": 0,
+        "title": "Estas operaciones no las abrí yo 👀 Las abrió el bot de LUX, solo, en una cuenta demo. Cada una aparece en el gráfico con su entrada, su stop y su objetivo. Y sí, también pierde: por eso el stop va primero. ¿Tú lo dejarías operar solo? Te leo 👇 #trading #aprendetrading #bitcoin #oro #gestionderiesgo Contenido educativo. Cuenta demo. No es asesoramiento financiero. Operar tiene riesgo. Voz generada con IA.",
+        "view_count": 83,
+        "comment_count": 0,
+        "create_time": 1798584609,
+        "id": "7724862003952618758",
+        "fecha": "2026-12-29"
+      },
+      {
+        "view_count": 82,
+        "comment_count": 0,
+        "create_time": 1798440694,
+        "id": "7724243692709514548",
+        "like_count": 4,
+        "share_count": 3,
+        "title": "¿Querés hacer trading pero no sabés dónde entrar? 📈 Un indicador que te marca en el gráfico la entrada, el stop loss y el take profit. Así sabés cuánto arriesgás antes de entrar. ¿Vos qué operás: oro, Nasdaq, dólar/yen o Bitcoin? Comentá LUX RADAR 👇 #trading #aprendetrading #bitcoin #oro #gestionderiesgo Contenido educativo. Ejemplos elegidos y simulación con precios históricos: no garantiza resultados futuros. No es asesoramiento financiero. Operar tiene riesgo.",
+        "fecha": "2026-12-28"
+      },
+      {
+        "comment_count": 0,
+        "create_time": 1798419698,
+        "id": "7724153524329663796",
+        "like_count": 0,
+        "share_count": 0,
+        "title": "¿Estás aprendiendo análisis técnico? 📈 Guardate este video: tendencia, techos, diagonales, indicadores y order blocks, todo en el mismo gráfico. Y no, no es TradingView 👀 Es LUX Criptos, nuestra plataforma. ¿Qué querés que analice en el próximo video? 👇 #analisistecnico #trading #aprendertrading #oro #orderblocks Contenido educativo. No es asesoramiento financiero.",
+        "view_count": 75,
+        "fecha": "2026-12-28"
+      },
+      {
+        "like_count": 3,
+        "share_count": 0,
+        "title": "¿Cansado de mirar gráficos todo el día? 👀 Creamos un bot que opera solo: abre la posición con el stop y el objetivo ya definidos. Y sí, también pierde: ningún sistema acierta siempre. Por eso el stop va primero. ¿Lo dejarías operar solo? Comenta SÍ o NO 👇 #trading #botdetrading #tradingautomatico #bitcoin #analisistecnico  Contenido educativo con gráfico y operaciones simuladas. No es asesoramiento financiero. Operar conlleva riesgo  ",
+        "view_count": 177,
+        "comment_count": 0,
+        "create_time": 1798263855,
+        "id": "7723484254977396020",
+        "fecha": "2026-12-26"
+      },
+      {
+        "comment_count": 0,
+        "create_time": 1798207642,
+        "id": "7723242722273955078",
+        "like_count": 1,
+        "share_count": 0,
+        "title": "Cada vela cuenta una pelea entre compradores y vendedores. 🕯️ Cuerpo = apertura → cierre. Mechas = hasta dónde llegó el precio y fue rechazado. Serie «Trading en 30 segundos». #velasjaponesas #trading #aprendetrading #analisistecnico #educacionfinanciera   Contenido educativo con gráfico simulado. No es asesoramiento financiero.  ",
+        "view_count": 33,
+        "fecha": "2026-12-25"
+      },
+      {
+        "comment_count": 0,
+        "create_time": 1798147803,
+        "id": "7722985671979273524",
+        "like_count": 8,
+        "share_count": 1,
+        "title": "¿Caíste en la trampa? 👀 Que el precio pase la resistencia no alcanza: mirá dónde CIERRA la vela. Comentá SÍ o NO 👇 Practicá gratis en luxcriptos.com #trading #aprendetrading #analisistecnico #velasjaponesas #criptomonedas Contenido educativo con gráfico simulado. No es asesoramiento financiero.",
+        "view_count": 172,
+        "fecha": "2026-12-24"
+      },
+      {
+        "like_count": 2,
+        "share_count": 0,
+        "title": "¿Abriste un gráfico y no entendiste nada? 📊 LUX IA lo analiza con vos: tendencia, estructura, soportes, resistencias y posibles escenarios. Y te dibuja los niveles en el gráfico ✍️ La decisión siempre es tuya 🧠 👉 luxcriptos.com ¿Qué es lo que más te cuesta leer en un gráfico? Te leo 👇 Contenido educativo. No es asesoramiento financiero. #trading #criptomonedas #bitcoin #analisistecnico #inteligenciaartificial ",
+        "view_count": 85,
+        "comment_count": 0,
+        "create_time": 1798095635,
+        "id": "7722761873002695988",
+        "fecha": "2026-12-24"
+      },
+      {
+        "create_time": 1798054749,
+        "id": "7722585702910659841",
+        "like_count": 4,
+        "share_count": 0,
+        "title": "¿Por qué el mismo gráfico parece subir y bajar a la vez? Por la temporalidad. ⏱️ 1D = tendencia grande · 4H = la semana · 15M = el día. Tip: dirección en la mayor, entrada en la menor. Serie «Trading en 30 segundos» #2. #trading #aprendetrading #temporalidades #analisistecnico     Contenido educativo. No es asesoramiento financiero. ",
+        "view_count": 144,
+        "comment_count": 0,
+        "fecha": "2026-12-23"
+      },
+      {
+        "view_count": 102,
+        "comment_count": 0,
+        "create_time": 1797959470,
+        "id": "7722177022516120833",
+        "like_count": 0,
+        "share_count": 0,
+        "title": "El error #1 del que empieza: entrar sin stop loss. 🛑 El stop loss es tu límite: lo definís ANTES de entrar y sabés exactamente cuánto arriesgás. Serie «Trading en 30 segundos» #1 · Seguinos para la parte 2. #trading #aprendetrading #stoploss       Contenido educativo. No es asesoramiento financiero.  ",
+        "fecha": "2026-12-22"
+      }
+    ]
+  },
+  "errores": []
+}
