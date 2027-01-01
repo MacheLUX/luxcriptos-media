@@ -1,0 +1,222 @@
+{
+ "id": "15-todo-la-ia",
+ "cat": "lux",
+ "tema": "azul",
+ "placas": [
+  {
+   "t": "portada",
+   "tema": "violeta",
+   "et": "Guardá esta publicación",
+   "h": "Todo lo que hace *la IA* de LUX Docentes",
+   "p": "Le escribís como a un colega y te lo deja armado. Mirá la lista completa."
+  },
+  {
+   "t": "lista",
+   "h": "Para *planificar*",
+   "items": [
+    {
+     "e": "📅",
+     "x": "Planificación anual y de clase"
+    },
+    {
+     "e": "📚",
+     "x": "Secuencias, unidades y proyectos"
+    },
+    {
+     "e": "📝",
+     "x": "Programa de la materia"
+    },
+    {
+     "e": "🚌",
+     "x": "Salidas educativas"
+    },
+    {
+     "e": "🖥️",
+     "x": "Diapositivas para la clase",
+     "s": "En PowerPoint editable"
+    }
+   ],
+   "tema": "azul"
+  },
+  {
+   "t": "lista",
+   "h": "Para *evaluar*",
+   "items": [
+    {
+     "e": "✅",
+     "x": "Evaluaciones con criterios"
+    },
+    {
+     "e": "🔀",
+     "x": "Tema A y tema B",
+     "s": "Con la clave de corrección"
+    },
+    {
+     "e": "📏",
+     "x": "Rúbricas"
+    },
+    {
+     "e": "➗",
+     "x": "Ejercicios de matemática",
+     "s": "Con hoja de respuestas"
+    }
+   ],
+   "tema": "verde"
+  },
+  {
+   "t": "lista",
+   "h": "Para *jugar y aprender*",
+   "items": [
+    {
+     "e": "🏆",
+     "x": "Trivia por equipos en pantalla",
+     "s": "Los chicos juegan sin celular"
+    },
+    {
+     "e": "🔤",
+     "x": "Sopas de letras y crucigramas"
+    },
+    {
+     "e": "🎱",
+     "x": "Bingo y tarjetas"
+    },
+    {
+     "e": "👥",
+     "x": "Grupos armados al instante"
+    }
+   ],
+   "tema": "rojo"
+  },
+  {
+   "t": "lista",
+   "h": "Para que *todos puedan*",
+   "items": [
+    {
+     "e": "🌟",
+     "x": "Un texto en 3 niveles de dificultad",
+     "s": "Nuevo: con glosario y preguntas"
+    },
+    {
+     "e": "🤝",
+     "x": "Proyecto pedagógico individual (PPI)"
+    },
+    {
+     "e": "🧭",
+     "x": "Informe para el equipo de orientación"
+    }
+   ],
+   "tema": "violeta"
+  },
+  {
+   "t": "lista",
+   "h": "Para *los papeles*",
+   "items": [
+    {
+     "e": "👩‍🏫",
+     "x": "Informes de todo el curso",
+     "s": "Uno distinto por estudiante"
+    },
+    {
+     "e": "📄",
+     "x": "Tu modelo de Word o PDF",
+     "s": "Lo completa con el mismo diseño"
+    },
+    {
+     "e": "🗒️",
+     "x": "Actas, notas y comunicados"
+    },
+    {
+     "e": "🎓",
+     "x": "Diplomas y planillas de Excel"
+    }
+   ],
+   "tema": "verde"
+  },
+  {
+   "t": "lista",
+   "h": "Para *el día a día*",
+   "items": [
+    {
+     "e": "🙋",
+     "x": "Tomar lista y cargar notas",
+     "s": "Se lo dictás y lo carga"
+    },
+    {
+     "e": "📊",
+     "x": "Cómo viene tu curso",
+     "s": "Y quiénes necesitan ayuda"
+    },
+    {
+     "e": "⏰",
+     "x": "Agenda y recordatorios al celu"
+    },
+    {
+     "e": "💰",
+     "x": "Estimación de sueldo (CABA)"
+    },
+    {
+     "e": "🖼️",
+     "x": "Placas para avisar"
+    }
+   ],
+   "tema": "azul"
+  },
+  {
+   "t": "compara",
+   "tema": "papel",
+   "h": "No hay que *saber de IA*",
+   "a": {
+    "h": "Escribís",
+    "items": [
+     "«armame una prueba de fracciones para 5to, dos temas»"
+    ]
+   },
+   "b": {
+    "h": "Te queda",
+    "items": [
+     "Tema A, tema B y la clave de corrección, listos para revisar e imprimir"
+    ]
+   }
+  },
+  {
+   "t": "cierre",
+   "tema": "violeta",
+   "h": "Probala *gratis*",
+   "p": "Vos revisás y decidís. La IA te ahorra el trabajo pesado."
+  }
+ ],
+ "historia": {
+  "t": "lista",
+  "tema": "violeta",
+  "et": "¿Sabías que hace todo esto?",
+  "h": "La *IA* de LUX Docentes",
+  "items": [
+   {
+    "e": "📚",
+    "x": "Planificaciones y secuencias"
+   },
+   {
+    "e": "✅",
+    "x": "Evaluaciones en tema A y B"
+   },
+   {
+    "e": "👩‍🏫",
+    "x": "Informes de todo el curso"
+   },
+   {
+    "e": "🏆",
+    "x": "Trivias por equipos"
+   },
+   {
+    "e": "🌟",
+    "x": "Un texto en 3 niveles"
+   },
+   {
+    "e": "🖥️",
+    "x": "Diapositivas"
+   }
+  ],
+  "p": "Gratis en www.luxdocentes.com"
+ },
+ "texto": "¿Sabías que la IA de LUX Docentes hace todo esto? 👀 Guardá la lista, porque casi nadie la conoce completa.\n\n📚 Planificaciones, secuencias, proyectos y diapositivas\n✅ Evaluaciones, tema A y B con clave, rúbricas y ejercicios con respuestas\n🏆 Trivias por equipos, sopas de letras, crucigramas y bingos\n🌟 Un mismo texto en 3 niveles, para que todo el grado pueda\n👩‍🏫 Informes de todo el curso, también con el modelo de tu escuela\n⏰ Lista, notas, agenda, recordatorios y placas\n\nLe escribís con tus palabras, aunque sea a las apuradas, y te lo deja en Mis documentos para que lo revises.\n\nProbala gratis 👉 www.luxdocentes.com\n\n¿Qué le pedirías primero? 👇 Y mandáselo a esa colega que está tapada de papeles.\n\n#docentes #docentesargentinos #maestras #profesores #educacion #recursosdocentes #iaeducativa"
+}
