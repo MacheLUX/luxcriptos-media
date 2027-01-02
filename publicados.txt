@@ -81,3 +81,4 @@ binance	binance	texto	Cierra la vela de 2026. Abre la de 2027 🎆	binance/2026-
 2026-12-31	tiktok	borrador	Propósitos 2027 de un trader 📝	videos/2026-12-31/2026-12-31-propositos-2027.mp4	v_inbox_file~v2.7725632370656839698
 2026-12-31	binance	video	Propósitos 2027 de un trader 📝	videos/2026-12-31/2026-12-31-propositos-2027.mp4	404983938128986
 2027-01-01	binance	texto	$BTC otra vez cerca de una zona importante 👀	binance/2027-01-01/serie.txt	405021582447669
+2027-01-02	binance	texto	$ETH otra vez cerca de una zona importante 👀	binance/2027-01-02/serie.txt	405415316058879

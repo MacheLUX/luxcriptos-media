@@ -7,7 +7,13 @@
    "min": 47676.34,
    "max": 47703.3
   },
-  "ETH": null
+  "ETH": {
+   "fecha": "2027-01-02",
+   "r": false,
+   "nivel": 1446,
+   "min": 1446.31,
+   "max": 1446.31
+  }
  },
  "tendencia": [
   {
@@ -31,6 +37,6 @@
    "fecha": "2026-12-31"
   }
  ],
- "vuelta": 2,
+ "vuelta": 3,
  "ultimo": "ETH"
 }
