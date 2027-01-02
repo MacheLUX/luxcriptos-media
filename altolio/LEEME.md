@@ -199,10 +199,11 @@ Etiquetas sugeridas para público general: humor argentino, comedia familiar, an
 
 ## Ideas para capítulos largos (tachar la hecha y sumar otra)
 1. **En cinco minutos nos vamos**: la despedida eterna contada como película de náufragos; los nenes sobreviven en el auto mientras los grandes siguen en la puerta y Claudio aprovecha para tomar la casa.
-2. **Se cortó la luz**: los grandes sin wifi como en una película apocalíptica; los nenes fundan una civilización con almohadones; alguien apaga la luz a propósito.
+2. ~~**Se cortó la luz**~~ hecha: L11 (2/1/2027).
 3. **La bolsa de bolsas**: expedición a la selva; aparece Oscar, que entró hace tres días, y al fondo un reino.
 4. **El plan maestro**: el villano intenta conquistar el patio en un día; cada plan se lo arruina Laisa sin darse cuenta.
 5. **La última empanada**: robo de guante blanco; los tres vigilan la heladera toda la noche.
+6. **Llamá al técnico**: Oscar, que arregla teles, se niega a que otro le arregle la suya. Cada arreglo rompe otra cosa de la casa; los nenes creen que la casa se está muriendo y le hacen compañía; Claudio cobra entrada a los loros para ver el espectáculo.
 
 ## Objetos fijos
 - **La reposera** (`repF()` plegada de frente, `rep()` en 3/4 y sus formas `CF`, en `004/esc.js`): tela a rayas naranja y crema, madera, y dos tornillos que son los ojos (`ex`: bored, angry, happy, wide, mira). No habla: hace ¡CLAC!. Los chicos nunca la abren ni la pliegan con las manos.
@@ -234,3 +235,10 @@ Etiquetas sugeridas para público general: humor argentino, comedia familiar, an
 - Piezas nuevas en `011/esc.js`: `tazaR` (la taza roja con lunares de Alicia), `mesaK` (mesa de la cocina), `platG`/`galM` (galletitas), `sillaM`/`respaldo`, `escoba`, `capa`, `negro` (convierte cualquier dibujo en silueta), `sombraE` (sombra de Zapi en la pared), `bichoA` (Zapi desde arriba), `zapiTe`, `cielo`/`edif` (ciudad de noche), `pega` (lleva la mano de un personaje a un punto).
 - El próximo corto es 012. No repetir por unas semanas escorpión, taza ni "cada vez más grande".
 - El crédito de Piper va solo si Alicia habla con esa voz; con las voces de `voces/graba.py` no corresponde.
+## L11 Se cortó la luz (2/1/2027)
+- Real: la abuela llama a comer y nadie larga el celular. Exagerado: se corta la luz, los grandes tienen que hablar entre ellos y Claudio cree que apagó el sol. Remate: la palanca la bajaba Alicia (pistas: "Muy bien.", "¿Se cortó la luz? Ay, no me digas", los de enfrente tienen luz).
+- Queda en el universo: **Claudio sabe dónde está la palanca de la luz** y, si ve luz de golpe, no puede evitar cantar.
+- Piezas nuevas en `L11/esc.js`: `osc` (penumbra con un hueco de luz), `hal` (halo suave: usarlo en vez de elipses transparentes, que dejan borde), `vela`, `ojN` (ojos en la oscuridad), `patN` (patio de noche con ventanas prendidas o apagadas), `tres` (sillón de cerca), `mesaC` (la familia en la mesa de la cocina), `tab` (tablero de la luz), `pasil` (pasillo), `enfre` (la casa de enfrente), `lava` (lavarropas), `solC` (sol casero), `reyC`/`reyF` (Claudio con corona), `muyb` ("Muy bien."), `linterna2`, `bichitos`, `estre`.
+- Voces: con más de unas 30 frases `graba.py` se queda sin memoria (8 GB). Grabar de a grupos de 5 a 8 tomas con `LOTE=3 python3 voces/graba.py LNN toma1 toma2 …`. El error de `tiempos` al final de cada grupo no importa: las voces ya quedaron guardadas.
+- El adelanto usa la parte de los grandes (la charla sin celular), porque es la que se comparte y la que define el público general.
+- No repetir por unas semanas: corte de luz, celulares, velas ni el sol. El próximo largo es L12 y el próximo corto, 013.
