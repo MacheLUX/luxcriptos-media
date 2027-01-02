@@ -1,18 +1,25 @@
 {
- "dia": "2026-12-31",
+ "dia": "2027-01-01",
  "seguidores": 2,
  "publicaciones": [
   {
+   "dia": "2027-01-02",
+   "tipo": "VIDEO",
+   "me_gusta": 0,
+   "comentarios": 0,
+   "texto": "Fechas 2027 para docentes de CABA 🗓️ Guardala.\n\n10 de febre"
+  },
+  {
    "dia": "2027-01-01",
    "tipo": "CAROUSEL_ALBUM",
-   "me_gusta": 0,
+   "me_gusta": 1,
    "comentarios": 0,
    "texto": "Todo lo que tenés en LUX Docentes, en un solo lugar 👇 Guard"
   },
   {
    "dia": "2027-01-01",
    "tipo": "VIDEO",
-   "me_gusta": 0,
+   "me_gusta": 1,
    "comentarios": 0,
    "texto": "La IA que trabaja para vos 🚀 Y casi nadie sabe que existe.\n"
   },
@@ -26,7 +33,7 @@
   {
    "dia": "2026-12-31",
    "tipo": "IMAGE",
-   "me_gusta": 0,
+   "me_gusta": 1,
    "comentarios": 0,
    "texto": "Llegó tu boletín 2026 📋🎉\n\nPaciencia: 10. Mates fríos: sobr"
   },
