@@ -42,6 +42,12 @@ Ejemplo con precios ficticios. Contenido educativo. No es asesoramiento financie
 ```
 
 ## LUX Docentes
+**01/01 · puntaje**
+
+```text
+Tu puntaje docente cambia en 2027 😳 (CABA) ¿Te sube o te baja? 👇 #docentescaba #docentes #puntajedocente #maestras #profesores
+```
+
 **31/12 · domingo**
 
 ```text
