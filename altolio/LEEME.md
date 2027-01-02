@@ -209,7 +209,10 @@ Etiquetas sugeridas para público general: humor argentino, comedia familiar, an
 - `enojo:1` en Oscar y Mache: boca hacia abajo cuando están callados y molestos.
 
 ## Público mundial (pedido del dueño, 30/12/2026)
-- Hashtags: #animation #funny #comedy #cartoon (y #shorts en los cortos). Nada de hashtags solo argentinos.
+- **Hashtags (actualizado 2/1/2027, pedido del dueño: en español).** Descripción principal: `#humor #comedia #familia` + UNO del tema del corto (#abuela, #gallo, #perro, #primos, #gamer…) + `#shorts`. Cinco como máximo, siempre de algo que está en el video. En `idiomas`, cada país con los suyos (en inglés: #funny #comedy #animation). En los largos, solo dos o tres.
+  - YouTube muestra hasta tres al lado del título, ignora todos si hay más de 60 y puede bajar un video por hashtags que no tienen que ver (support.google.com/youtube/answer/6390658).
+  - #parati y #fyp son de TikTok: no van en YouTube. En TikTok, tres a cinco: `#humor #comedia #familia #parati` + uno del tema.
+  - **No traen vistas por sí solos**: en el estudio 2026 de Metricool, los Shorts con hashtags tuvieron cerca de 10 % menos vistas (no prueba causa). Pesan más el primer segundo, la retención y el título. No gastar tiempo acá.
 - Todo video nuevo lleva subtítulos en inglés dentro de la imagen (`EN` en `guion.py`) y `idiomas` en el .json (en, pt, fr, it, hi, id).
 - Priorizar humor que se entienda sin palabras: caras, caídas, el gallo.
 ## L08 El secreto de Joel
