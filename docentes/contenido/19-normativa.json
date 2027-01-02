@@ -1,0 +1,27 @@
+{
+ "id": "19-normativa",
+ "sale": "2027-01-04",
+ "reel": true,
+ "cat": "lux",
+ "tema": "azul",
+ "historia": {
+  "t": "texto",
+  "et": "Docentes CABA",
+  "h": "¿Cuántas pestañas abrís para *un trámite*?",
+  "p": "En LUX Docentes tenés la normativa y los sistemas oficiales reunidos."
+ },
+ "texto": "¿Buscando el Estatuto a último momento? 🔎\n\nEn «Normativa y enlaces» de LUX Docentes tenés reunido lo oficial que usás siempre:\n\n📘 Estatuto del Docente y diseños curriculares\n🗂️ Clasificación Docente y Acto Público en Línea\n💼 Equipo BA\n🔍 Un buscador para encontrarlo rápido\n\nGuardalo para cuando arranquen los trámites. Gratis en www.luxdocentes.com\n\n¿Qué es lo que más te cuesta encontrar? 👇\n\n#docentes #docentesargentinos #maestras #profesores #docentescaba #estatutodocente #actopublico",
+ "texto_tiktok": "¿Dónde está el Estatuto? 🔎 Guardalo para los trámites. ¿Qué te cuesta más encontrar? 👇 www.luxdocentes.com\n\n#docentes #docentesargentinos #maestras #profesores #docentescaba",
+ "video": {
+  "voz": "profe",
+  "escenas": [
+   {"t": "gancho", "tema": "azul", "h": "¿Dónde estaba *el Estatuto*?", "voz": "¿Dónde estaba el Estatuto?"},
+   {"t": "texto", "tema": "violeta", "h": "Diez pestañas *abiertas*", "p": "Y el trámite sin empezar", "voz": "Diez pestañas abiertas y el trámite sin empezar."},
+   {"t": "pantalla", "tema": "azul", "h": "*Normativa y enlaces*", "pantalla": "normativa", "foco": [45, 20], "zoom": 1.15, "voz": "En Lux Docentes tenés lo oficial reunido en un solo lugar."},
+   {"t": "pantalla", "tema": "azul", "h": "Buscás y *listo*", "pantalla": "normativa", "foco": [45, 37], "zoom": 1.35, "toque": 1, "voz": "Escribís lo que necesitás en el buscador."},
+   {"t": "pantalla", "tema": "azul", "h": "Lo *más usado*, a mano", "pantalla": "normativa", "foco": [35, 55], "zoom": 1.35, "voz": "Clasificación Docente, Acto Público en Línea y Equipo B A.", "sub": "Clasificación Docente, Acto Público en Línea y Equipo BA."},
+   {"t": "texto", "tema": "violeta", "h": "Guardalo para *los trámites*", "p": "Estatuto y diseños curriculares incluidos", "voz": "También están el Estatuto y los diseños curriculares."},
+   {"t": "cierre", "tema": "azul", "h": "Menos vueltas, *más tiempo*", "p": "Gratis para docentes", "voz": "Conocé Lux Docentes. Entrá a lux docentes punto com.", "sub": "Conocé Lux Docentes. Entrá a luxdocentes.com."}
+  ]
+ }
+}
